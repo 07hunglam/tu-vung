@@ -4,11 +4,13 @@
   const DAY = 86400000;
   const INTERVALS = [1, 3, 7, 14, 30, 60]; // ngày chờ sau khi đạt Lv.1..6, chỉnh ở đây nếu muốn thưa/dày hơn
   const MAX_WRONG = 3;
-  const STAGES = ["meaning", "word", "listen", "write"];
+  const STAGES = ["meaning", "word", "cloze", "listen", "write"];
+  const KEEP_MARKS = 90; // số ngày giữ kết quả từng dạng bài, để dữ liệu đồng bộ không phình mãi
+  const MAX_MISS = 6, HARD = 2;
   const DEFAULTS = {
-    newMax: 5, reviewMax: 5,
-    new: { meaning: 1, word: 1, listen: 1, write: 1 },
-    review: { meaning: 1, word: 1, listen: 1, write: 1 },
+    newMax: 5, reviewMax: 5, goal: 10,
+    new: { meaning: 1, word: 1, cloze: 0, listen: 1, write: 1 },
+    review: { meaning: 1, word: 1, cloze: 1, listen: 1, write: 1 },
     randomNew: true, autoSpeak: true, rewriteFirst: true,
   };
 
@@ -38,6 +40,11 @@
   const hide = (text, w) => text.replace(new RegExp("(?<![a-zà-ỹ])" + w.split(" ").map(forms).join("\\s+") + "(?![a-zà-ỹ])", "gi"), "___");
   // Nghĩa Việt dùng làm câu hỏi: "võ judo" thành "võ ___"; che xong không còn chữ nào thì hỏi bằng định nghĩa Anh
   const askVi = (w) => { const v = hide(w.vi, w.w); return /[a-zà-ỹ]/i.test(v) ? v : hide(w.en, w.w); };
+  // Câu ví dụ đã che từ, hoặc "" nếu không che được (biến thể lạ như ran) hay câu quá ngắn để đoán
+  function clozeOf(w) {
+    const t = w.ex ? hide(w.ex, w.w) : "";
+    return t.includes("___") && t.replace(/___/g, " ").split(/\s+/).filter((x) => /[a-z]/i.test(x)).length >= 3 ? t : "";
+  }
   function shuffle(a, rng) {
     a = a.slice();
     for (let i = a.length - 1; i > 0; i--) {
@@ -55,7 +62,7 @@
   function options(words, id, kind, near, pool, rng) {
     const me = words[id];
     const mine = new Set([norm(me.vi), norm(me.en)]);
-    const answer = kind === "word" ? me.w : rng() < 0.5 ? me.vi : hide(me.en, me.w);
+    const answer = kind !== "meaning" ? me.w : rng() < 0.5 ? me.vi : hide(me.en, me.w);
     const seen = new Set([norm(answer)]);
     const out = [{ text: answer, ok: true }];
     const take = (ids) => {
@@ -63,7 +70,7 @@
         if (out.length === 4) return;
         const x = words[o];
         if (!x || norm(x.w) === norm(me.w) || mine.has(norm(x.vi)) || mine.has(norm(x.en))) continue;
-        const text = kind === "word" ? x.w : rng() < 0.5 ? x.vi : hide(x.en, x.w);
+        const text = kind !== "meaning" ? x.w : rng() < 0.5 ? x.vi : hide(x.en, x.w);
         if (seen.has(norm(text))) continue;
         seen.add(norm(text));
         out.push({ text, ok: false });
@@ -76,7 +83,9 @@
     return shuffle(out, rng);
   }
 
+  // mode "practice": luyện thêm, sai một lần là tính sai
   function createSession({ words, ids, mode, settings, pool = [], rng = Math.random }) {
+    const maxWrong = mode === "practice" ? 1 : MAX_WRONG;
     const counts = settings[mode];
     const plan = STAGES.flatMap((s) => Array(counts[s] || 0).fill(s));
     if (!plan.length) plan.push("meaning");
@@ -92,9 +101,12 @@
       // bỏ hết phần nghe mà chưa làm được bài nào thì không tính là đã học
       while (queue.length && !st[queue[0]].left.length) (st[queue[0]].passed ? finished : skipped).push(queue.shift());
       if (!queue.length) return (cur = null);
-      const id = queue[0], type = st[id].left[0], w = words[id];
+      const id = queue[0], w = words[id];
+      let type = st[id].left[0];
+      if (type === "cloze" && !clozeOf(w)) type = "word"; // từ không có câu ví dụ dùng được
       cur = { id, type, word: w };
-      if (type === "meaning" || type === "word") {
+      if (type === "meaning" || type === "word" || type === "cloze") {
+        if (type === "cloze") cur.prompt = clozeOf(w);
         cur.options = options(words, id, type, ids.filter((x) => x !== id), pool, rng);
         if (type === "word") cur.prompt = rng() < 0.5 ? askVi(w) : hide(w.en, w.w);
       }
@@ -145,8 +157,9 @@
       results() {
         const last = answered && answered.correct && cur.type !== "intro" && st[cur.id].left.length === 1;
         const all = last ? [...finished, cur.id] : finished;
-        return { right: all.filter((id) => st[id].wrong < MAX_WRONG), wrong: all.filter((id) => st[id].wrong >= MAX_WRONG) };
+        return { right: all.filter((id) => st[id].wrong < maxWrong), wrong: all.filter((id) => st[id].wrong >= maxWrong) };
       },
+      wrongOf: (id) => st[id].wrong,
     };
   }
 
@@ -176,16 +189,27 @@
     };
   }
 
-  function applyResult(state, results, now) {
-    const out = { ...state, words: { ...(state.words || {}) }, days: { ...(state.days || {}) } };
+  const dayAt = (now, n) => { const d = new Date(dayStart(now)); d.setDate(d.getDate() + n); return d; };
+  // results.miss: {id: số lần sai trong phiên}; results.marks: {"dạng bài/1 hoặc 0": số câu}. practice: không đổi mức nhớ và lịch ôn
+  function applyResult(state, results, now, { practice = false } = {}) {
+    const out = { ...state, words: { ...(state.words || {}) }, days: { ...(state.days || {}) }, marks: { ...(state.marks || {}) }, miss: { ...(state.miss || {}) } };
+    for (const [id, n] of Object.entries(results.miss || {})) {
+      const v = n ? Math.min(MAX_MISS, (out.miss[id] || 0) + n) : (out.miss[id] || 0) - 1; // làm trọn không sai thì bớt một
+      if (v > 0) out.miss[id] = v; else delete out.miss[id];
+    }
+    for (const [k, n] of Object.entries(results.marks || {})) { const key = dayKey(now) + "/" + k; out.marks[key] = (out.marks[key] || 0) + n; }
+    const oldest = dayKey(dayAt(now, -KEEP_MARKS));
+    for (const k of Object.keys(out.marks)) if (k.slice(0, 10) < oldest) delete out.marks[k];
     const put = (id, lv) => {
       const n = ((out.words[id] || {}).n || 0) + 1;
       const due = new Date(dayStart(now));
       due.setDate(due.getDate() + INTERVALS[lv - 1]);
       out.words[id] = { lv, due: due.getTime(), n };
     };
-    for (const id of results.right) put(id, Math.min(6, ((out.words[id] || {}).lv || 0) + 1));
-    for (const id of results.wrong) put(id, 1);
+    if (!practice) {
+      for (const id of results.right) put(id, Math.min(6, ((out.words[id] || {}).lv || 0) + 1));
+      for (const id of results.wrong) put(id, 1);
+    }
     const n = results.right.length + results.wrong.length;
     if (n) out.days[dayKey(now)] = (out.days[dayKey(now)] || 0) + n;
     return out;
@@ -205,7 +229,53 @@
     return n;
   }
 
-  const api = { DAY, INTERVALS, DEFAULTS, STAGES, norm, mask, hint, hide, askVi, shuffle, createSession, applyResult, createStore, dueIds, newIds, streak, dayKey };
+  // ---------- số liệu cho trang Thống kê ----------
+  const hardIds = (state) => Object.keys(state.miss || {}).filter((id) => state.miss[id] >= HARD && live(state, id)).sort((a, b) => state.miss[b] - state.miss[a]);
+  // n ngày gần nhất, ngày cuối là hôm nay
+  const history = (state, now, n) => Array.from({ length: n }, (_, i) => { const d = dayAt(now, i - n + 1); return { date: d, n: (state.days || {})[dayKey(d)] || 0 }; });
+  // Số từ đến hạn n ngày tới; ngày đầu là hôm nay, gồm cả từ quá hạn
+  function forecast(state, ids, now, n) {
+    const out = Array.from({ length: n }, (_, i) => ({ date: dayAt(now, i), n: 0 })), ends = out.map((_, i) => dayAt(now, i + 1).getTime());
+    for (const id of new Set(ids)) {
+      const w = (state.words || {})[id];
+      if (!w || !live(state, id)) continue;
+      const i = ends.findIndex((e) => w.due < e);
+      if (i >= 0) out[i].n++;
+    }
+    return out;
+  }
+  function longest(state) {
+    let best = 0, run = 0, next = "";
+    for (const k of Object.keys(state.days || {}).filter((x) => state.days[x] > 0).sort()) {
+      run = k === next ? run + 1 : 1; best = Math.max(best, run);
+      const [y, m, d] = k.split("-").map(Number); next = dayKey(new Date(y, m - 1, d + 1));
+    }
+    return best;
+  }
+  function accuracy(state, now, n) {
+    const from = dayKey(dayAt(now, 1 - n)), out = Object.fromEntries(STAGES.map((t) => [t, { right: 0, total: 0 }]));
+    for (const [k, v] of Object.entries(state.marks || {})) {
+      const [day, type, ok] = k.split("/");
+      if (day < from || !out[type]) continue;
+      out[type].total += v; if (ok === "1") out[type].right += v;
+    }
+    return out;
+  }
+  // Phiếu bé ngoan suy ra từ tiến độ, không lưu riêng. best: kỷ lục nối từ, mili giây
+  function badges(state, sets, words) {
+    const learned = Object.keys(state.words || {}).filter((id) => words[id]).length, run = longest(state), days = Object.values(state.days || {}).filter((n) => n > 0).length;
+    const full = Math.max(0, ...sets.map((s) => s.ids.filter((id) => (state.words || {})[id]).length / s.ids.length)), match = (state.best || {}).match || 0;
+    const step = (have, need) => ({ have: Math.min(have, need), need, done: have >= need });
+    return [
+      ...[10, 50, 100, 300, 1000].map((n) => ({ id: "w" + n, name: `Học ${n.toLocaleString("vi-VN")} từ`, ...step(learned, n) })),
+      ...[3, 7, 30].map((n) => ({ id: "s" + n, name: `Học ${n} ngày liền`, ...step(run, n) })),
+      ...[20, 100].map((n) => ({ id: "d" + n, name: `Đủ ${n} buổi học`, ...step(days, n) })),
+      { id: "set", name: "Học hết một bộ từ", unit: "%", ...step(Math.floor(full * 100), 100) },
+      { id: "match", name: "Nối từ dưới 20 giây", have: 0, need: 0, done: match > 0 && match < 20000 },
+    ];
+  }
+
+  const api = { DAY, INTERVALS, DEFAULTS, STAGES, norm, mask, hint, hide, askVi, shuffle, createSession, applyResult, createStore, dueIds, newIds, streak, dayKey, clozeOf, hardIds, history, forecast, longest, accuracy, badges };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.Session = api;
 })(this);

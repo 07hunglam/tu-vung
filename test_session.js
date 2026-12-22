@@ -2,7 +2,7 @@
 const A = require("assert"), S = require("./static/session.js");
 function rngOf(seed) { return () => ((seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648); }
 const words = {};
-for (let i = 0; i < 30; i++) words["w" + i] = { w: "word" + i, pos: i % 3 ? "noun" : "verb", vi: "nghĩa " + (i % 25), en: "def " + i };
+for (let i = 0; i < 30; i++) words["w" + i] = { w: "word" + i, pos: i % 3 ? "noun" : "verb", vi: "nghĩa " + (i % 25), en: "def " + i, ex: `Please say word${i} again.` };
 const pool = Object.keys(words), ids = ["w0", "w1", "w2", "w3", "w4"];
 const mk = (o = {}) => S.createSession({ words, ids, mode: "review", settings: S.DEFAULTS, pool, rng: rngOf(7), ...o });
 const good = (s) => { const c = s.current(); return c.options ? c.options.findIndex((o) => o.ok) : c.word.w; };
@@ -38,7 +38,7 @@ A.strictEqual(s.current().copy, true);
 // Lựa chọn: 4 đáp án khác nhau, đúng một đáp án đúng, không lẫn nghĩa của chính từ đó
 for (let n = 1; n <= 500; n++) {
   s = mk({ rng: rngOf(n), ids: ["w" + (n % 30)] });
-  for (const t of ["meaning", "word"]) {
+  for (const t of ["meaning", "word", "cloze"]) {
     const c = s.current(); A.strictEqual(c.type, t);
     A.strictEqual(new Set(c.options.map((o) => S.norm(o.text))).size, 4);
     A.strictEqual(c.options.filter((o) => o.ok).length, 1);
@@ -50,7 +50,7 @@ for (let n = 1; n <= 500; n++) {
 // Bỏ qua từ, bỏ phần nghe
 s = mk(); A.strictEqual(s.skip(), "w0"); s.skipListening(); seen = [];
 while (!s.done) { seen.push(s.current().type); s.answer(good(s)); s.next(); }
-A(!seen.includes("listen")); A(!s.results().right.includes("w0")); A.strictEqual(seen.length, 12);
+A(!seen.includes("listen")); A(!s.results().right.includes("w0")); A.strictEqual(seen.length, 16);
 s = mk({ ids: ["w0"] }); s.skip(); A(s.done); A.deepStrictEqual(s.results(), { right: [], wrong: [] });
 s = mk({ settings: { ...S.DEFAULTS, review: { listen: 1 } } }); s.skipListening(); A(s.done);
 A.deepStrictEqual(s.results(), { right: [], wrong: [] }, "chưa trả lời gì thì không lên level");
@@ -71,6 +71,37 @@ A.strictEqual(r.days["2026-12-22"], 4); A.strictEqual(S.streak(r, now), 1); A.st
   const W1 = { a: { w: "cat", vi: "mèo", en: "pet", pos: "noun" } }, c = S.createSession({ words: W1, ids: ["a"], mode: "review", settings: { ...S.DEFAULTS, review: { meaning: 0, word: 0, listen: 0, write: 1 } } });
   A.deepStrictEqual(c.results().right, []); c.answer("dog"); A.deepStrictEqual(c.results().right, []); c.next();
   c.answer("cat"); A.deepStrictEqual(c.results().right, ["a"]); c.next(); A.deepStrictEqual(c.results().right, ["a"]);
+}
+
+// Điền vào câu: che được thì hỏi câu, không thì quay về chọn từ
+A.strictEqual(S.clozeOf({ w: "run", ex: "I must run." }), ""); A.strictEqual(S.clozeOf({ w: "run", ex: "He ran to school yesterday." }), ""); A.strictEqual(S.clozeOf({ w: "run", ex: "" }), "");
+A.strictEqual(S.clozeOf({ w: "stop", ex: "The bus stopped near my house." }), "The bus ___ near my house.");
+{
+  const W = { a: { w: "cat", vi: "mèo", en: "pet", pos: "noun", ex: "" } }, one = { ...S.DEFAULTS, practice: { cloze: 1 } };
+  A.strictEqual(S.createSession({ words: W, ids: ["a"], mode: "practice", settings: one }).current().type, "word");
+  const c = S.createSession({ words, ids: ["w0"], mode: "practice", settings: one, pool }); A.strictEqual(c.current().prompt, "Please say ___ again.");
+  c.answer(bad(c)); c.next(); c.answer(good(c)); c.next(); A.deepStrictEqual(c.results(), { right: [], wrong: ["w0"] }, "luyện thêm: sai một lần là sai"); A.strictEqual(c.wrongOf("w0"), 1);
+}
+
+// Luyện thêm: có tính ngày học và điểm từng dạng, không đổi mức nhớ hay lịch ôn
+{
+  const p = S.applyResult(st, { right: ["a"], wrong: ["c"], miss: { a: 0, c: 1 }, marks: { "cloze/1": 1, "cloze/0": 1 } }, now, { practice: true });
+  A.deepStrictEqual(p.words, st.words); A.strictEqual(p.days["2026-12-22"], 2); A.deepStrictEqual(p.miss, { c: 1 }); A.deepStrictEqual(S.hardIds(p), []);
+  const q = S.applyResult(p, { right: [], wrong: ["c"], miss: { c: 9 }, marks: { "cloze/0": 2 } }, now, { practice: true });
+  A.strictEqual(q.miss.c, 6); A.deepStrictEqual(S.hardIds(q), ["c"]); A.deepStrictEqual(S.hardIds({ ...q, skipped: { c: true } }), []);
+  A.deepStrictEqual(S.accuracy(q, now, 30).cloze, { right: 1, total: 4 }); A.strictEqual(S.accuracy(q, day(30), 30).cloze.total, 0); A.strictEqual(S.accuracy(q, day(29), 30).cloze.total, 4);
+  A.deepStrictEqual(S.applyResult(q, { right: [], wrong: [] }, day(91)).marks, {}); A.strictEqual(S.applyResult({ miss: { c: 1 } }, { right: ["c"], wrong: [], miss: { c: 0 } }, now).miss.c, undefined);
+}
+// Số liệu
+{
+  const f = S.forecast({ words: { a: { due: 0 }, b: { due: now }, c: { due: day(1) }, d: { due: day(13) }, e: { due: day(14) }, z: { due: 0 } }, skipped: { z: true } }, ["a", "a", "b", "c", "d", "e", "z", "la"], now, 14);
+  A.deepStrictEqual(f.map((x) => x.n), [2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]);
+  const H = { days: { "2026-12-22": 4, "2026-12-20": 1, "2026-12-08": 9 } }, l = S.history(H, now, 14);
+  A.strictEqual(l.length, 14); A.strictEqual(l[13].n, 4); A.strictEqual(l[11].n, 1); A.strictEqual(l.reduce((x, y) => x + y.n, 0), 5);
+  A.strictEqual(S.longest({ days: { "2026-12-31": 1, "2027-01-01": 2, "2027-01-02": 1, "2027-01-05": 1, "2027-01-06": 0 } }), 3); A.strictEqual(S.longest({}), 0);
+  const B = (x, sets = [{ ids: ["w0", "w1"] }]) => S.badges(x, sets, words).filter((y) => y.done).map((y) => y.id);
+  A.deepStrictEqual(B({}), []); A.deepStrictEqual(B({ words: { w0: {}, la: {} } }), []); A.deepStrictEqual(B({ words: { w0: {}, w1: {} }, best: { match: 19999 } }), ["set", "match"]);
+  A.deepStrictEqual(B({ words: Object.fromEntries(pool.slice(2, 12).map((i) => [i, {}])), best: { match: 20000 } }), ["w10"]);
 }
 
 // Định nghĩa không được lộ từ

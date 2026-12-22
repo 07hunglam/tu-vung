@@ -2,7 +2,7 @@
 const LV = ["Quên", "Khó", "Chưa ổn", "Tạm ổn", "Tốt", "Nhớ sâu"];
 const POS_VI = { noun: "danh từ", verb: "động từ", adjective: "tính từ", adverb: "trạng từ", preposition: "giới từ", pronoun: "đại từ", determiner: "từ hạn định", conjunction: "liên từ", interjection: "thán từ", number: "số từ", phrase: "cụm từ", name: "tên riêng" };
 const app = document.getElementById("app"), toastEl = document.getElementById("toast");
-let WORDS = {}, SETS = [], state = {}, onKey = null;
+let WORDS = {}, SETS = [], state = {}, onKey = null, onLeave = null;
 
 // ---------- tiện ích ----------
 function h(tag, props, ...kids) {
@@ -26,7 +26,7 @@ const clone = (x) => JSON.parse(JSON.stringify(x));
 
 function fill(s) {
   const d = clone(Session.DEFAULTS), t = s.settings || {};
-  return { words: {}, skipped: {}, starred: {}, mySets: [], days: {}, custom: [], ...s, settings: { ...d, ...t, new: { ...d.new, ...t.new }, review: { ...d.review, ...t.review } } };
+  return { words: {}, skipped: {}, starred: {}, mySets: [], days: {}, marks: {}, miss: {}, best: {}, custom: [], ...s, settings: { ...d, ...t, new: { ...d.new, ...t.new }, review: { ...d.review, ...t.review } } };
 }
 // Mọi thay đổi tiến độ đi qua change(); sửa thẳng state thì sẽ mất khi có hai tab
 const store = Session.createStore({
@@ -151,20 +151,20 @@ function wall(learned, ids, now) {
   return h("ul", { class: "wall" }, [...new Set(short([...due.slice(0, 40), ...rest.slice(0, 40), ...Session.newIds(state, ids).slice(0, 40)]))].slice(0, 9).map((i) => item(i, lvOf(i))));
 }
 function home() {
-  const ids = myIds(), now = Date.now(), learnedIds = Object.keys(state.words).filter((i) => WORDS[i]);
-  const due = Session.dueIds(state, learnedIds, now).length, fresh = Session.newIds(state, ids).length, streak = Session.streak(state, now);
-  const today = state.days[Session.dayKey(now)] || 0;
-  const any = learnedIds.length > 0;
+  const ids = myIds(), now = Date.now(), learned = learnedIds();
+  const due = Session.dueIds(state, learned, now).length, fresh = Session.newIds(state, ids).length, streak = Session.streak(state, now);
+  const any = learned.length > 0;
   const head = due ? `${due} từ đang chờ bạn ôn` : any ? "Hôm nay không còn từ nào đến hạn" : "Học từ mới, ôn đúng lúc sắp quên";
   const sub = due ? "Trả lời đúng thì từ lên một mức và lâu hơn mới phải ôn lại." : any ? "Học thêm từ mới, hoặc nghỉ." : "Mỗi từ được tô theo mức nhớ của bạn, từ Quên đến Nhớ sâu.";
   const day = new Intl.DateTimeFormat("vi-VN", { weekday: "long" }).format(now), d = new Date(now);
   show(Backend.problem && h("div", { class: "card err", role: "alert", style: "margin-bottom:20px" }, Backend.problem + " ", h("a", { href: "#/settings" }, "Mở Cài đặt")), h("p", { class: "date" }, `${day}, ngày ${d.getDate()} tháng ${d.getMonth() + 1} năm ${d.getFullYear()}`),
     h("section", { class: "hero" },
-      h("div", null, h("h1", null, head), h("p", null, sub), any && h("p", null, `Chuỗi ${streak} ngày, hôm nay ${today} từ.`),
+      h("div", null, h("h1", null, head), h("p", null, sub), any && streak > 1 && h("p", null, `Bạn đã học ${streak} ngày liền.`),
         h("div", { class: "row" }, any && h("button", { type: "button", class: due ? "cta" : "ghost", disabled: !due, onclick: () => go("#/learn?mode=review") }, "Luyện tập"),
           h("button", { type: "button", class: due ? "ghost" : "cta", onclick: () => go(ids.length ? "#/learn?mode=new" : "#/explore") }, ids.length ? `Học từ mới (còn ${fresh})` : "Chọn bộ từ đầu tiên"))),
-      h("div", { class: "scene" }, wall(learnedIds, ids, now), art("plane", "plane"), art("star", "star"), art("bulb", "bulb"), art(due || !any ? "happy" : "sleep", "pal"))),
-    h("section", null, h("div", { class: "row between" }, h("h2", null, `${learnedIds.length} từ đã học`), h("div", { class: "row" }, h("a", { href: "#/learned" }, "Các từ đã học"), h("a", { href: "#/skipped" }, "Các từ bỏ qua"))), chart(learnedIds)),
+      h("div", { class: "scene" }, wall(learned, ids, now), art("plane", "plane"), art("star", "star"), art("bulb", "bulb"), art(due || !any ? "happy" : "sleep", "pal"))),
+    h("div", { class: "duo" }, weekCard(now), wordOfDay(now)), any && practiceNotes(),
+    h("section", null, h("div", { class: "row between" }, h("h2", null, `${vn(learned.length)} từ đã học`), h("div", { class: "row" }, h("a", { href: "#/stats" }, "Thống kê"), h("a", { href: "#/learned" }, "Các từ đã học"), h("a", { href: "#/skipped" }, "Các từ bỏ qua"))), chart(learned)),
     h("section", null, h("div", { class: "row between" }, h("h2", null, "Kho từ của bạn"), h("a", { href: "#/explore" }, "Khám phá bộ từ")), mySets().length ? h("div", { class: "grid" }, mySets().map(setCard)) : h("div", { class: "row" }, art("sleep", "small"), h("p", null, "Kho đang trống. Vào Khám phá bộ từ để thêm."))),
     Backend.notice && !(Sync && Sync.code) && h("p", { class: "dim" }, (Sync && Sync.error || Backend.notice) + " ", h("a", { href: Sync ? "#/account" : "#/settings" }, Sync ? "Đăng nhập để học trên nhiều máy" : "Sao lưu")),
     Account && h("p", { class: "dim" }, h("a", { href: "#/sources" }, "Nguồn và giấy phép")));
@@ -178,7 +178,7 @@ function explore() {
     if (!box.firstChild) box.append(h("p", { class: "dim" }, "Không có bộ từ nào khớp."));
   };
   q.oninput = draw; draw();
-  show(title("Khám phá bộ từ", "books"), h("p", { style: "margin-bottom:28px" }, q), box);
+  show(title("Khám phá bộ từ", "books"), h("p", null, q), h("p", { style: "margin-bottom:28px" }, h("a", { href: "#/custom" }, "Tự tạo bộ từ của bạn")), box);
 }
 function setPage(id) {
   const s = setOf(id);
@@ -204,28 +204,41 @@ function setPage(id) {
     h("div", { class: "row", style: "margin-bottom:16px;flex-wrap:nowrap" }, q, h("div", { style: "flex:none" }, lv)), h("p", null, star), box);
 }
 function learn(params) {
-  const s = params.get("set") && setOf(params.get("set")), mode = params.get("mode") === "new" ? "new" : "review", cfg = state.settings, now = Date.now();
-  const base = s ? s.ids : mode === "new" ? myIds() : Object.keys(state.words).filter((i) => WORDS[i]);
-  let ids = mode === "new" ? Session.newIds(state, base) : Session.dueIds(state, base, now);
+  const extra = params.get("mode") === "practice" && Object.hasOwn(PRACTICE, params.get("kind")) && PRACTICE[params.get("kind")];
+  const s = !extra && params.get("set") && setOf(params.get("set")), mode = extra ? "practice" : params.get("mode") === "new" ? "new" : "review", now = Date.now();
+  const cfg = extra ? { ...state.settings, practice: extra.plan } : state.settings, name = extra ? extra.name : s ? s.name : mode === "new" ? "Học từ mới" : "Luyện tập";
+  const base = extra ? extra.ids() : s ? s.ids : mode === "new" ? myIds() : Object.keys(state.words).filter((i) => WORDS[i]);
+  let ids = extra ? (extra === PRACTICE.hard ? base : Session.shuffle(base, Math.random)) : mode === "new" ? Session.newIds(state, base) : Session.dueIds(state, base, now);
   if (mode === "new" && cfg.randomNew) ids = Session.shuffle(ids, Math.random);
   ids = ids.slice(0, mode === "new" ? cfg.newMax : cfg.reviewMax);
   const back = s ? "#/set/" + s.id : "#/";
-  if (!ids.length) return show(art("sleep", "big"), h("h1", null, mode === "new" ? "Hết từ mới" : "Không còn từ đến hạn"), h("p", null, mode === "new" ? "Bạn đã học hết từ trong phần này." : "Quay lại khi có từ đến hạn, hoặc học thêm từ mới."), h("a", { class: "btn", href: back }, "Quay lại"));
-  const ses = Session.createSession({ words: WORDS, ids, mode, settings: cfg, pool: (s ? s.ids : base).length >= 20 ? (s ? s.ids : base) : Object.keys(WORDS) });
+  if (!ids.length) return show(art("sleep", "big"), h("h1", null, extra ? extra.name : mode === "new" ? "Hết từ mới" : "Không còn từ đến hạn"), h("p", null, extra ? extra.empty : mode === "new" ? "Bạn đã học hết từ trong phần này." : "Quay lại khi có từ đến hạn, hoặc học thêm từ mới."), h("a", { class: "btn", href: back }, "Quay lại"));
+  const ses = Session.createSession({ words: WORDS, ids, mode, settings: cfg, pool: base.length >= 20 ? base : Object.keys(WORDS) });
+  const had = new Set(myBadges().filter((b) => b.done).map((b) => b.id));
   const fillBar = h("i"), slot = h("div"), head = h("h2", { style: "margin:0" });
   const skip = h("button", { type: "button", onclick: () => { const id = ses.skip(); if (id) { setFlag("skipped", id, true); saveQuiet(); step(); } } }, "Bỏ qua từ này");
-  show(h("div", { class: "study" }, h("div", { class: "row between" }, h("h1", { style: "margin:0" }, s ? s.name : mode === "new" ? "Học từ mới" : "Luyện tập"), h("a", { class: "btn", href: back }, "Thoát")),
+  show(h("div", { class: "study" }, h("div", { class: "row between" }, h("h1", { style: "margin:0" }, name), h("a", { class: "btn", href: back }, "Thoát")),
     h("div", { class: "bar", role: "progressbar", "aria-label": "Tiến độ phiên học", "aria-valuemin": 0, "aria-valuemax": 100 }, fillBar), h("div", { class: "row between" }, head, skip), slot), art("ruler", "desk-l"), art("books", "desk-r"));
   const barEl = fillBar.parentNode;
 
   const saved = new Set();
+  let marks = {}; // kết quả từng dạng bài, ghi cùng lúc với từ vừa xong
   // Lưu ngay khi xong từng từ, thoát giữa chừng không mất
+  // Câu đã trả lời của từ chưa xong cũng vào thống kê, kể cả khi thoát giữa chừng
+  function flushMarks() {
+    if (!Object.keys(marks).length) return false;
+    const res = { right: [], wrong: [], marks }, now = Date.now();
+    marks = {}; change((s) => Session.applyResult(s, res, now));
+    return true;
+  }
+  onLeave = () => { if (flushMarks()) saveQuiet(); };
   function commit() {
     const all = ses.results(), res = { right: all.right.filter((i) => !saved.has(i)), wrong: all.wrong.filter((i) => !saved.has(i)) };
     if (!res.right.length && !res.wrong.length) return;
     [...res.right, ...res.wrong].forEach((i) => saved.add(i));
+    res.miss = Object.fromEntries([...res.right, ...res.wrong].map((i) => [i, ses.wrongOf(i)])); res.marks = marks; marks = {};
     const now = Date.now();
-    change((s) => Session.applyResult(s, res, now));
+    change((s) => Session.applyResult(s, res, now, { practice: !!extra }));
     if (!ses.done) saveQuiet();
   }
   function step() {
@@ -244,7 +257,7 @@ function learn(params) {
       return;
     }
     if (c.options) {
-      head.textContent = c.type === "meaning" ? "Chọn nghĩa đúng" : "Chọn từ đúng";
+      head.textContent = c.type === "meaning" ? "Chọn nghĩa đúng" : c.type === "cloze" ? "Chọn từ điền vào câu" : "Chọn từ đúng";
       const btns = c.options.map((o, i) => h("button", { type: "button", onclick: () => pick(i) }, h("kbd", null, i + 1), h("span", null, o.text)));
       const pick = (i) => {
         if (ses.answered || !btns[i]) return;
@@ -252,7 +265,7 @@ function learn(params) {
         btns.forEach((b, j) => { b.disabled = true; const m = c.options[j].ok ? "right" : j === i && "wrong"; if (m) { b.classList.add(m); b.append(art(m === "right" ? "ok" : "no", "mark")); } });
         feedback(r);
       };
-      slot.replaceChildren(h("div", { class: "ask" }, c.type === "meaning" ? [h("p", { class: "w" }, hl(x.w, lvOf(c.id))), h("p", null, posTag(x)), ipaRow(x)] : [h("p", { class: "m" }, c.prompt), h("p", { style: "margin:0" }, posTag(x))]), h("div", { class: "opts" }, btns));
+      slot.replaceChildren(h("div", { class: "ask" }, c.type === "meaning" ? [h("p", { class: "w" }, hl(x.w, lvOf(c.id))), h("p", null, posTag(x)), ipaRow(x)] : [h("p", { class: "m", lang: c.type === "cloze" ? "en" : null }, c.prompt), c.type === "cloze" && h("p", null, "Nghĩa cần điền: ", Session.askVi(x)), h("p", { style: "margin:0" }, posTag(x))].filter(Boolean)), h("div", { class: "opts" }, btns));
       onKey = (e) => { if (/^[1-4]$/.test(e.key)) { e.preventDefault(); pick(+e.key - 1); } };
       if (c.type === "meaning" && cfg.autoSpeak) say(0.9);
       app.focus({ preventScroll: true });
@@ -273,6 +286,7 @@ function learn(params) {
     if (c.type === "listen") say(0.9);
   }
   function feedback(r) {
+    const k = `${ses.current().type}/${+r.correct}`; marks[k] = (marks[k] || 0) + 1;
     commit();
     skip.disabled = true;
     const b = h("button", { type: "button", class: "primary", onkeydown: (e) => { if (e.repeat) e.preventDefault(); }, onclick: () => { if (!ses.answered) return; ses.next(); step(); } }, "Tiếp tục");
@@ -284,18 +298,18 @@ function learn(params) {
     setTimeout(arm, 250);
   }
   function finish() {
-    onKey = null;
+    onKey = null; flushMarks();
     const res = ses.results();
     const msg = h("div", { "aria-live": "polite" });
     const trySave = () => save().then(() => msg.replaceChildren(), (e) => msg.replaceChildren(h("div", { class: "card err" }, h("p", null, "Chưa lưu được kết quả: " + e.message + `. Đừng đóng trang này. ${Backend.saveHint} Rồi bấm Thử lưu lại.`), h("button", { type: "button", onclick: trySave }, "Thử lưu lại"))));
     trySave();
     const list = (l) => l.length ? h("ol", { class: "res" }, l.map((i) => h("li", null, hl(WORDS[i].w, lvOf(i)), lvTag(i)))) : h("p", { class: "dim" }, "Không có từ nào.");
     const good = res.right.length, total = good + res.wrong.length;
-    const remark = !total ? "Chưa chấm từ nào trong phiên này." : good === total ? "Đúng hết. Giữ phong độ nhé!" : good * 2 >= total ? "Khá tốt. Xem lại mấy từ sai rồi học tiếp." : "Cần ôn thêm. Các từ sai sẽ sớm gặp lại.";
+    const remark = !total ? "Chưa chấm từ nào trong phiên này." : good === total ? "Đúng hết. Giữ phong độ nhé!" : good * 2 >= total ? "Khá tốt. Xem lại mấy từ sai rồi học tiếp." : extra ? "Cần luyện thêm. Xem lại các từ sai nhé." : "Cần ôn thêm. Các từ sai sẽ sớm gặp lại.";
     const again = h("button", { type: "button", class: "primary", onclick: () => learn(params) }, "Học tiếp");
     show(h("div", { class: "study" }, h("h1", null, "Kết quả luyện tập"),
-      h("div", { class: "marks" }, h("div", null, h("h2", null, "Điểm"), h("p", { class: "score", "aria-label": `Đúng ${good} trên ${total} từ` }, `${good}/${total}`, art("ring"))), h("div", null, h("h2", null, "Lời phê"), h("p", { class: "remark" }, remark)), art(good * 2 >= total ? "happy" : "oops", "pal")), msg, h("div", { class: "row", style: "margin-bottom:20px" }, again, h("a", { class: "btn", href: "#/" }, "Trở về trang chính")),
-      h("div", { class: "grid" }, h("section", { class: "card" }, h("h2", null, "Danh sách đúng"), h("p", { class: "dim" }, "Lên một level, ôn lại sau lâu hơn."), list(res.right)), h("section", { class: "card" }, h("h2", null, "Danh sách sai"), h("p", { class: "dim" }, "Sai từ 3 lần trong phiên, về Lv.1."), list(res.wrong)))));
+      h("div", { class: "marks" }, h("div", null, h("h2", null, "Điểm"), h("p", { class: "score", "aria-label": `Đúng ${good} trên ${total} từ` }, `${good}/${total}`, art("ring"))), h("div", null, h("h2", null, "Lời phê"), h("p", { class: "remark" }, remark)), art(good * 2 >= total ? "happy" : "oops", "pal")), msg, newSlips(had), h("div", { class: "row", style: "margin-bottom:20px" }, again, h("a", { class: "btn", href: "#/" }, "Trở về trang chính")),
+      h("div", { class: "grid" }, h("section", { class: "card" }, h("h2", null, "Danh sách đúng"), h("p", { class: "dim" }, extra ? "Trả lời đúng ngay từ lần đầu." : "Lên một level, ôn lại sau lâu hơn."), list(res.right)), h("section", { class: "card" }, h("h2", null, "Danh sách sai"), h("p", { class: "dim" }, extra ? "Sai ít nhất một lần. Mức nhớ giữ nguyên." : "Sai từ 3 lần trong phiên, về Lv.1."), list(res.wrong)))));
     again.focus();
   }
   step();
@@ -356,7 +370,7 @@ function custom() {
     custom();
     toast(`Đã thêm ${items.length} từ vào ${c.name}.` + (bad.length ? ` Thiếu nghĩa nên bỏ: ${bad.slice(0, 5).join(", ")}.` : ""));
   };
-  const drop = (c) => { if (!confirm(`Xóa bộ "${c.name}" cùng tiến độ ${Object.keys(c.words).length} từ trong đó? Không hoàn tác được.`)) return; change((s) => { for (const i of Object.keys(c.words)) for (const k of ["words", "starred", "skipped"]) delete s[k][i]; s.custom = s.custom.filter((z) => z.id !== c.id); }); for (const i of Object.keys(c.words)) delete WORDS[i]; saveQuiet(); sidebar(); custom(); };
+  const drop = (c) => { if (!confirm(`Xóa bộ "${c.name}" cùng tiến độ ${Object.keys(c.words).length} từ trong đó? Không hoàn tác được.`)) return; change((s) => { for (const i of Object.keys(c.words)) for (const k of ["words", "starred", "skipped", "miss"]) delete s[k][i]; s.custom = s.custom.filter((z) => z.id !== c.id); }); for (const i of Object.keys(c.words)) delete WORDS[i]; saveQuiet(); sidebar(); custom(); };
   show(title("Tự tạo bộ từ", "note"), h("form", { class: "card", style: "display:grid;gap:14px;margin-bottom:28px", onsubmit: add }, h("label", null, "Thêm vào", pickSet), nameBox, h("label", null, "Mỗi dòng một từ. Chỉ cần gõ từ nếu nó có trong từ điển; nếu không: từ | nghĩa Việt | định nghĩa Anh | ví dụ", ta), msg, h("div", null, h("button", { class: "primary" }, "Thêm từ"))),
     state.custom.length > 0 && h("section", null, h("h2", null, "Bộ đã tạo"), state.custom.map((c) => h("div", { class: "row between card", style: "margin-bottom:10px" }, h("a", { href: "#/set/" + c.id }, c.name), h("span", null, Object.keys(c.words).length + " từ"), h("button", { type: "button", onclick: () => drop(c) }, "Xóa bộ")))));
 }
@@ -419,14 +433,14 @@ function settings() {
     for (const k of Object.keys(c)) if (typeof c[k] === "object") { for (const j of Object.keys(c[k])) if (c[k][j] !== was[k][j]) t[k][j] = c[k][j]; } else if (c[k] !== was[k]) t[k] = c[k];
     s.settings = t;
   };
-  const num = (get, set, max, label) => h("input", { type: "number", min: 0, max, value: get, "aria-label": label, onchange: (e) => { const v = Math.max(+(max === 50), Math.min(max, Math.round(+e.target.value) || 0)); e.target.value = v; set(v); } });
-  const names = { meaning: "Chọn nghĩa", word: "Chọn từ", listen: "Nghe", write: "Viết" };
+  const num = (get, set, max, label) => h("input", { type: "number", min: +(max >= 50), max, value: get, "aria-label": label, onchange: (e) => { const v = Math.max(+(max >= 50), Math.min(max, Math.round(+e.target.value) || 0)); e.target.value = v; set(v); } });
+  const names = TYPE_VI;
   const tick = (k, t) => h("label", { class: "row", style: "padding:6px 0" }, h("input", { type: "checkbox", checked: c[k], onchange: (e) => (c[k] = e.target.checked) }), t);
   const file = h("input", { type: "file", accept: ".json,application/json", "aria-label": "Chọn file tiến độ" });
   file.onchange = async () => {
     try {
       const s = JSON.parse(await file.files[0].text()), obj = (x) => x && typeof x === "object" && !Array.isArray(x);
-      if (!obj(s) || !obj(s.words) || !Object.values(s.words).every((p) => obj(p) && p.lv >= 1 && p.lv <= 6 && Number.isFinite(p.due)) || !["mySets", "custom"].every((k) => s[k] === undefined || Array.isArray(s[k])) || !["skipped", "starred", "days", "settings"].every((k) => s[k] === undefined || obj(s[k])) || !(s.custom || []).every((b) => obj(b) && obj(b.words) && Object.values(b.words).every((x) => obj(x) && x.w && x.vi && x.en))) throw new Error("không đúng định dạng");
+      if (!obj(s) || !obj(s.words) || !Object.values(s.words).every((p) => obj(p) && p.lv >= 1 && p.lv <= 6 && Number.isFinite(p.due)) || !["mySets", "custom"].every((k) => s[k] === undefined || Array.isArray(s[k])) || !["skipped", "starred", "days", "settings", "marks", "miss", "best"].every((k) => s[k] === undefined || obj(s[k])) || !["marks", "miss", "best"].every((k) => Object.values(s[k] || {}).every((n) => Number.isFinite(n) && n >= 0)) || !(s.custom || []).every((b) => obj(b) && obj(b.words) && Object.values(b.words).every((x) => obj(x) && x.w && x.vi && x.en))) throw new Error("không đúng định dạng");
       if (!confirm(`Thay tiến độ hiện tại (${Object.keys(state.words).length} từ) bằng file này (${Object.keys(s.words).length} từ)?` + (Account && Account.name ? " Bạn đang đăng nhập nên file sẽ được gộp với tiến độ trên server." : ""))) return;
       change((cur) => ({ ...fill(clone(s)), rev: cur.rev, log: cur.log })); if (Sync) Sync.rebase(); sidebar(); settings(); save().then(() => toast("Đã nhập tiến độ."), (x) => toast("Đã nhập nhưng chưa lưu được: " + x.message));
     } catch (e) { toast("Không nhập được: " + e.message); }
@@ -436,7 +450,7 @@ function settings() {
     h("section", { class: "card" }, h("h2", null, "Mỗi phiên học"), h("table", null, h("thead", null, h("tr", null, h("td"), h("th", { scope: "col" }, "Từ mới"), h("th", { scope: "col" }, "Từ ôn lại"))), h("tbody", null,
       h("tr", null, h("th", { scope: "row" }, "Số từ tối đa"), h("td", null, num(c.newMax, (v) => (c.newMax = v), 50, "Số từ mới tối đa")), h("td", null, num(c.reviewMax, (v) => (c.reviewMax = v), 50, "Số từ ôn tối đa"))),
       Session.STAGES.map((t) => h("tr", null, h("th", { scope: "row" }, names[t] + " (số lần)"), ["new", "review"].map((m) => h("td", null, num(c[m][t], (v) => (c[m][t] = v), 5, `${names[t]}, ${m === "new" ? "từ mới" : "từ ôn"}`)))))))),
-    h("section", { class: "card" }, h("h2", null, "Chung"), tick("randomNew", "Chọn từ mới ngẫu nhiên"), tick("autoSpeak", "Tự động phát âm"), tick("rewriteFirst", "Lần đầu được nhìn từ để chép lại")),
+    h("section", { class: "card" }, h("h2", null, "Chung"), h("label", { class: "row", style: "padding:6px 0" }, num(c.goal, (v) => (c.goal = v), 200, "Mục tiêu mỗi ngày"), "từ mỗi ngày là mục tiêu"), tick("randomNew", "Chọn từ mới ngẫu nhiên"), tick("autoSpeak", "Tự động phát âm"), tick("rewriteFirst", "Lần đầu được nhìn từ để chép lại")),
     h("button", { class: "primary" }, "Lưu cài đặt")),
     h("section", { class: "card", style: "margin-top:28px" }, h("h2", null, "Sao lưu tiến độ"), h("p", { class: "dim" }, Backend.where), h("div", { class: "row" }, h("button", { type: "button", onclick: dl }, "Xuất file"), h("label", null, "Nhập file", file))),
     Account && h("p", { class: "dim", style: "margin-top:28px" }, h("a", { href: "#/sources" }, "Nguồn và giấy phép")));
@@ -473,13 +487,15 @@ function mark() { for (const a of document.querySelectorAll("header a:not(.brand
 function route() {
   toastEl.textContent = "";
   onKey = null;
+  if (onLeave) onLeave();
+  onLeave = null;
   if (window.speechSynthesis) speechSynthesis.cancel();
   const [path, qs] = (location.hash.slice(1) || "/").split("?"), [, page, id] = path.split("/");
   const listPage = (t, ids, e) => show(title(t, "star"), wordList(ids, e));
-  ({ "": home, explore, search, custom, settings, sources, account: () => account(), set: () => setPage(id), flash: () => flash(id), learn: () => learn(new URLSearchParams(qs)),
+  ({ "": home, explore, stats, match, search, custom, settings, sources, account: () => account(), set: () => setPage(id), flash: () => flash(id), learn: () => learn(new URLSearchParams(qs)),
     learned: () => listPage("Các từ đã học", Object.keys(state.words).filter((i) => WORDS[i]), "Chưa học từ nào."),
     skipped: () => listPage("Các từ bỏ qua", Object.keys(state.skipped).filter((i) => WORDS[i]), "Chưa bỏ qua từ nào.") }[page || ""] || home)();
-  document.body.classList.toggle("focus", page === "learn" || page === "flash");
+  document.body.classList.toggle("focus", page === "learn" || page === "flash" || page === "match");
   mark(); window.scrollTo(0, 0);
 }
 document.addEventListener("keydown", (e) => { if (onKey && !e.repeat && !e.ctrlKey && !e.altKey && !e.metaKey && !/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) onKey(e); });
@@ -492,6 +508,7 @@ document.addEventListener("keydown", (e) => { if (onKey && !e.repeat && !e.ctrlK
   }
   window.addEventListener("hashchange", route);
   sidebar(); route();
+  document.addEventListener("visibilitychange", () => { if (document.hidden && onLeave) onLeave(); }); // đóng tab hay chuyển app giữa phiên
   if (Sync) {
     const quiet = () => Sync.now().catch(() => {});
     let seen = Date.now();

@@ -56,6 +56,27 @@ const core = ({ rev, log, ...s }) => s;
   A.deepStrictEqual(core(a.st), core(b.st)); A.strictEqual(a.st.words["run#verb"].lv, 1); A.strictEqual(a.st.days[S.dayKey(T + 3 * DAY)], 3);
   const still = clone(core(a.st)); for (let i = 0; i < 3; i++) { await a.sync.now(); await b.sync.now(); } A.deepStrictEqual(core(b.st), still, "đồng bộ lặp lại không đổi gì");
 
+  // Điểm từng dạng bài, từ hay sai, kỷ lục: hai máy ngoại tuyến cùng thêm thì cộng đúng, không cộng hai lần
+  const ex = (d, miss, marks, best) => d.do((s) => ({ ...S.applyResult(s, { right: [], wrong: [], miss, marks }, T), best: { match: best } }));
+  await ex(a, { "dog#noun": 3 }, { "word/1": 2 }, 30000); await a.sync.now(); await b.sync.now(); A.strictEqual(b.st.miss["dog#noun"], 3);
+  await ex(a, { "dog#noun": 0 }, { "word/1": 1 }, 25000); await ex(b, { "dog#noun": 2 }, { "word/1": 4 }, 18000);
+  for (let i = 0; i < 2; i++) { await a.sync.now(); await b.sync.now(); }
+  A.deepStrictEqual(core(a.st), core(b.st)); A.strictEqual(a.st.marks[S.dayKey(T) + "/word/1"], 7); A.strictEqual(a.st.miss["dog#noun"], 4); A.strictEqual(a.st.best.match, 18000);
+
+  // Tab còn chạy bản cũ đẩy lại số cũ: không kéo lùi thống kê và kỷ lục, hai chiều ra cùng kết quả
+  {
+    const M = (b, m, t) => a.sync.merge(b && fill(b), fill(m), fill(t), S.INTERVALS, S.DEFAULTS), d0 = "2026-12-22/word/1", now2 = { marks: { [d0]: 5, "2026-12-22/listen/0": 2 }, best: { match: 9000 } };
+    const back = M(now2, now2, { marks: { [d0]: 3 }, best: { match: 30000 } }); A.deepStrictEqual([back.marks, back.best], [now2.marks, now2.best]);
+    A.strictEqual(M({ marks: { [d0]: 5 } }, { marks: { [d0]: 6 } }, { marks: { [d0]: 3 } }).marks[d0], 6); A.strictEqual(M({ marks: { [d0]: 5 } }, { marks: { [d0]: 6 } }, {}).marks[d0], 6);
+    A.deepStrictEqual(M({ marks: { "2026-09-22/word/1": 1, "2026-09-23/word/1": 1 } }, { marks: { [d0]: 1 } }, { marks: { "2026-09-22/word/1": 1, "2026-09-23/word/1": 1 } }).marks, { "2026-09-23/word/1": 1, [d0]: 1 }, "quá 90 ngày thì bỏ");
+    A.deepStrictEqual(M({ marks: { "2026-09-23/word/1": 1 } }, { marks: { "2026-09-23/word/1": 1, [d0]: 1 } }, { marks: { "2026-09-23/word/1": 1 } }).marks, { "2026-09-23/word/1": 1, [d0]: 1 });
+    A.deepStrictEqual(M(null, { marks: { abc: 1, [d0]: 1 } }, {}).marks, { [d0]: 1 }, "khóa lạ trong file sửa tay");
+    // Mốc do bản cũ lưu không có goal và cloze: máy vừa cập nhật không được đè cài đặt máy kia đã chỉnh
+    const { goal, ...oldS } = clone(S.DEFAULTS); delete oldS.new.cloze; delete oldS.review.cloze;
+    const theirs = { ...clone(S.DEFAULTS), goal: 30, review: { ...S.DEFAULTS.review, listen: 3 } }, r = a.sync.merge({ ...fill({}), settings: oldS }, fill({}), fill({ settings: theirs }), S.INTERVALS, S.DEFAULTS);
+    A.strictEqual(r.settings.goal, 30); A.strictEqual(r.settings.review.listen, 3);
+  }
+
   // Xóa lan sang máy kia: bỏ sao, bỏ khỏi kho, xóa bộ tự tạo
   await a.do((s) => ({ ...s, starred: { "dog#noun": true } })); await a.sync.now(); await b.sync.now(); A(b.st.starred["dog#noun"]);
   await b.do((s) => ({ ...s, starred: {}, mySets: s.mySets.filter((x) => x !== "it"), custom: [] })); await b.sync.now(); await a.sync.now();

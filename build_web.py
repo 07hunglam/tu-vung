@@ -15,7 +15,7 @@ ICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect x="8
 
 
 NAV_SOURCES = '    <a href="#/sources"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 1 0 .1 0ZM12 11v6M12 7.4v.2"/></svg>Nguồn</a>\n'
-NAV_ACCOUNT = '    <a href="#/account" id="acct"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4a4 4 0 1 0 .1 0ZM4.5 20.5q1-6.5 7.5-6.5t7.5 6.5"/></svg>Đăng nhập</a>\n'  # menu điện thoại đủ 6 ô, nên Nguồn chuyển xuống trang chính và Cài đặt
+NAV_ACCOUNT = '    <a href="#/account" id="acct"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4a4 4 0 1 0 .1 0ZM4.5 20.5q1-6.5 7.5-6.5t7.5 6.5"/></svg>Đăng nhập</a>\n'  # menu điện thoại đủ 6 ô (Tự tạo bộ từ ẩn ở đó, mở từ Khám phá), nên Nguồn chuyển xuống trang chính và Cài đặt
 
 
 def swap(text, old, new):
@@ -49,7 +49,7 @@ def main():
     d = data()
     dump = lambda o, **k: json.dumps(o, ensure_ascii=False, **k)
     files = {"index.html": html, "style.css": css, "icon.svg": ICON, "data.json": dump(d, separators=(",", ":"))}
-    copies = {n: SRC / n for n in ("app.js", "session.js", "doodles.js")} | {"backend.js": WEB / "backend.js", "sync.js": WEB / "sync.js", "account.js": WEB / "account.js"}
+    copies = {n: SRC / n for n in ("app.js", "stats.js", "session.js", "doodles.js")} | {"backend.js": WEB / "backend.js", "sync.js": WEB / "sync.js", "account.js": WEB / "account.js"}
     copies |= {f"fonts/{p.name}": p for p in (WEB / "fonts").iterdir()}
     (OUT / "fonts").mkdir(parents=True, exist_ok=True)
     for name, text in files.items():

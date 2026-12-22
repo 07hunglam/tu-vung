@@ -44,6 +44,15 @@ const createSync = (() => {
     }
     return out;
   }
+  // Số câu theo ngày chỉ tăng: bên kia thấp hơn mốc chung là do một tab còn chạy bản cũ đẩy lại số cũ, nên lấy mốc chung.
+  // Việc bỏ ngày cũ tính theo ngày mới nhất có trong dữ liệu, để hai máy ra cùng một kết quả
+  function mergeMarks(b, m, t, first) {
+    const up = (x) => { const o = { ...x }; for (const k of Object.keys(b)) o[k] = Math.max(o[k] || 0, b[k]); return o; };
+    const all = Object.fromEntries(Object.entries(mergeMap(b, up(m), up(t), (x, y, z) => (first ? Math.max(x, y) : Math.max(x, y, x + y - (z || 0))))).filter(([k]) => /^\d{4}-\d\d-\d\d\//.test(k))), last = Object.keys(all).sort().pop();
+    if (!last) return all;
+    const [y, mo, d] = last.slice(0, 10).split("-").map(Number), oldest = new Date(Date.UTC(y, mo - 1, d - 90)).toISOString().slice(0, 10);
+    return Object.fromEntries(Object.entries(all).filter(([k]) => k.slice(0, 10) >= oldest));
+  }
   const flat = (list) => Object.fromEntries((list || []).map((c) => [c.id, c]));
   function merge(base, mine, theirs, intervals, defaults) {
     const B = base || { settings: defaults }, // lần nối đầu: cài đặt còn mặc định thì nhường bên đã chỉnh
@@ -53,10 +62,17 @@ const createSync = (() => {
     out.words = mergeMap(B.words, mine.words, theirs.words, latest);
     for (const k of MAPS) out[k] = mergeMap(B[k], mine[k], theirs[k], (m) => m);
     out.days = mergeMap(B.days, mine.days, theirs.days, (m, t, b) => (base ? Math.max(m, t, m + t - (b || 0)) : Math.max(m, t)));
+    // Bộ đếm: cộng phần mỗi máy thêm vào. miss được phép giảm nên không lấy max như days
+    out.marks = mergeMarks(B.marks || {}, mine.marks || {}, theirs.marks || {}, !base);
+    out.miss = mergeMap(B.miss, mine.miss || {}, theirs.miss || {}, (m, t, b) => (base ? Math.max(1, Math.min(6, m + t - (b || 0))) : Math.max(m, t)));
+    const best = [mine, theirs, B].map((x) => (x.best || {}).match).filter((x) => x > 0);
+    out.best = best.length ? { match: Math.min(...best) } : {}; // kỷ lục thời gian, càng nhỏ càng tốt
     const set = (l) => Object.fromEntries((l || []).map((x) => [x, true]));
     out.mySets = Object.keys(mergeMap(set(B.mySets), set(mine.mySets), set(theirs.mySets), (m) => m));
     out.custom = Object.values(mergeMap(flat(B.custom), flat(mine.custom), flat(theirs.custom), (m, t, b) => ({ ...t, ...m, words: mergeMap((b || {}).words, m.words, t.words, (x) => x) })));
-    out.settings = mergeMap(B.settings, mine.settings, theirs.settings, (m) => m);
+    // Mốc lưu bởi bản cũ thiếu cài đặt mới: coi như mặc định, kẻo máy vừa cập nhật tưởng mình đã sửa rồi đè lên máy kia
+    const bs = B.settings || {}, D = defaults || {};
+    out.settings = mergeMap({ ...D, ...bs, new: { ...D.new, ...bs.new }, review: { ...D.review, ...bs.review } }, mine.settings, theirs.settings, (m) => m);
     return out;
   }
   const strip = ({ rev, log, ...rest }) => rest; // rev và log là chuyện riêng của từng trình duyệt
@@ -93,7 +109,7 @@ const createSync = (() => {
         const got = await call({ op: "get", id }), theirs = fill(strip(await open(code, got.d))), before = stable(strip(get()));
         let l = mine();
         if (!l) return;
-        const base = l.sent && same(l.sent, theirs) ? l.sent : l.base; // lần gửi trước đã tới nơi mà mất phản hồi
+        const base = l.sent && same(fill(copy(l.sent)), theirs) ? l.sent : l.base; // lần gửi trước đã tới nơi mà mất phản hồi
         change((s) => ({ ...merge(base, strip(s), copy(theirs), intervals, defaults), rev: s.rev, log: s.log })); // copy: state bị sửa tại chỗ
         await save();
         const reset = l.reset; // rebase() hoặc web/backend.js đặt lại mốc giữa chừng thì làm lại, đừng ghi đè
