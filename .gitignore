@@ -1,0 +1,12 @@
+# Tiến độ học riêng trên máy
+progress.json*
+# Sinh ra từ build_web.py
+dist/
+# Khóa và liên kết Vercel
+.env*
+.vercel/
+# Từ điển thô, tải lại được từ https://kaikki.org
+raw/*.gz
+_to_delete/
+__pycache__/
+node_modules/

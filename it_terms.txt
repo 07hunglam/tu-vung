@@ -1,0 +1,131 @@
+# topic lines start with "=", then: word | pos | nghĩa Việt | English definition | example
+= Nền tảng máy tính
+computer | noun | máy tính | an electronic machine that stores and processes data | My computer takes a minute to start.
+hardware | noun | phần cứng | the physical parts of a computer | The hardware is old, but it still runs well.
+software | noun | phần mềm | the programs that run on a computer | This software helps you edit photos.
+operating system | noun | hệ điều hành | the main software that controls a computer and runs other programs | Linux is a free operating system.
+processor | noun | bộ xử lý | the part of a computer that carries out instructions | A faster processor finishes the job sooner.
+memory | noun | bộ nhớ | the part of a computer that holds data while it is being used | The program needs more memory to run.
+storage | noun | nơi lưu trữ, dung lượng lưu trữ | the space where data is kept for a long time | My phone has run out of storage.
+device | noun | thiết bị | a piece of equipment made for a particular purpose | Connect your device to the network.
+peripheral | noun | thiết bị ngoại vi | a device connected to a computer, such as a mouse or printer | A keyboard is a common peripheral.
+file | noun | tệp tin | a collection of data stored under one name | Save the file before you close it.
+folder | noun | thư mục | a place on a computer where files are kept together | Put the photos in a new folder.
+backup | noun | bản sao lưu | a copy of data kept in case the original is lost | Make a backup every week.
+install | verb | cài đặt | to put a program on a computer so it can be used | You need to install the driver first.
+update | verb | cập nhật | to change something to the newest version | Please update the app before using it.
+default | noun | giá trị mặc định | the setting used when you do not choose one | The default is dark mode.
+interface | noun | giao diện | the way a user or program communicates with a system | The new interface is easier to use.
+terminal | noun | cửa sổ dòng lệnh | a window where you type text commands | Open the terminal and type the command.
+command | noun | lệnh | an instruction given to a computer | This command lists all the files.
+binary | adjective | (thuộc) nhị phân | using only the digits 0 and 1 | Computers store numbers in binary form.
+crash | verb | bị sập, ngừng đột ngột | to suddenly stop working | The app crashes when I open a large file.
+= Lập trình
+programming | noun | việc lập trình | the work of writing instructions for computers | She learned programming at school.
+source code | noun | mã nguồn | the text of a program as written by a programmer | The source code is available online.
+variable | noun | biến | a named place that holds a value in a program | Store the result in a variable.
+constant | noun | hằng số | a value that does not change while the program runs | Define the tax rate as a constant.
+function | noun | hàm | a named block of code that does one task | This function returns the larger number.
+parameter | noun | tham số | a value that a function expects to receive | The function takes one parameter.
+loop | noun | vòng lặp | code that repeats until a condition is met | The loop runs ten times.
+condition | noun | điều kiện | something that must be true for code to run | The condition checks if the list is empty.
+array | noun | mảng | an ordered group of values stored together | The array holds five numbers.
+string | noun | chuỗi ký tự | a sequence of characters | Convert the number to a string.
+integer | noun | số nguyên | a whole number | The age must be an integer.
+object | noun | đối tượng | a unit in a program that combines data and actions | Each user is stored as an object.
+class | noun | lớp (trong lập trình) | a template used to create objects | This class describes a bank account.
+inheritance | noun | tính kế thừa | a way for one class to take features from another | Inheritance helps us reuse code.
+library | noun | thư viện (lập trình) | a collection of ready-made code that programs can use | We used a library to draw the chart.
+framework | noun | bộ khung phát triển phần mềm | a ready structure on which software is built | The team chose a web framework.
+compiler | noun | trình biên dịch | a program that turns source code into machine code | The compiler found two errors.
+syntax | noun | cú pháp | the rules for writing code correctly | A missing bracket is a syntax error.
+debug | verb | gỡ lỗi | to find and fix errors in a program | It took two hours to debug the script.
+bug | noun | lỗi phần mềm | a mistake in a program | We fixed a bug in the login page.
+exception | noun | ngoại lệ | an unexpected event that interrupts a program | The program throws an exception if the file is missing.
+comment | noun | chú thích trong mã | a note in code that the computer ignores | Add a comment to explain this line.
+execute | verb | thực thi | to run a program or an instruction | The server executes the query.
+implement | verb | cài đặt, hiện thực hóa | to write the code that makes an idea work | We will implement the search feature next.
+= Thuật toán và dữ liệu
+algorithm | noun | thuật toán | a set of steps for solving a problem | This algorithm finds the shortest path.
+data structure | noun | cấu trúc dữ liệu | a way of organizing data so it can be used efficiently | A tree is a useful data structure.
+stack | noun | ngăn xếp | a structure where the last item added is removed first | Push the value onto the stack.
+queue | noun | hàng đợi | a structure where the first item added is removed first | The print jobs wait in a queue.
+graph | noun | đồ thị | a set of points connected by lines | A road map can be stored as a graph.
+node | noun | nút | a single point in a network, tree or graph | Each node has two children.
+recursion | noun | đệ quy | a method in which a function calls itself | Recursion makes this solution short.
+sort | verb | sắp xếp | to put items in a particular order | Sort the names alphabetically.
+complexity | noun | độ phức tạp | how much time or memory an algorithm needs | The time complexity is linear.
+optimize | verb | tối ưu hóa | to make something work as well as possible | We must optimize this slow query.
+iterate | verb | lặp qua | to go through items one by one | Iterate over the list and print each item.
+database | noun | cơ sở dữ liệu | an organized collection of data stored on a computer | The database contains all customer records.
+query | noun | truy vấn | a request for data from a database | The query returns fifty rows.
+table | noun | bảng dữ liệu | data arranged in rows and columns | Add a new column to the table.
+record | noun | bản ghi | one row of related data in a database | Each record has a unique number.
+index | noun | chỉ mục | a structure that makes searching a database faster | An index speeds up the search.
+dataset | noun | tập dữ liệu | a group of related data used for analysis | The dataset contains ten thousand images.
+hash | noun | giá trị băm | a fixed-size value calculated from data | The site stores a hash of each password.
+= Mạng và Internet
+network | noun | mạng | a group of computers connected to each other | The office network is down.
+server | noun | máy chủ | a computer that provides data or services to others | The server sends the page to your browser.
+client | noun | máy khách | a computer or program that asks a server for data | The client sends a request to the server.
+browser | noun | trình duyệt | a program used to view websites | Open the link in your browser.
+protocol | noun | giao thức | the rules computers follow to exchange data | Both devices must use the same protocol.
+bandwidth | noun | băng thông | the amount of data a connection can carry in a given time | Video calls need a lot of bandwidth.
+latency | noun | độ trễ | the delay before data starts to arrive | Low latency is important in online games.
+router | noun | bộ định tuyến | a device that sends data between networks | Restart the router if the Internet is slow.
+packet | noun | gói tin | a small unit of data sent over a network | One packet was lost on the way.
+domain | noun | tên miền | the name that identifies a website | They bought a domain for the shop.
+download | verb | tải xuống | to copy data from the Internet to your device | Download the slides before class.
+upload | verb | tải lên | to send data from your device to the Internet | Upload your homework by Friday.
+wireless | adjective | không dây | working without cables | The library has a wireless network.
+request | noun | yêu cầu (gửi tới máy chủ) | a message asking a server for something | The server received the request.
+cache | noun | bộ nhớ đệm | a place for data kept close so it can be reached quickly | Clear the cache and reload the page.
+host | verb | lưu trữ và vận hành (trang web) | to store a website and make it available online | We host the site on our own machine.
+= Bảo mật
+security | noun | bảo mật | protection against attacks and danger | Good security starts with strong passwords.
+password | noun | mật khẩu | a secret word used to prove who you are | Never share your password.
+encryption | noun | sự mã hóa | changing data into a secret form so others cannot read it | Encryption protects your messages.
+authentication | noun | sự xác thực | the process of proving who a user is | Two-step authentication is safer.
+authorization | noun | sự phân quyền, cấp quyền | permission to do or see something | You need authorization to open this file.
+firewall | noun | tường lửa | a system that blocks unwanted network traffic | The firewall stopped the connection.
+malware | noun | phần mềm độc hại | software made to damage a computer or steal data | The attachment contained malware.
+vulnerability | noun | lỗ hổng bảo mật | a weakness that an attacker could use | The update fixes a serious vulnerability.
+breach | noun | vụ xâm phạm, rò rỉ dữ liệu | an event in which protected data is accessed without permission | The breach exposed thousands of accounts.
+phishing | noun | lừa đảo lấy thông tin qua mạng | tricking people online into giving private information | That email is a phishing attempt.
+privacy | noun | quyền riêng tư | the right to keep your information to yourself | The app respects your privacy.
+threat | noun | mối đe dọa | something that may cause harm | Weak passwords are a threat to the company.
+= Quy trình phần mềm
+requirement | noun | yêu cầu (của dự án) | something the software must do | Speed is an important requirement.
+developer | noun | lập trình viên, nhà phát triển | a person who creates software | The developer fixed the problem quickly.
+version | noun | phiên bản | one form of a program that differs from earlier ones | The new version is much faster.
+version control | noun | quản lý phiên bản | a system that records changes to files over time | Git is a popular tool for version control.
+repository | noun | kho mã nguồn | a place where code and its history are stored | Clone the repository to your computer.
+branch | noun | nhánh (mã nguồn) | a separate line of changes in a project | Create a branch for the new feature.
+merge | verb | gộp, hợp nhất | to combine two sets of changes into one | Merge the changes after the review.
+release | noun | bản phát hành | a version of software made available to users | The next release is planned for March.
+deployment | noun | sự triển khai | putting software into use on a real system | The deployment failed last night.
+maintenance | noun | sự bảo trì | the work of keeping a system in good condition | The site is closed for maintenance.
+documentation | noun | tài liệu hướng dẫn | written information that explains how something works | Read the documentation before you start.
+feature | noun | tính năng | a useful part of a product | Dark mode is a popular feature.
+testing | noun | việc kiểm thử | checking that software works as expected | Testing found three problems.
+compatible | adjective | tương thích | able to work together without problems | The app is compatible with older phones.
+scalable | adjective | có khả năng mở rộng | able to grow and handle more work | We need a scalable design.
+legacy | adjective | cũ (hệ thống còn dùng) | old but still in use | The bank still runs a legacy system.
+prototype | noun | nguyên mẫu | an early model used to test an idea | We showed the prototype to ten users.
+workflow | noun | quy trình làm việc | the order of steps in a piece of work | The new workflow saves time.
+= AI và dữ liệu lớn
+artificial intelligence | noun | trí tuệ nhân tạo | computer systems that do tasks normally needing human thought | Artificial intelligence is changing medicine.
+machine learning | noun | học máy | a method in which computers learn patterns from data | Machine learning helps detect spam.
+neural network | noun | mạng nơ-ron | a computer model loosely based on the brain | The neural network recognizes faces.
+training | noun | quá trình huấn luyện (mô hình) | teaching a model by showing it data | Training took three days.
+model | noun | mô hình | a program that makes predictions after learning from data | The model predicts house prices.
+prediction | noun | dự đoán | a statement about what is likely to happen | The prediction was correct.
+accuracy | noun | độ chính xác | how close a result is to being correct | The accuracy reached ninety percent.
+bias | noun | độ lệch, thiên lệch | an unfair or incorrect lean in data or results | The dataset has a bias toward young users.
+classification | noun | sự phân loại | putting items into groups | Email classification separates spam from real mail.
+cloud computing | noun | điện toán đám mây | using computers over the Internet instead of your own | Cloud computing reduces hardware costs.
+virtual machine | noun | máy ảo | a computer that exists only as software | Run the test in a virtual machine.
+container | noun | vùng chứa ứng dụng | a package holding a program and everything it needs | Each service runs in its own container.
+automation | noun | sự tự động hóa | using machines or software to do work without people | Automation saves hours every week.
+sensor | noun | cảm biến | a device that detects changes such as heat or light | The sensor measures temperature.
+robot | noun | rô-bốt | a machine that can do tasks automatically | The robot moves boxes in the warehouse.

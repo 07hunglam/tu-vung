@@ -1,0 +1,600 @@
+mister#noun | You use mister before a man's name, usually the last name or the full name. | 1) ông 2) người thường (đối lại với quý tộc) 3) chồng, ông xã, bố nó
+vacation#noun | A vacation is some time, usually between a week and a month, when people do not have to go to work, but get paid. | 1) sự bỏ trống, sự bỏ không 2) sự bỏ, sự thôi 3) kỳ nghỉ hè, kỳ nghỉ lễ, chuyến du lịch 4) thời gian nghỉ việc 5) kỳ hưu thẩm (của toà án)
+client#noun | Your client is a person or group that uses your services or buys your products. | 1) khách hàng (của luật sư, cửa hàng…)
+airport#noun | An airport is a place where airplanes land and take off. | 1) sân bay, phi trường
+memo#noun | A memo is a short message or note. | 1) sự ghi để nhớ 2) giác thư, bị vong lục 3) bản ghi điều khoản (của giao kèo) 4) bản sao, thư báo
+reservation#noun | The act of reserving or withholding something. | 1) sự hạn chế; điều kiện hạn chế 2) vùng đất dành riêng 3) sự dành trước, sự giữ trước (vé tàu, buồng ở, chỗ ngồi ở rạp hát) 4) sự bảo lưu
+logical#adjective | If something is logical, it is about or related to logic. | 1) hợp với lôgic; theo lôgic; hợp lý
+fax#noun | A fax is a document that is sent from one fax machine to another, which is then printed out by the receiving fax machine. | 1) bản fax
+o'clock#preposition | When saying a time, this means that it is zero minutes past the hour. O'clock is almost always given after the number of hours. It | 
+sincerely#adverb | If something is done sincerely, it is done in a sincere way. | 1) thành thật, thật thà, ngay thật, chân thành, thành khẩn
+sometime#determiner | You use sometime for a time in the future or the past that is unknown or undecided. | 
+supervisor#noun | A supervisor is a person who monitors someone to make the work sure they comply with the requirements needed. | 1) người giám sát
+refund#verb | When you refund someone, you return money to the person or company, usually because the money was not used for the original purpos | 1) trả lại (tiền vay mượn, tiền đã chi trước…)
+workshop#noun | A workshop is a room where things are made or repaired. | 1) xưởng
+downtown#preposition | In or in the direction of the center of a city or town. | 
+deadline#noun | A deadline is a date on or before which something must be completed. | 1) đường giới hạn không được vượt qua 2) hạn cuối cùng (trả tiền, rút quân…); thời điểm phải làm xong cái gì, thời hạn cu 3) đường giới hạn trong sân nhà tù (người tù bước qua có thể bị bắn ngay tại chỗ)
+brochure#noun | A brochure is a small book, often just a few pages, explaining or advertising something. | 1) cuốn sách mỏng 2) tờ rơi
+noon#noun | 12:00 pm; the middle of the daylight; the middle of the calendar day. | 1) trưa, buổi trưa 2) đỉnh cao nhất (trong sự nghiệp…)
+accountant#noun | An accountant is someone who is skilled in keeping or adjusting accounts. | 1) nhân viên kế toán, người giữ sổ sách kế toán 2) người có trách nhiệm báo cáo về sổ sách kế toán; người bị can về một vụ tiền non
+clerk#noun | A clerk is a person who keeps an organization's records. | 1) người thư ký 2) tu sĩ, giáo sĩ, mục sư ((cũng) clerk in holy orders) 3) người giúp việc bán hàng, nhân viên bán hàng 4) người biết đọc biết viết
+lobby#noun | A lobby is the entrance of a building. | 1) hành lang.lbb 2) hành lang ở nghị viện 3) nhóm người hoạt động ở hành lang (nghị viện)
+publish#verb | If you publish a book, an article, a song, etc. you make it available for other people to buy, read, listen to, etc. | 1) công bố; ban bố (sắc lệnh…) 2) xuất bản (sách…)
+enclose#verb | When you enclose something, you force it into a certain area and keep it there. | 1) vây quanh, rào quanh 2) bỏ kèm theo, gửi kèm theo (trong phong bì với thư…) 3) đóng vào hộp, đóng vào thùng; nhốt vào… 4) bao gồm, chứa đựng
+applicant#noun | An applicant is a person who makes an application for something, often a job. | 1) người xin việc; người thỉnh cầu 2) nguyên cáo, người thưa kiện
+seminar#noun | A seminar is a small class in a college or university where the teacher and students discuss an issue. | 1) xêmina, hội nghị chuyên đề 2) nhóm nghiên cứu chuyên đề 3) chuyên đề nghiên cứu 4) nơi họp (của) nhóm nghiên cứu chuyên đề
+technician#noun | A technician is someone who studies or practises technology. | 1) nhà kỹ thuật, nhà chuyên môn
+cloth#noun | Cloth is a thin, flat material, often made from cotton or polyester. | 1) vải 2) khăn; khăn lau; khăn trải (bàn) 3) áo thầy tu 4) giới thầy tu
+fare#noun | A fare is money that you pay for public transportation; that is, to ride on a bus, taxi, train or airplane. | 1) tiền xe, tiền đò, tiền phà; tiền vé (tàu, máy bay…) 2) khách đi xe thuê 3) thức ăn, đồ ăn, chế độ ăn
+receipt#noun | A receipt is a little piece of paper that records how much money someone paid. | 1) công thức (làm bánh, nấu món ăn…) 2) đơn thuốc 3) sự nhận được (thơ…) 4) giấy biên nhận, biên lai (nhận tiền…) 5) hóa đơn
+traveler#noun | A traveler is someone who is traveling. | 1) người đi, người đi du lịch, người đi du hành, lữ khách, người hay đi 2) người đi chào hàng 3) người Digan, người lang thang 4) cầu lăn 5) (Hàng hải) Xà chỉnh buồm (ở phía lái của thuyền)
+caller#noun | A caller is a person making a call, usually over the phone. | 1) người đến thăm, người gọi
+subway#noun | A subway is a railroad that is underground. | 1) đường ngầm, hầm ngầm 2) tàu điện ngầm, Đường xe lửa ngầm; Đường xe điện ngầm
+luggage#noun | Luggage is a bag that contains a traveller's belongings. | 1) hành lý
+shipment#noun | A shipment is a load of goods that is transported in any way possible. | 1) sự xếp (hàng) xuống tàu 2) hàng hoá trên tàu 3) sự gửi hàng bằng đường biển
+infer#verb | If you infer something, you begin to believe it based on indirect information. | 1) suy ra, luận ra; kết luận, đưa đến kết luận 2) hàm ý, gợi ý 3) đoán, phỏng đoán
+waiter#noun | A waiter is the person at a restaurant who takes your order and brings the food to you. | 1) người hầu bàn 2) khay, mâm 3) người đợi, người chờ; người trông đợi
+rental#noun | A rental is something that is rented. | 1) tiền cho thuê (nhà, đất); lợi tức cho thuê (nhà đất); lợi tức thu tô (ruộng đất) 2) tiền thuê (nhà đất)
+warranty#noun | A warranty is a guarantee that spans a period of time. It is provided to someone who buys a product, which states that repairs wil | 1) sự bảo hành
+cafeteria#noun | A cafeteria is a restaurant where people select their food at a counter then carry it on a tray to a table to eat. | 1) quán ăn tự phục vụ
+chef#noun | A chef is a person who is paid to cook. | 1) đầu bếp
+elevator#noun | An elevator is a machine that moves people and goods up and down between floors of a building. | 1) máy nâng, máy trục 2) thang máy 3) cơ nâng 4) bánh lái độ cao
+reception#noun | A reception of something is how well it is doing. | 1) sự nhận, sự thu nhận, sự lĩnh 2) sự tiếp nhận, sự kết nạp (vào một tổ chức nào…) 3) sự đón tiếp 4) sự tiếp nhận; tiệc chiêu đãi 5) (rađiô) sự thu 6) phép thu 7) sự tiếp thu (tư tưởng…)
+correctly#adverb | If you do something correctly, then you do it as it is supposed to be done, doing it in a correct way. | 1) đúng cách thức, phù hợp 2) đúng đắn, nghiêm chỉnh
+lease#verb | If someone leases, they take control a property or land by purchasing a contract (or leasehold) from the owner. | 1) cho thuê; thuê
+bicycle#noun | A bicycle is a vehicle with two wheels. You use your legs to make it move. | 1) xe đạp
+notify#verb | If you notify someone, then you tell them or inform them of something. | 1) báo, khai báo; thông báo, cho hay, cho biết
+preview#noun | A preview is a showing of a work like a movie, play, or painting, before the public are able to see it. | 1) sự xem trước, sự duyệt trước (phim ảnh, ảnh…)
+attendant#noun | An attendant is a person who attends to do a service | 1) người phục vụ; người theo hầu; cần vụ 2) chiêu đãi viên (trên máy bay)
+subscription#noun | Having access to a resource for a period of time. | 1) sự quyên góp (tiền); số tiền quyên góp, số tiền đóng 2) tiền đóng trước (để mua cái gì…) 3) sự mua báo dài hạn 4) sự ký tên (vào một văn kiện…) 5) sự tán thành (một ý kiến…)
+convenient#adjective | If something is convenient, you can get it or use it quickly and easily. | 1) tiện lợi, thuận lợi; thích hợp
+manual#adjective | If something is manual, it is done with the hands or through physical work. | 1) tay; làm bằng tay 2) sổ tay; (thuộc) sách học 3) điều khiển bằng số tay
+clue#noun | A clue is a piece of information that helps you answer a question or solve a problem. | 1) đầu mối; manh mối 2) dòng tư tưởng; mạch câu chuyện
+garage#noun | A garage is building that you keep cars in. | 1) ga ra, nhà để ô tô 2) chỗ chữa ô tô
+obtain#verb | If you obtain something, you get it. | 1) đạt được, thu được, giành được, kiếm được, lấy về 2) đang tồn tại, hiện hành, thông dụng
+oval#noun | A shape that looks like an egg. | 1) hình trái xoan
+inventory#noun | An inventory is a detailed list of items which are available. | 1) sự kiểm kê; nằng kiểm kê; (từ Mỹ, nghĩa Mỹ) hàng hoá tồn kho (của một nhà buôn) 2) sự tóm tắt; bản tóm tắt 3) bản kê tài nguyên; bản kê thú rừng… (ở một vùng…)
+outdoor#adjective | not in a building; out of a building | 1) ngoài trời, ở ngoài
+suitcase#noun | A suitcase is a large piece of luggage, usually to carry clothes when travelling. | 1) cái va li
+destination#noun | A destination is the place where a person or thing will go. | 1) nơi gửi tới, nơi đưa tới, nơi đi tới 2) sự dự định; mục đích dự định
+occupation#noun | An occupation is a job or a career. | 1) sự chiếm, sự giữ, sự chiếm giữ, sự chiếm đóng 2) sự ở (một ngôi nhà) 3) thời hạn thuê 4) nghề nghiệp; công việc, việc làm
+postpone#verb | When you postpone something, it means to cancel a plan or event with the intention of rescheduling at a later date. | 1) hoãn lại 2) đặt (cái gì) ở hàng thứ (sau cái khác); coi (cái gì) không quan trọng bằng (cái  3) lên cơn muộn (sốt rét…)
+contradict#verb | If you contradict something, you deny the truth of a statement. | 1) mâu thuẫn với, trái với 2) cãi lại, phủ nhận
+umbrella#noun | An umbrella is a tool to keep you dry when it rains. You hold it over your head. | 1) Ô, dù; lọng 2) cai ô bảo vệ (về mặt chính trị); sự bảo vệ 3) màn yểm hộ (bằng máy bay chiến đấu) 4) lưới đạn che (để chống máy bay địch) 5) dù (của con sửa)
+compact#noun | A compact is an agreement or contract. | 1) sự thoả thuận 2) hiệp ước, hợp đồng, giao kèo, khế ước 3) hộp phấn sáp bỏ túi
+merchandise#noun | Merchandise is things that are for sale. | 1) hàng hoá
+receptionist#noun | A receptionist is a person who works in an office to answer the telephone and welcome visitors. | 1) người tiếp khách (ở phòng khám bệnh, hiệu ảnh…)
+dentist#noun | A dentist is a doctor who specializes in dentistry. | 1) nha sĩ, thầy thuốc chữa răng 2) thợ trồng răng
+identification#noun | Identification is the process of naming a thing by seeing it, hearing it, and/or touching it. | 1) sự đồng nhất hoá, sự làm thành đồng nhất 2) sự phát hiện ra, sự nhận diện ra 3) sự gắn bó chặt chẽ với; sự gia nhập, sự dự vào
+coupon#noun | A coupon is a ticket that gives the holder some abilities or benefits. | 1) vé, cuống vé; phiếu, cuống phiếu (mua hàng, thực phẩm, vải…) 2) lãi phiếu 3) phiếu thưởng hiện vật; phiếu dự xổ số (kèm với hàng mua)
+depart#verb | If you depart from somewhere, then you leave or go away from there. | 1) rời khỏi, ra đi, khởi hành 2) chết 3) sao lãng; đi trệch, lạc (đề) 4) (từ cổ, nghĩa cổ) rời khỏi, cáo biệt, ra về 5) từ giã (cõi đời)
+reschedule#verb | If you reschedule an appointment, you change it to a different time. | 
+tactic#noun | A tactic is an action or plan to achieve a specific goal. | 1) chiến thuật quân sự 2) cách; chước; thủ đoạn, mưu kế, mẹo (phương tiện để thực hiện cái gì)
+renovation#noun | A renovation is the process of changing or fixing a building to make it look newer and better. | 1) sự làm mới lại, sự đổi mới; sự cải tiến; sự sửa chữa lại 2) sự hồi phục, sự làm hồi sức
+upgrade#verb | If you upgrade something, you replace it with something newer or better. | 1) đưa lên cấp bậc cao hơn, nâng cấp
+precede#verb | to come before. | 1) đi trước; đứng trước; đặt trước; ở trước; có trước, đến trước
+replacement#noun | A replacement is something that stands in for something else. | 1) sự thay thế; vật thay thế, người thay thế 2) sự đặt lại chỗ cũ
+dine#verb | If you dine, then you eat dinner. | 1) ăn cơm (trưa, chiều) 2) thết cơm (ai), cho (ai) ăn cơm 3) có đủ chỗ ngồi ăn (một số người) (bàn ăn, gian phòng…)
+passport#noun | A passport is an official document that identifies a person, and allows them to leave and come back to a country. | 1) hộ chiếu 2) cái đảm bảo để đạt được (cái gì)
+coworker#noun | A coworker is someone a person works with. | 1) bạn cùng làm việc với nhau; bạn đồng nghiệp
+cabinet#noun | A country's cabinet is the main group of politicians who work closely with the leader of the government. | 1) tủ (có nhiều ngăn, đựng đồ dạc quý) 2) vỏ (máy thu thanh, máy ghi âm) 3) nội các, chính phủ 4) phòng riêng
+appliance#noun | The act of applying; application. | 1) đồ thiết bị, trang thiết bị, dụng cụ 2) đồ phụ tùng (của một cái máy)
+instructor#noun | An instructor is a person who instructs. | 1) người dạy, thầy giáo 2) trợ giáo (đại học)
+keyboard#noun | A keyboard is a range of black and white keys (buttons) on a musical instrument. | 1) bàn phím (pianô); bàn chữ (máy chữ) 2) bảng điều khiển; bảng phân phối 3) bảng chuyển mạch; tổng đài điện thoại 4) bảng treo chìa khoá 5) bàn phím
+media#noun | The (mass) media is/are the news sources and the people behind them. | 1) phương tiện, dụng cụ 2) phương tiện truyền thông 3) báo chí 4) lớp trung của thành mạch máu hay mạch bạch huyết, bằng mô liên kết và mô bắp thị
+supermarket#noun | A supermarket is a big store that sells groceries, as well as other common household things like clothing. | 1) cửa hàng tự động lớn (bán đồ ăn và đồ dùng trong nhà)
+valid#adjective | If something is valid, it is correct, appropriate, and acceptable. | 1) vững chắc, có căn cứ 2) có giá trị, có hiệu lực; hợp lệ
+admission#noun | An admission is when you admit (confess) something. | 1) sự nhận vào, sự thu nạp vào; sự kết nạp 2) sự cho vào cửa, sự cho vào 3) tiền vào cửa, tiền nhập học 4) sự nhận, sự thú nhận 5) (kỹ thuật) nạp
+underline#verb | If you underline something, you put a line under it. | 1) gạch dưới 2) dằn giọng, nhấn mạnh
+electrical#adjective | When something is electrical, it is related to electricity or electronics. | 1) điện
+airplane#noun | An airplane is a vehicle with wings that can fly. | 1) máy bay, tàu bay
+assignment#noun | An assignment is a task that is given to somebody for them to complete. | 1) sự giao việc, sự phân công; (từ Mỹ, nghĩa Mỹ) việc được giao, việc được phân côn 2) sự chia phần 3) sự cho là, sự quy cho 4) sự nhượng lại, sự chuyển nhượng; chứng từ chuyển nhượng
+exit#verb | If you exit you leave, you go to another place. | 1) thoát, thoát ra 2) vào, đi vào 3) chết, lìa trần, biến mất
+attendee#noun | An attendee is a person who is in attendance of an event. | 1) người tham dự một sự kiện tại một vị trí và thời điểm nhất định
+cruise#noun | A cruise is a journey on water, usually taken for pleasure. | 1) cuộc đi chơi biển (bằng tàu thuỷ) 2) cuộc tuần tra trên biển
+birthday#noun | The day you were born. | 1) ngày sinh; lễ sinh nhật
+café#noun | A café is a place where you can buy and drink coffee; usually you can buy and eat some food there as well. | 1) tiệm cà phê 2) quán ăn 3) tiệm rượu 4) hộp đêm 5) cà phê
+comprehension#noun | Comprehension is the understanding of the meaning or importance of something. | 1) sự hiểu, sự lĩnh hội, sự nhận thức 2) sự bao gồm, sự bao hàm
+mall#noun | A mall is a shopping center where there are many stores that are all in one building. | 1) búa nặng, búa tạ 2) phố buôn bán lớn 3) cuộc đi dạo nơi nhiều bóng mát 4) nơi bóng mát để đi dạo
+medication#noun | The medicine(s) that a patient takes. | 1) sự bốc thuốc, sự cho thuốc 2) sự tẩm thuốc, sự ngâm thuốc 3) dược phẩm
+recycle#verb | If you recycle, you put garbage in a special can so that it will be reassembled into something new, instead of just throwing it aw | 1) tái sinh (vật liệu đã dùng để dùng lại) 2) phục hồi, tái chế (sản phẩm tự nhiên)
+renew#verb | Renew means to refresh. | 1) hồi phục lại, làm hồi lại 2) thay mới, đổi mới 3) làm lại, nối lại, nói lại, nhắc lại, tiếp tục sau (một thời gian gián đoạn); gia 4) lại trở thành mới lại
+tenant#noun | A tenant is a person who occupies the land or house from a landlord. He pays money to a landlord as rent. | 1) người thuê mướn (nhà, đất…) 2) tá điền 3) người ở, người chiếm cứ
+sandwich#noun | A sandwich is meat or other food between two pieces of bread. | 1) bánh xăng-đuých 2) cái kẹp cái khoác vào giữa 3) sandwich-man
+departure#noun | Departure is the act of leaving a place. | 1) sự rời khỏi, sự ra đi, sự khởi hành 2) sự sao lãng (nhiệm vụ); sự đi trệch (hướng), sự lạc (đề) 3) sự chệch hướng; sự đổi hướng 4) khởi hành; xuất phát
+fitness#noun | Fitness is the ability of an organism to survive and reproduce. | 1) sự thích hợp, sự phù hợp, sự vừa vặn; sự xứng dáng 2) sự đúng, sự phải 3) tình trạng sung sức
+banquet#noun | A banquet is a fancy evening meal for many people in a guest room. | 1) tiệc lớn
+closet#noun | A closet is a tall cupboard that is used to store clothes. | 1) buồng nhỏ, buồng riêng 2) phòng để đồ; phòng kho 3) phòng hội ý; phòng họp kín 4) tủ đóng trong tường 5) nhà vệ sinh ((cũng) water closet)
+unreal#adjective | If something is unreal, it is not real. | 1) không thực, không thực tế, h o huyền
+expire#verb | If someone expires, they die. | 1) thở ra 2) thở hắt ra; tắt thở, chết; tắt (lửa…) 3) mãn hạn, kết thúc, hết hiệu lực (luật); mai một, mất đi (chức tước…)
+folder#noun | A folder holds papers, usually with an writing on the top to show what is inside it. | 1) bìa hay vỏ của tập hồ sơ, chứa các hồ sơ 2) trong khoa học máy tính. Thư mục (đồng nghĩa trong tiếng Anh với directory hay s 3) máy móc hay người thực hiện động tác gấp (gập) các tờ mỏng
+photocopy#noun | A duplicate of the original. | 1) bản sao chụp
+renovate#verb | If you renovate something, you fix and change it to make it look newer and better. | 1) làm mới lại, đổi mới; cải tiến, sửa chữa lại 2) sửa sang 3) hồi phục lại, làm hồi sức lại
+sunny#adjective | If a day is sunny, you can see the sun clearly in the sky and there is a lot of sunshine. | 1) nắng, có nhiều ánh nắng 2) vui vẻ, hớn hở, tươi sáng
+calendar#noun | A calendar is a system of measuring time. | 1) lịch (ghi năm tháng) 2) lịch công tác 3) danh sách các vị thánh 4) danh sách những vụ án được đem ra xét xử 5) sổ hằng năm (của trường đại học) 6) chương trình nghị sự (của nghị viện…)
+donation#noun | A donation is a gift of money or something useful to a person or organization. | 1) sự tặng, sự cho, sự biếu; sự quyên cúng 2) đồ tặng, đồ cho, đồ biếu; đồ quyên cúng (vào tổ chức từ thiện)
+feedback#noun | A reaction or opinion of something. | 1) sự nối tiếp 2) sự hoàn ngược, sự phản hồi
+shortly#adverb | If something is going to happen shortly, it will happen soon. | 1) không lâu nữa, chẳng mấy chốc 2) vắn tắt, tóm lại 3) cộc lốc
+snack#noun | A snack is a small amount of food or a small meal. | 1) bữa ăn vội vàng, bữa ăn qua loa; bữa quà; chút thức ăn, chút rượu 2) (nghĩa cổ) Phần, phần chia 3) thức ăn nhẹ, thường là đóng gói
+warehouse#noun | A warehouse is a place where manufacturers and suppliers store their goods before they are sold to a customer. | 1) kho hàng 2) cửa hàng
+copier#noun | A short word for photocopier. | 1) người sao lục, người chép lại 2) người bắt chước, người mô phỏng
+provider#noun | A provider is someone who provides a service or commodity. | 1) người cung cấp
+beverage#noun | A beverage is a liquid, such as milk, juice or coffee, that can be drank. | 1) đồ uống
+hungry#adjective | If you feel hungry, you want to eat something and your stomach feels empty. | 1) đói, cảm thấy đói, ra vẻ đói ăn 2) làm cho thấy đói, gợi thèm (ăn) 3) khao khát, thèm khát, ham muốn 4) xấu, khô cằn
+inspection#noun | An inspection is a careful look at something, usually for problems. | 1) sự xem xét kỹ, sự kiểm tra, sự thanh tra 2) sự duyệt (quân đội)
+recipient#noun | A recipient is someone who receives, such as one who receives money, goods or awards. | 1) người nhận (tiền, quà biếu…); nước nhận (viện trợ…)
+aisle#noun | An aisle is the space between two sets of seats. | 1) cánh, gian bên (trong giáo đường) 2) lối đi giữa các dãy ghế (trong nhà thờ, ở rạp hát, xe lửa, xe buýt)
+inspect#verb | If you inspect something, you look at it carefully to find problems. | 1) duyệt (quân đội)
+mechanic#noun | A mechanic is a person that can fix machines like cars and airplanes. | 1) thợ máy, công nhân cơ khí
+merger#noun | A merger is the process of combining two or more parts into a single unit. | 1) sự hợp, sự hợp nhất (nhiều công ty lại làm một…)
+soccer#noun | A sport where the players try to kick a ball into a net. | 1) môn bóng đá
+sweater#noun | A sweater is a warm piece of clothing people mostly wear during winter. | 1) người ra nhiều mồ hôi 2) kẻ bắt công nhân làm đổ mồ hôi sôi nước mắt, kẻ bóc lột công nhân 3) áo vệ sinh, áo nịt; áo len dài tay
+ingredient#noun | An ingredient is an item used in the making of food. | 1) phần hợp thành, thành phần
+rewrite#verb | If you rewrite something that has been written, you change it to improve it or to add new information. | 1) viết lại, chép lại 2) viết lại theo một hình thức khác
+workplace#noun | A workplace is any place where people work. | 
+architect#noun | An architect is a person who designs and plans buildings. | 1) kiến trúc sư 2) người làm ra, người xây dựng, người sáng tạo
+convenience#noun | Convenience is the quality of being easy to get and use. | 1) sự tiện lợi, sự thuận lợi; sự thích hợp 2) đồ dùng, các thứ tiện nghi 3) lợi ích vật chất, điều lợi 4) nhà tiêu, hố xí
+eligible#adjective | If you are eligible for a competition, it means that you are allowed to participate in it as you meet the necessary requirements. | 1) đủ điều kiện, đủ tư cách, thích hợp 2) có thể chọn được
+indoor#adjective | An indoor event happens in a building, not outside. | 1) trong nhà
+baggage#noun | Another word for luggage; bags and other containers that people use to carry things when they travel. Also, the things (most often | 1) hành lý 2) trang bị cầm tay (của quân đội trong lúc hành quân) 3) đùa con mụ vô dụng, con mụ vô tích sự 4) con ranh con
+dial#noun | A dial is a circular scale which a needle moves to show a measurement of something. | 1) đồng hồ mặt trời (theo ánh nắng mà tính giờ) ((cũng) sun dial) 2) mặt đồng hồ, công tơ…) ((cũng) plate dial); đĩa số (máy điện thoại) 3) mặt (người…) 4) la bàn (dùng ở mỏ) ((cũng) miner's dial)
+container#noun | An object that is used to hold or carry things inside it. | 1) cái đựng, cái chứa (chai, lọ, bình, thành, hộp…), vật chứa 2) thùng đựng hàng, hộp đựng hàng 3) côngtenơ
+drawer#noun | A drawer is a box made of wood that is part of a piece of furniture (such as a desk); drawers can slide in and out so that people  | 1) người kéo; người nhổ (răng) 2) người lính (séc…) 3) người vẽ 4) người trích rượu (chuyên lấy rượu, bia ở thùng ra, trong các quán rượu) 5) ngăn kéo
+submission#noun | A submission is something that you give to somebody to be checked or accepted. | 1) sự trình, sự đệ trình 2) sự phục tùng, sự quy phục 3) ý kiến trình toà (của luật sư)
+bulletin#noun | A bulletin is a short report that is released officially. | 1) thông cáo, thông báo 2) tập san
+certificate#noun | A certificate is a paper that acknowledges something like an award. | 1) giấy chứng nhận; bằng 2) chứng chỉ, văn bằng
+gym#noun | A gym is a large room or building for indoor sports or exercise. | 1) gymnasium 2) thể dục
+highway#noun | A highway is a large road for cars. | 1) đường cái, quốc lộ 2) con đường chính (bộ hoặc thuỷ) 3) con đường, đường lối (hành động…)
+respondent#noun | A respondent is someone who responds or replies. | 
+jewelry#noun | Things that you wear such as rings, necklaces, brooches and bracelets, made of metals and sometimes with valuable gemstones. | 1) đồ châu báu; đồ nữ trang, đồ kim hoàn (nói chung) 2) nghệ thuật làm đồ kim hoàn 3) nghề bán đồ châu báu; nghề bán đồ kim hoàn
+overtime#noun | An overtime is an extra period of time that is played when two teams end regulation (the normal number of periods) tied. | 1) giờ làm thêm 2) giờ đấu thêm (để quyết định thắng bại)['ouvə'taim]
+battery#noun | A battery is a device for storing or keeping electricity. Batteries are used to power flashlights, laptop computers, cell phones,  | 1) khẩu đội (pháo) 2) bộ pin, ắc quy, bình điện 3) bộ 4) dãy chuồng nuôi gà nhốt 5) sự hành hung, sự bạo hành
+donate#verb | To donate something is to give it away for free to benefit someone or something else. | 1) tặng, cho, biếu; quyên góp, quyên cúng 2) hiến
+outstanding#adjective | If something is outstanding, it stands out from the others, usually in a good way. | 1) nổi bật, đáng chú ý; nổi tiếng 2) còn tồn tại, chưa giải quyết xong (vấn đề…); chưa trả (nợ…)
+skim#verb | If you skim something, you move quickly and lightly near the surface. | 1) hớt bọt, hớt váng 2) gạn chất kem, gạn chất béo 3) làm cho lướt sát qua, ném là là mặt đất, ném thia lia 4) đọc lướt, đọc qua loa 5) lượm lặt (sự kiện quan trọng) 6) đi lướt qua, đi sát qua, bay là là (mặt đất…) 7) bay lướt trên không trung 8) đọc lướt, đọc qua
+briefcase#noun | A briefcase is a case for carrying books and papers. | 1) cái cặp để giấy tờ, tài liệu
+dessert#noun | A dessert is a sweet food dish usually served at the end of a meal. | 1) món tráng miệng 2) món ngọt cuối bữa (ăn trước khi ăn hoa quả)
+impact#noun | An impact is the act of one object hitting another. | 1) sự va chạm, sự chạm mạnh; sức va chạm 2) tác động, ảnh hưởng
+innovative#adjective | If something is innovative, it involves the creation of new ideas or inventions. | 1) có tính chất đổi mới; có tính chất là một sáng kiến
+inquire#verb | If you inquire about something, you ask about it. | 1) + into) điều tra, thẩm tra 2) hỏi thăm, hỏi han 3) hỏi mua; hỏi xin 4) hỏi
+overnight#preposition | Period from midnight to dawn. | 
+venue#noun | A venue is the place where organized events such as a concert or sports competition happens. | 1) nơi lập toà xử án 2) nơi gặp gỡ, nơi hẹn gặp
+commuter#noun | A commuter is someone that regularly travels to work or to school. | 1) người đi làm bằng vé tháng
+logo#noun | A logo is a symbol used to identify a group or organization. | 1) biểu trưng
+newsletter#noun | A newsletter is a publication issued periodically towards a targeted audience. | 1) bản tin 2) thư có tin tức gửi thường xuyên về các tỉnh
+advisor#noun | An advisor is a person who gives advice. | 1) người khuyên bảo, người chỉ bảo, cố vấn
+cartridge#noun | A cartridge is a case or container that holds a substance or object which is difficult or awkward to handle; they can usually be c | 1) đạn, vỏ đạn 2) đầu máy quay đĩa 3) cuộn phim chụp ảnh
+cloudy#adjective | When the sky is cloudy, it is covered with clouds. | 1) có mây phủ, đầy mây; u ám 2) đục, vẩn 3) tối nghĩa, không sáng tỏ, không rõ ràng (văn) 4) buồn bã, u buồn (người)
+photographer#noun | A photographer is a person who takes photographs as his work. | 1) nhà nhiếp ảnh, thợ nhiếp ảnh
+shopper#noun | A shopper is someone who is shopping or who shops. | 1) người đi mua hàng
+tag#noun | A tag is a small label, mostly a price tag. | 1) một nhãn nhỏ 2) một trò chơi trẻ con, giống như chơi đồ 3) một trò chơi trên bảng 4) graffiti với các chữ ký đặc trưng cho người vẽ 5) bóng chày. Sự chạm vào người chạy bằng bóng hoặc găng tay
+announcer#noun | An announcer is a person who makes announcements. | 1) người loan báo, người báo tin 2) người đọc bản giới thiệu tin tức cho người đọc chương trình (ở đài phát thanh)
+aspect#noun | An aspect is a view of something, often something non-physical, such as an idea or a problem. | 1) vẻ, bề ngoài; diện mạo 2) hướng 3) khía cạnh; mặt 4) thể
+audit#noun | An audit is an when something is examined by an independent person or group. | 1) sự kiểm tra (sổ sách) 2) sự thanh toán các khoản (theo kỳ hạn) giữa tá điền và địa chủ
+contractor#noun | A contractor is a person or company that is hired via a business contract to provide services or materials. | 1) thầu khoán, người đấu thầu, người thầu (cung cấp lương thực cho quân đội, bệnh v 2) nhân viên hợp đồng 3) cơ co
+download#verb | If you download something, you transfer it from a remote computer to the one you are using with an internet connection. | 
+password#noun | A secret code that is used to get access to something. | 1) (máy tính, cryptography) Mật khẩu
+prohibit#verb | If you prohibit something, you say that it must not be done. | 1) cấm, ngăn cấm, cấm chỉ
+stadium#noun | A stadium is a venue where sporting events, like the Olympics, are held. | 1) sân vận động 2) đường đua 3) xtađiom (đơn vị đo chiều dài bằng khoảng 184 m) 4) giai đoạn, thời kỳ (bệnh) 5) thời kỳ gian biến thái (sâu bọ)
+terminal#noun | A terminal is the end of a train track or bus route. It is the station or the last stop. | 1) một tòa nhà ở sân bay nơi hành khách được tụ tập để chuyển lên hoặc xuống máy ba 2) một nhà ga xe lửa nơi kết thúc hay bắt đầu chuyến xe lửa 3) trong điện tử học, điểm tận cùng của dây điện, nơi tín hiệu được gửi/nhận 4) một cực trên pin 5) trong viễn thông, thiết bị đầu cuối, để gửi hay nhận thông tin. Ví dụ máy điện t 6) một phần mềm máy tính mô phỏng hoạt động của thiết bị trên
+weekday#noun | The weekdays are Monday, Tuesday, Wednesday, Thursday, & Friday. | 1) ngày thường trong tuần (bất cứ ngày nào trừ ngày chủ nhật)
+bonus#noun | A bonus is something extra or more that is added. | 1) tiền thưởng 2) tiền các 3) lợi tức chia thêm (cho người có cổ phần; (từ Mỹ, nghĩa Mỹ) cho người có bảo hiểm
+cart#noun | A small, open vehicle on wheels, pulled or pushed by a person or an animal and usually used for carrying things, not people. | 1) xe bò, xe ngựa (hai bánh để chở hàng)
+delicious#adjective | When a food is delicious, it is tasty or tastes very nice. | 1) thơm tho, ngon ngọt, ngọt ngào 2) vui thích, khoái
+ink#noun | Ink is a tint, often black, used to write. | 1) mực (để viết, in) 2) nước mực (của con mực)
+supervise#verb | To direct or manage; to be in charge | 1) giám sát
+waitress#noun | A waitress is a woman who serves at a restaurant; a female waiter. | 1) chị hầu bàn
+cleaner#noun | A cleaner is a person whose job is to cleans houses or buildings. | 1) người lau chùi, người quét tước, người rửa ráy; thoạ đánh giày, thợ tẩy quần áo, 2) máy quét, máy hút bụi; máy tẩy (quần áo)
+developer#noun | A developer is someone or a company that develops a piece of land and creates buildings on it. | 1) người rửa ảnh; thuốc rửa ảnh 2) nhà phát triển (phần mềm, ứng dụng)
+shuttle#noun | A shuttle is a transport service that goes back and forth between two or more places. | 1) tàu Con thoi
+stationery#noun | Stationery is writing materials, envelopes and office materials. | 1) đồ dùng văn phòng
+subscribe#verb | To sign up to have copies of a publication, such as a newspaper or a magazine, delivered for a period of time. | 1) ký (tên) vào bên dưới một văn kiện 2) quyên tiền; góp tiền 3) (đồng ý) mua (báo, tạp chí…) đều đặn trong một thời gian) 4) đặt mua dài hạn 5) tán thành 6) đăng ký
+alike#adjective | If some things are alike, they are almost the same in some way. | 1) giống, tương tự
+flavor#noun | The flavor of something is how it tastes. | 1) hương vị, mùi vị, vị ngon, mùi thơm 2) hương vị phảng phất
+picnic#noun | A picnic is a meal that is eaten outside, usually not at home or at a restaurant. | 1) cuộc đi chơi và ăn ngoài trời 2) việc thú vị, việc dễ làm, việc ngon xơi
+recipe#noun | A recipe is a set of instructions and a list of things (called ingredients) you need to make an item of food. | 1) công thức (bánh, món ăn, thuốc pha chế) 2) đơn thuốc, thuốc pha chế theo đơn, thuốc bốc theo đơn 3) phương pháp, cách làm (việc gì)
+refreshment#noun | A refreshment is a small snack or new drink that does not have alcohol in it. | 1) sự nghỉ ngơi, sự tĩnh dưỡng 2) sự làm cho khoẻ khoắn, sự làm cho khoan khoái, điều làm cho khoẻ khoắn, điều làm 3) các món ăn uống, các món ăn và các loại giải khát
+administrative#adjective | Administrative staff or positions are those related to organizing and managing a company or institution. | 1) hành chính, (thuộc) quản trị 2) chính quyền, (thuộc) nhà nước
+authorize#verb | To authorize someone is to give them power or permission. | 1) cho quyền, uỷ quyền, cho phép 2) là căn cứ, là cái cớ chính đáng
+commonly#adverb | If something is commonly found, it can be found on a regular basis. | 1) thường thường, thông thường, bình thường 2) tầm thường, thô tục
+distribution#noun | Distribution is sending or giving out things to several people, companies, places, etc. | 1) sự phân bổ hay sự phân bố, sự phân phối, sự phân phát 2) sự rắc, sự rải 3) sự sắp xếp, sự xếp loại, sự phân loại 4) bỏ chữ (xếp vào từng ô)
+sofa#noun | A sofa is a type of chair with soft seats and arm rests, typically designed to seat more than one person. | 1) ghế xôfa, ghế trường kỷ
+accommodate#verb | If x accommodates y, x has or makes room for y. | 1) điều tiết, làm cho thích nghi, làm cho phù hợp 2) hoà giải, dàn xếp 3) cung cấp, cấp cho, kiếm cho 4) chứa được, đựng được 5) cho trọ; tìm chỗ cho trọ 6) giúp đỡ, làm ơn
+affordable#adjective | If something is affordable, it can be afforded. | 1) không đắt: nice clothes at affordable prices 2) có khả năng thanh toán
+annoy#verb | If something annoys people, it makes them angry or bothered. This often happens after someone does an action many times. | 1) làm trái ý, làm khó chịu, làm bực mình; chọc tức, làm cho tức giận 2) quấy rầy, làm phiền 3) quấy nhiễu, quấy rối (kẻ địch)
+commute#noun | A commute is a regular journey to work or to school. | 
+coordinate#noun | Coordinates are a set of numbers that tells others where you are on a map. | 1) tọa độ
+paperwork#noun | Paperwork is a task or number of tasks that involves a lot of the same written work. | 1) công việc giấy tờ
+quit#verb | If you quit something, you stop doing it; that is, you do not do it any more. | 1) bỏ, rời, buông 2) thôi, ngừng, nghỉ 3) rời đi, bỏ đi 4) trả lại, đáp lại, báo đền lại; trả sạch, thanh toán hết 5) cư xử, xử sự 6) to quit onself on thanh toán hết, giũ sạch được, thoát khỏi được
+authority#noun | To have authority means to have the power to make a decision. | 1) uy quyền, quyền lực, quyền thế 2) uỷ quyền 3) nhà cầm quyền, nhà chức trách, nhà đương cục 4) người có uy tín, người có thẩm quyền, chuyên gia, người lão luyện (về một môn nà 5) tài liệu có thể làm căn cứ đáng tin, căn cứ
+flu#noun | Short for influenza. | 1) (viết tắt) của influenza, bệnh cúm ((cũng) flue)
+captain#noun | A captain is a rank in the army between lieutenant and major. | 1) người cầm đầu, người chỉ huy, thủ lĩnh 2) tướng lão luyện; nhà chiến lược 3) đại uý 4) đại tá 5) thuyền trưởng, hạm trưởng 6) đội trưởng, thủ quân 7) trường lớp 8) trưởng kíp 9) phi công
+installation#noun | Installation is the act of installing. | 1) sự đặt (hệ thống máy móc, hệ thống sưởi…); sự đặt (ai) vào (nơi nào, tình trạng  2) lễ nhậm chức 3) máy móc đặt, hệ thống máy đặt, hệ thống điện đặt
+trainer#noun | A trainer is a person who trains other people. | 1) người dạy (súc vật) 2) người huấn luyện, huấn luyện viên
+availability#noun | Availability is the state or quality of being available. | 1) tính sẵn sàng để dùng, tính có thể dùng được 2) thời gian rảnh 3) sự có thể kiếm được, sự có thể mua được, sự có thể có được 4) sự có hiệu lực, sự có giá trị 5) tính có lợi, tính ích lợi
+bargain#noun | If you make a bargain with someone, that means you agreed with them to make an exchange or trade. | 1) sự mặc cả, sự thoả thuận mua bán; giao kèo mua bán 2) món mua được, món hời, món bở, cơ hội tốt (buôn bán)
+complimentary#adjective | If something is complimentary, it is said to praise or approve someone. | 1) ca ngợi, ca tụng, tán tụng 2) mời, biếu (vé)
+hike#noun | A hike is a long walk. | 1) cuộc đi bộ đường dài (để luyện sức khoẻ hoặc tiêu khiển) 2) cuộc hành quân
+midnight#noun | 12:00 am; the middle of the night. | 1) nửa đêm, mười hai giờ đêm
+productivity#noun | Productivity is the said to be how productive or efficient something or someone is. | 1) sức sản xuất; năng suất, hiệu suất
+rainy#adjective | If it is rainy, it is a wet day with rain. | 1) có mưa; có nhiều mưa; hay mưa
+relocate#verb | If you relocate something, you move it from one place to another. | 1) di chuyển tới; xây dựng lại 2) tái định vị; tìm lại
+trainee#noun | A trainee is a person who is undergoing training for a job. | 1) võ sĩ trẻ đang tập dượt để lên đài; người đang được huấn luyện 2) thực tập sinh
+transaction#noun | A transaction is the act of buying or selling something. | 1) sự thực hiện; sự giải quyết 2) sự quản lý kinh doanh; công việc kinh doanh; sự giao dịch 3) văn kiện hội nghị chuyên môn 4) một thao tác đơn vị có tính nguyên tử, không thể bị huỷ giữa chừng; một giao tác
+unhappy#adjective | If someone is unhappy, they are angry, sad, or depressed; to be upset. | 1) không có hạnh phúc, khổ sở, khốn khổ 2) không may, rủi, bất hạnh, không tốt, không hay
+verify#verb | To verify something is to get evidence to show that it is true. | 1) thẩm tra, kiểm lại 2) xác minh (lời nói, sự kiện) 3) thực hiện (lời tiên đoán, lời hứa…)
+automobile#noun | An automobile is a vehicle with four wheels and an engine or motor, made for people to ride in. | 1) xe ô tô
+courier#noun | A courier is a person or company that transports goods or documents. | 1) người đưa thư, người đưa tin tức, người thông tin (thường dùng để đặt tên báo)
+incomplete#adjective | If something is incomplete, it is not finished. | 1) thiếu, chưa đầy đủ 2) chưa hoàn thành, chưa xong
+questionnaire#noun | A questionnaire is a group of questions that go together, and are asked together. | 1) bản câu hỏi (để điều tra, để thăm dò ý kiến)
+baseball#noun | A sport where you try to hit a ball so that you can run to four bases, causing a run. The team with the most runs after nine or mo | 1) bóng chày
+dock#noun | A dock is solid a place for boats and other vehicles to connect to. | 1) giống cây chút chít 2) khấu đuôi (ngựa…) 3) dây đuôi (dây yên buộc vào khâu đuôi ngựa) 4) (từ Mỹ, nghĩa Mỹ) bến tàu 5) xưởng chữa tàu, xưởng đóng tàu 6) ga cuối cùng (của một tuyến đường) 7) (quân sự), (từ lóng) bệnh viện quân y 8) ghế (ngồi của) bị cáo (ở toà án)
+lamp#noun | A lamp is something that makes light (either from electricity or by burning fuel). | 1) đèn 2) mặt trời, mặt trăng, sao 3) nguồn ánh sáng (tinh thần…), nguồn hy vọng
+lately#adverb | If something has happened lately, it happened not long ago. This usually for something that might happen more than once. | 1) cách đây không lâu, mới gần đây
+machinery#noun | The group of machines that make up a production apparatus in a plant. | 1) máy móc,cơ giới 2) cách cấu tạo, cơ cấu các bộ phận máy 3) bộ máy, cơ quan 4) thiết bị sân khấu
+presenter#noun | A presenter is someone who presents a broadcast program. | 1) người dẫn chương trình (trên truyền thanh hoặc truyền hình), xướng ngôn viên
+seldom#adverb | If you seldom do something, you almost never do it. | 1) ít khi, hiếm khi
+signature#noun | When a person writes their own name with a pen, they are writing their signature. | 1) chữ ký 2) chìa (khoá) ((thường) key signature) 3) (signature tune) điệu nhạc dạo đầu 4) ký hiệu trang (để đóng sách cho đúng số trang) 5) vẻ, dấu hiệu
+worldwide#preposition | If something happens worldwide, it happens throughout the whole world. | 
+carrier#noun | A carrier is a person who carries. | 1) người đưa, người mang; người chuyên chở 2) hãng vận tải 3) cái đèo hang (ở xe đạp…) 4) người mang mầm bệnh; vật mang mầm bệnh 5) tàu chuyên chở 6) tàu sân bay ((cũng) air-craft carrier) 7) chim bồ câu đưa thư ((cũng) carrier pigeon) 8) vật mang, vật đỡ, giá đỡ 9) chất mang, phần tử mang
+designate#adjective | Designate is used after a role title to indicate that the person has been selected but has yet to take up the role. | 1) được chỉ định, được bổ nhiệm (nhưng chưa chính thức nhận chức)
+exclusive#adjective | If a group is exclusive, it excludes people or things that do not meet certain standards, criteria or conditions. | 1) loại trừ 2) riêng biệt, dành riêng (câu lạc bộ, cửa hàng…); độc chiếm, độc quyền 3) độc nhất 4) trừ, không kể, không gồm
+grocery#noun | Groceries are food and other household supplies that you buy in a store. | 1) việc buôn bán tạp phẩm 2) tiệm tạp hóa, cửa hàng tạp phẩm 3) hàng tạp hoá và thực phẩm phụ
+homework#noun | Homework is practice or study that you are supposed to do outside class. | 1) bài tập về nhà (cho học sinh) 2) (theo nghĩa đen, nay hiếm) Công việc làm ở nhà
+memorandum#noun | A memorandum is a short note that serves as a reminder. | 1) sự ghi để nhớ 2) giác thư, bị vong lục 3) bản ghi điều khoản (của giao kèo) 4) bản sao, thư báo
+photocopier#noun | A machine that makes copies of documents. | 1) máy photocopy, máy sao chụp tài liệu
+suite#noun | A series of objects; a number of things that are used or grouped together; a set. | 1) dãy, bộ 2) đoàn tuỳ tùng 3) tổ khúc 4) hệ
+thorough#adjective | Careful not to miss or omit any detail. | 1) hoàn toàn, hoàn bị, hoàn hảo 2) cẩn thận, kỹ lưỡng, tỉ mỉ
+bookstore#noun | A bookstore is a store that sells books. | 1) hiệu sách
+cater#verb | To cater is to bring or make food for an event. | 1) cung cấp thực phẩm, lương thực 2) phục vụ cho, mua vui cho, giải trí cho
+dental#adjective | Dental describes anything to do with the teeth. | 1) (Thuộc) răng 2) (Thuộc) nha khoa
+duration#noun | The time something takes, or how much time it takes. | 1) thời gian, khoảng thời gian (tồn tại của một sự việc)
+lounge#noun | A lounge is a waiting room in an office, airport. | 1) sự đi thơ thẩn, sự lang thang không mục đích 2) ghế dài, đi văng, ghế tựa 3) buồng đợi, phòng khách, phòng ngồi chơi (ở khách sạn)
+painter#noun | A painter is someone who paints. This might be an artist, or might be someone who paints buildings. | 1) thợ sơn, hoạ sĩ 2) dây néo (thuyền tàu)
+patron#noun | A patron is a supporter of something. | 1) người bảo trợ, người đỡ đầu; ông chủ, ông bầu 2) khách hàng (của một cửa hàng, thư viện,…) 3) thánh quan thầy, thánh bổn mệnh, thánh bản mệnh; thần thành hoàng, thánh bảo hộ 4) người được hưởng một chức có lộc
+prescription#noun | A written order, as by a physician, to tell which medicine to take and how many doses of it is needed. | 1) sự ra lệnh, sự truyền lệnh, sự sai khiến 2) mệnh lệnh, sắc lệnh 3) sự cho đơn; đơn thuốc 4) thời hiệu 5) phong tục tập quán lâu đời được viện ra (để biện minh cho cái gì)
+productive#adjective | If a person is productive, they are able to achieve great results from doing something. | 1) sản xuất 2) sinh sản, sinh sôi 3) sản xuất nhiều; sinh sản nhiều; màu mỡ, phong phú
+salad#noun | A salad is a food that is made of uncooked vegetables. It is often served with a dressing or vinegar. | 1) rau xà lách 2) món rau trộn dầu giấm 3) các món rau sống nói chung
+stack#noun | A pile of something similar. | 1) cây rơm, đụn rơm 2) xtec (đơn vị đo gỗ bằng khoảng 3 mét khối) 3) đống (than, củi) 4) một số lượng lớn, nhiều 5) cụm súng dựng chụm vào nhau 6) ống khói (nhà máy, xe lửa…); đám ống khói (trong nhà máy) 7) núi đá cao (ngoài biển khơi Ê-cốt)
+delegate#noun | A delegate is a person authorized to act as representative for one or more other people, especially at a conference or in governme | 1) người đại biểu, người đại diện 2) người được uỷ nhiệm 3) phái đoàn
+salesperson#noun | A salesperson is someone that sells things in a shop or on the go. | 1) người bán hàng
+calculator#noun | A calculator is a device used for doing mathematical calculation. | 1) người tính 2) máy tính
+completion#noun | Completion is the action from the verb complete. | 1) sự hoàn thành, sự làm xong 2) sự làm cho hoàn toàn, sự làm cho đầy đủ
+defect#noun | A defect in something is a mistake or problem that makes the thing not perfect. | 1) thiếu sót, sai sót, nhược điểm; tật xấu, khuyết điểm 2) sự hụt; độ hụt 3) số khuyết, góc khuyết
+garbage#noun | Garbage is any waste that is left over or anything that is thought to be worthless. | 1) lòng, ruột (thú…) 2) rác (nhà bếp) 3) văn chương sọt rác ((cũng) literary garbage)
+omit#verb | If you omit something, you leave it out. | 1) bỏ sót, bỏ quên, bỏ đi (một từ…) 2) không làm tròn (công việc), chểnh mảng
+spite#noun | Ill will or hatred toward another, accompanied with the disposition to annoy, harass, irritate, or thwart; a desire to harass, inj | 1) sự giận, sự không bằng lòng 2) sự thù oán; mối hận thù
+bathroom#noun | A bathroom is a room that has a bathtub or a shower. | 1) buồng tắm, phòng tắm, nhà vệ sinh
+cab#noun | A cab is a car that you can hire (pay for) for single trips. (Often taxi cab) | 1) xe tắc xi; xe ngựa thuê 2) buồng lái 3) cabin, buồng lái (ở xe vận tải)
+correspondence#noun | If two people are in correspondence, they are in a friendly discussion. | 1) sự xứng nhau, sự tương ứng; sự phù hợp 2) thư từ; quan hệ thư từ
+ladder#noun | A ladder is something you walk up use to get to a higher (or lower) position. There are two parallel sides and steps (rungs) betwe | 1) thang ((nghĩa đen) & (nghĩa bóng))
+photography#noun | Photography is the art of taking photographs. | 1) thuật nhiếp ảnh, thuật chụp ảnh; sự chụp ảnh
+sculpture#noun | A sculpture is a three-dimensional work of art that is created by shaping malleable objects and then chipping away pieces from it. | 1) thuật điêu khắc, thuật chạm trổ 2) công trình điêu khắc 3) đường vân, nét chạm (trên vỏ sò…)
+anniversary#noun | An anniversary is a day that is an exact number of years since a special event. | 1) ngày kỷ niệm; lễ kỷ niệm
+buffet#noun | A buffet is a meal that consists of different dishes from which guests serve themselves. | 1) quán giải khát (ở ga) 2) tủ đựng bát đĩa 3) cái đấm, cái vả, cái tát 4) điều rủi, điều bất hạnh
+defective#adjective | If something is defective, it is below its expected quality. . | 1) có thiếu sót, có nhược điểm; có tật xấu, có khuyết điểm; kém, không hoàn toàn 2) khuyết điểm
+ice cream#noun | Ice cream is a soft, frozen, cold dessert made with milk fat and sweet cream. | 1) kem, cà rem
+leak#noun | A hole in a tube. Usually used for gas tubes and water pipes. | 1) lỗ thủng, lỗ rò, khe hở 2) chỗ dột (trên mái nhà) 3) sự rò; độ rò 4) sự lộ (bí mật); điều bí mật bị lộ
+occupancy#noun | Occupancy is the act of occupying a place as an occupant or tenant. | 1) sự chiếm đóng, sự chiếm giữ 2) thời gian chiếm đóng
+renewal#noun | Renewal is the process or situation of starting again after a pause. | 1) sự phục hồi, sự khôi phục, sự tái sinh 2) sự thay mới, sự đổi mới 3) sự làm lại, sự nối lại, sự nhắc lại, sự tiếp tục lại
+urgent#adjective | If something is urgent, it needs attention quickly. | 1) gấp, cần kíp, khẩn cấp, cấp bách 2) khẩn nài, năn nỉ
+annually#adverb | If something happens annually, it happens once a year. | 1) hàng năm, năm một
+basketball#noun | A ball game with two teams of five players. A goal is scored when a player throws the ball into a net (attached to a hoop) at each | 1) thể bóng rổ
+delete#noun | A key that may be pressed to delete something (including text or files) from a computer. | 
+pet#noun | A pet is an animal that is kept by a person for company and friendship. | 1) cơn giận, cơn giận dỗi 2) con vật yêu quý, vật cưng 3) người yêu quý, con cưng… 4) cưng, yêu quý, thích nhất
+textbook#noun | A textbook is a book that is used in school, university, or college to study an academic topic. | 1) sách giáo khoa
+accurately#adverb | If something is done accurately, it is done correctly or with accuracy; it is not wrong. | 1) đúng đắn, chính xác, xác đáng
+cabin#noun | A cabin is a private room or compartment on a ship. | 1) cabin, buồng ngủ (ở tàu thuỷ, máy bay) 2) nhà gỗ nhỏ, túp lều
+conductor#noun | A conductor is a person who controls the tempo of an orchestra. | 1) người chỉ huy, người chỉ đạo, người điều khiển, người dẫn đường 2) người bán vé (xe điện, xe buýt) 3) người phục vụ hành khách (xe lửa) 4) chất dẫn (điện, nhiệt) 5) dây dẫn
+inspector#noun | An inspector is someone who wants to inspect something. | 1) người thanh tra 2) phó trưởng khu cảnh sát
+intern#noun | An intern is a student who is working in order to gain experience in that job or industry. | 1) interne 2) người bị giam giữ (trong một khu vực nhất định…)
+semester#noun | A semester is half of a school year. | 1) học kỳ sáu tháng
+confirmation#noun | A confirmation is when a statement or a promise is made sure and agreed with once again before it is published to the public. | 1) sự xác nhận; sự chứng thực 2) sự thừa nhận, sự phê chuẩn 3) sự làm vững chắc, sự củng cố 4) sự làm cho nhiễm sâu thêm (một thói quen…) 5) lễ kiên tín
+expertise#noun | If you have expertise in some area, you have great skill or knowledge that area. | 1) sự thành thạo, sự tinh thông 2) tài chuyên môn; ý kiến về mặt chuyên môn 3) sự giám định
+graph#noun | A graph shows data (numbers) as a picture. | 1) đồ thị 2) mạch 3) máy in thạch
+utility#noun | Utilities are the basic services that come to your house, such as electricity, phone, and water. | 
+voucher#noun | A voucher is a special piece of paper which can be used to get discounts on products. | 1) người bảo đảm 2) chứng chỉ, giấy chứng thực; biên lai 3) vé tạm (phát cho người xem muốn ra ngoài) (ở nhà hát, rạp chiếu bóng)
+banker#noun | A banker is someone who works at a bank and helps in managing the money and finances of people. | 1) chủ ngân hàng, giám đốc ngân hàng 2) người có cổ phần ở ngân hàng 3) nhà cái (đánh bạc) 4) bài banke 5) thợ đấu, thợ làm đất 6) ngựa (đua, săn) vượt rào
+behalf#noun | If you do something on someone's behalf, you do it for them or as their representative. | 1) on (in) behalf of thay mặt cho, nhân danh
+minimize#verb | If you minimize something, you make it as small as possible. | 1) giảm đến mức tối thiểu 2) đánh giá thấp
+optional#adjective | If something is optional, you may choose it or not. | 1) tuỳ ý, không bắt buộc 2) để cho chọn
+paycheck#noun | Money received (normally in the form of a check) in return for work performed during the previous pay period. | 
+polite#adjective | If you are polite, you treat people nicely and follow the social rules of your group. | 1) lễ phép, có lễ độ; lịch sự, lịch thiệp 2) tao nhã (văn…)
+protective#adjective | If something is protective, it is able to keep something safe. | 1) bảo vệ, bảo hộ, che chở 2) bảo vệ (về kinh tế) 3) phòng ngừa
+seller#noun | A seller is a person or thing that sells stuff. | 1) người bán, người phát hàng 2) thứ bán được, đồ bán được
+sidewalk#noun | A sidewalk is a long piece of ground beside a road for walking on. | 1) vỉa hè, lề đường
+sightsee#verb | When a person sightsees, they visit places of interest in a city or town. | 1) tham quan; du lãm
+soup#noun | Soup is a food usually made by boiling meat and vegetables in water to give the water flavour. | 1) xúp, canh; cháo 2) (từ lóng) Nitroglyxerin 3) (từ lóng) trời mây mù dày đặc và có mưa (máy bay không bay được…) 4) (từ lóng) khả năng chạy nhanh
+transit#noun | Transit refers to the movement of goods or people from one place to another. | 1) sự đi qua, sự vượt qua 2) sự quá cảnh 3) đường 4) sự qua đường kinh (kinh tuyến) (của một thiên thể); sự ngang qua mặt trời (của m
+wallet#noun | A wallet is a small case for holding money. It is made to fit in a pocket. | 1) đãy, bị (của người ăn mày); túi dết 2) cặp đựng giấy má 3) bao da, xắc cốt (đựng đồ chữa xe đạp…) 4) vì tiền
+cashier#noun | A cashier is a worker who collects money and gives out change at a store or bank. | 1) thủ quỹ
+casual#adjective | Something that is casual is relaxed and not formal. It's the way we act when we're with friends and family. | 1) tình cờ, bất chợt, ngẫu nhiên, vô tình, không có chủ định 2) tự nhiên, không trịnh trọng, bình thường, thường 3) vô ý tứ, cẩu thả; tuỳ tiện 4) không đều, thất thường, lúc có lúc không
+drill#noun | A drill is an object used to dig a hole. | 1) mũi khoan; máy khoan 2) sự tập luyện; thao tập 3) kỷ luật chặt chẽ; sự rèn luyện thường xuyên 4) thủ tục 5) vải thô 6) máy gieo và lấp hạt
+fountain#noun | A fountain is a structure that consists of one or more streams of water. | 1) suối nước, nguồn sông 2) vòi nước, vòi phun (công viên) 3) máy nước 4) bình dầu (đèn dầu), ống mực (bút máy) 5) nguồn
+juice#noun | Juice is the liquid that you get when you squeeze a fruit or vegetable. | 1) nước ép (của quả, thịt, rau) 2) dịch 3) phần tinh hoa, phần tinh tuý (của cái gì) 4) xăng, dầu; điện
+lane#noun | A lane is one part of the road that cars traveling in one direction stay in, usually divided by white or yellow paint from other l | 1) làn (đường) 2) đường nhỏ, đường làng 3) đường hẻm, ngõ hẻm (ở thành phố) 4) khoảng giữa hàng người 5) đường quy định cho tàu biển 6) đường dành riêng cho xe cộ đi hàng một
+popularity#noun | Popularity is the quality of being either well-liked or common. | 1) tính đại chúng 2) tính phổ biến 3) sự nổi tiếng, sự yêu mến của nhân dân; sự ưa thích của quần chúng
+poster#noun | A poster is a large piece of paper with a picture or writing on it. | 1) áp phích; quảng cáo 2) người dán áp phích, người dán quảng cáo ((cũng) bill-poster)
+promptly#adverb | If something is done promptly, it is done in soon and quickly. | 1) mau lẹ, nhanh chóng; ngay lập tức, đúng giờ, không chậm trễ 2) sẵn sàng; hành động không chậm trễ (người)
+retailer#noun | A retailer is a person or company that sells goods. | 1) người bán lẻ 2) người phao (tin đồn)
+vacancy#noun | A vacancy is an unoccupied position or job. | 1) tình trạng trống rỗng 2) khoảng không, khoảng trống 3) tình trạng bỏ không (nhà ở) 4) chỗ khuyết; chỗ trống 5) sự nhàn rỗi, sự rãnh rỗi 6) sự trống rỗng tâm hồn; tình trạng lơ đãng, tình trạng ngây dại
+bench#noun | A bench is a long, hard seat for more than one person. | 1) băng ghế, ghế dài 2) bàn (của thợ mộc, thợ đóng giày) 3) ghế ngồi của quan toà; toà án 4) ghế ngồi ở nghị viện Anh (của từng nhóm) 5) cuộc trưng bày, cuộc triển lãm (chó)
+cumulative#adjective | If something is cumulative it is combined or put together. | 1) tích lũy, dồn lại, chồng chất mãi lên
+directory#noun | A directory is a book or list of names, usually in alphabetical order with telephone numbers or addresses. | 1) sách chỉ dẫn, sách hướng dẫn 2) số hộ khẩu (trong một vùng) 3) (sử học) Hội đồng Đốc chính (thời cách mạng Pháp gồm 5 uỷ viên, từ 1795 đến 1799 4) ban giám đốc
+disposal#noun | Disposal is the act of getting rid of or throwing out something. | 1) sự sắp đặt, sự sắp xếp, sự bố trí, cách sắp xếp, cách bố trí 2) sự vứt bỏ đi, sự bán tống đi 3) sự bán, sự chuyển nhượng, sự nhượng lại 4) sự tuỳ ý sử dụng
+housekeeper#noun | A housekeeper is a person who is paid to maintain a house or a hotel. | 1) bà quản gia 2) người coi nhà, người giữ nhà
+internship#noun | An internship is a job a student takes in order to gain experience in that job or industry. | 1) cương vị học sinh nội trú, chức vị bác sĩ thực tập nội trú 2) cương vị giáo sinh
+knowledgeable#adjective | If a person is knowledgeable that person knows many things, or a great amount about something. | 1) thông thạo, biết nhiều
+organizer#noun | An organizer is a person who arranges the details of a public event. | 1) người tổ chức 2) người tổ chức nghiệp đoàn
+overdue#adjective | If something is overdue, it is has past a deadline for it to be done. | 1) quá chậm 2) quá hạn
+prediction#noun | A prediction is an idea or guess of what will happen in the future. | 1) sự nói trước; sự đoán trước, sự dự đoán 2) lời nói trước; lời đoán trước, lời dự đoán, lời tiên tri
+subscriber#noun | A subscriber is someone who subscribes to a person or thing. | 1) người góp tiền 2) người mua báo dài hạn; người đặt mua 3) những người ký tên dưới đây
+booklet#noun | A booklet is a small book, including audio CDs. | 1) cuốn sách nhỏ
+conditioner#noun | Conditioner is a substance (commonly liquid) used to improve the condition of a object. | 1) air-conditioner 2) người thử, người kiểm tra phẩm chất (hàng hoá)
+enroll#verb | If you enroll in a group, organization, school, or club, you become a member of it. | 1) tuyển (quân…) 2) kết nạp vào, ghi tên cho vào (hội…) 3) ghi vào (sổ sách toà án)
+frustrate#verb | If you frustrate someone, then you make him annoyed or upset. | 1) làm thất bại, làm hỏng 2) chống lại, làm cho mất tác dụng; làm cho vô hiệu 3) làm thất vọng, làm vỡ mộng
+garment#noun | A garment is a type of clothing. | 1) áo quần 2) vỏ ngoài, cái bọc ngoài
+orientation#noun | Someone's or something's orientation is the way they face, physically or psychologically. | 1) sự định hướng
+outlet#noun | An outlet is the thing on the wall you plug electronics into. | 1) chỗ thoát ra, lối ra; (nghĩa bóng) phương tiện thoả mãn… (chí hướng…) 2) cửa sông (ra biển, vào hồ…) 3) dòng sông, dòng nước (chảy từ hồ…) 4) thị trường, chỗ tiêu thụ; cửa hàng tiêu thụ, cửa hàng đại lý (của một hãng) 5) đài phát thanh phụ (phát lại của một hệ thống lớn hơn)
+packet#noun | A packet is a small container that goods are sold in. | 1) gói nhỏ 2) tàu chở thư ((cũng) packet boat) 3) món tiền được cuộc; món tiền thua cuộc (đánh cuộc, đánh đổ…) 4) viên đạn
+plumber#noun | A plumber is someone who installs and fixes pipes and drains to carry water, sewage and gas. | 1) thợ hàn chì
+specification#noun | Specification is a detailed description of the design and materials used to make something. | 1) sự chỉ rõ, sự ghi rõ, sự định rõ 2) đặc điểm kỹ thuật, chi tiết kỹ thuật 3) bản đặc tả (tiêu chuẩn…) 4) bản ghi chi tiết kỹ thuật một phát minh mới (máy…) 5) mô tả chi tiết
+auto#noun | Another way of spelling automobile. | 1) xe ô tô
+decorate#verb | If you decorate something, you make it look nice, usually by putting something pretty on it or painting it. | 1) trang hoàng, trang trí 2) tặng thưởng huy chương, tặng thưởng huân chương; gắn huy chương (cho ai)
+deduction#noun | Deduction is the process or result of thinking about information to find an answer or opinion. | 1) sự lấy đi, sự khấu đi, sự trừ đi 2) sự suy ra, sự luận ra, sự suy luận, sự suy diễn 3) điều suy luận
+definite#adjective | Someone is definite if they are sure. They have no doubt about what they're saying. | 1) xác định, định rõ 2) rõ ràng 3) hạn định
+economical#adjective | If something is economical, it is done in a way that uses little money or supplies. | 1) tiết kiệm 2) kinh tế
+efficiently#adverb | If something is done efficiently, it is done in an efficient manner. | 1) có hiệu quả, hiệu nghiệm 2) ưu việt (tiết kiệm, gọn, nhanh chóng)
+flyer#noun | A flyer is a leaflet or a piece of paper that is given to people on the streets as a form of advertizing. | 1) vật bay, con vật có cánh (như chim, sâu bọ…) 2) xe đi nhanh như bay; con vật bay nhanh 3) người lái máy bay 4) cái nhảy vút lên 5) người nhiều tham vọng 6) bánh đà
+franchise#noun | A franchise is the right to vote. | 1) quyền bầu cử 2) tư cách hội viên 3) quyền công dân 4) (sử học) đặc quyền
+generous#adjective | A generous person is one who gives time or money to help others. | 1) rộng lượng, khoan hồng 2) rộng rãi, hào phóng 3) thịnh soạn 4) màu mỡ, phong phú 5) thắm tươi (màu sắc) 6) dậm (rượu)
+interrupt#verb | If you interrupt someone, you stop them doing or saying one thing, and often ask them to do another. | 1) làm gián đoạn, làm đứt quãng 2) ngắt lời 3) án ngữ, chắn (sự nhìn…) 4) ngắt
+oven#noun | An oven is for cooking food. It's hot and people put food inside it. | 1) lò (để hấp bánh, để dùng trong thí nghiệm hoá học)
+pant#verb | If a person pants, they breathe shortly and quickly, when running, climbing, etc. | 1) nói hổn hển 2) thở hổn hển; nói hổn hển 3) mong muốn thiết tha, khao khát
+profitable#adjective | If something is profitable, it means it is money-making or it produces other good results. | 1) có lợi, có ích 2) sinh lãi, mang lợi
+refrigerator#noun | A refrigerator is a machine which keeps food cold. | 1) tủ ướp lạnh, phòng ướp lạnh
+reimburse#verb | When you reimburse someone, you give money back to the person, usually as a compensation. | 1) hoàn lại, trả lại (số tiền đã tiêu)
+vegetarian#noun | A vegetarian is a person or an animal that only eats plants and does not eat meat. | 1) người ăn chay
+administrator#noun | An administrator is a person who takes authority over someone or something. | 1) người quản lý 2) người cầm quyền hành chính, người cầm quyền cai trị 3) người quản lý tài sản (cho vị thành niên hoặc người đã chết) 4) ban giám hiệu
+broker#noun | A broker is a person who helps a buyer and seller do a trade. A broker is usually not involved in the trade and is not biased towa | 1) người môi giới, người mối lái buôn bán 2) người bán đồ cũ 3) người được phép bán hàng tịch thu; người định giá hàng tịch thu
+cancellation#noun | Cancellation is the act or process of cancelling something. | 1) sự bỏ, sự huỷ bỏ; sự xoá bỏ, sự bãi bỏ 2) dấu xoá bỏ 3) sự khử, sự ước lược
+confidential#adjective | If something is confidential, then it is private or meant to be kept a secret. | 1) kín, bí mật; nói riêng với nhau 2) thân tín, tâm phúc; được tin cẩn 3) thổ lộ tâm tình, tâm sự
+jet#noun | A jet is a stream of gas or liquid forced through a small opening. | 1) huyền 2) màu đen nhánh, màu đen như hạt huyền 3) tia (nước, máu, hơi…) 4) vòi (ống nước…) 5) vòi phun, giclơ 6) máy bay phản lực
+realistic#adjective | If something is realistic, it is expressed as an idea that can be achieved. | 1) hiện thực 2) theo thuyết duy thực 3) có óc thực tế
+thoroughly#adverb | If you do something thoroughly, you do it in a thorough or complete way. | 1) hoàn toàn, hoàn hảo 2) hết mực, hết sức, rất
+trash#noun | Useless things that are discarded. | 1) bã; bã mía ((cũng) cane-trash) 2) cành cây tỉa bớt 3) vật rác rưởi, đồ vô giá trị ((nghĩa đen) & (nghĩa bóng)) 4) người vô giá trị, đồ cặn bã
+usage#noun | The way or the amount of using; use. | 1) cách dùng, cách sử dụng 2) cách dùng thông thường 3) cách đối xử, cách đối đãi 4) thói quen, tập quán, tục lệ, lệ thường
+windy#adjective | If it is windy the wind is blowing. | 1) có gió, lắm gió, lộng gió 2) mưa gió, gió bão 3) đầy hơi 4) dài dòng, trống rỗng, huênh hoang 5) hoảng sợ, khiếp sợ 6) quanh co khúc khuỷu (con đường, sông…)
+automate#verb | If you automate a process, you make it automatic, for example work done by machines instead of humans. | 1) tự động hoá
+ferry#noun | A ferry is a boat that carries across a short stretch of water, usually going back and forth on the same route. | 1) bến phà 2) phà 3) quyền chở phà
+finalize#verb | If you finalize something, you complete or agree on a finished and definitive version of it. | 1) làm xong, hoàn thành 2) cho hình dạng cuối cùng, làm cho hình thành hình dạng cuối cùng; thông qua lần c 3) vào chung kết
+incur#verb | When you incur yourself to something, you bring yourself to it, especially if it is harmful. | 1) chịu, gánh, mắc, bị
+instruct#verb | If you instruct someone, you tell or teach them what to do or how to do something. | 1) chỉ dẫn, chỉ thị cho 2) dạy, đào tạo 3) truyền kiến thức cho; cung cấp tin tức cho, cung cấp tài liệu cho, cho hay, cho 
+loyal#adjective | To be loyal is to be true to someone; to always tell the truth to someone. | 1) trung thành, trung nghĩa, trung kiên
+luncheon#noun | A luncheon is a formal meal served in the middle of the day. | 1) tiệc trưa
+microphone#noun | A device that converts sound into electricity; microphones send sound to be broadcast or recorded. | 1) micrô, ống nói, máy vi âm
+overview#noun | An overview is a brief summary of an event. | 1) sự khái quát; miêu tả chung, ngắn gọn
+shortage#noun | A shortage is when there is too little of something. | 1) sự thiếu; số lượng thiếu
+spacious#adjective | If a place is spacious, it has plenty of empty space. | 1) rộng lớn, rộng rãi
+accomplishment#noun | An accomplishment is something that has been achieved successfully. | 1) sự hoàn thành, sự làm xong, sự làm trọn 2) sự thực hiện (mục đích…) 3) việc đã hoàn thành, việc làm xong, ý định đã thực hiện được; thành quả, thành tự 4) tài năng, tài nghệ (về nhạc, hoạ, nữ công…); (xấu) tài vặt
+accustom#verb | If you accustom someone to something, you make them familiar with, or used to it. | 1) làm cho quen, tập cho quen
+clinic#noun | A clinic is a place to see the doctor for health checkups or to buy medicine. | 1) bệnh viện thực hành 2) sự lên lớp ở buồng bệnh, sự thực hành ở buồng bệnh
+desktop#noun | A desktop is the top surface of the desk. | 1) mặt bàn
+jog#verb | If you jog you run slowly. | 1) lắc nhẹ, xóc nhẹ; đẩy nhẹ 2) hích bằng cùi tay (để cho chú ý…) 3) nhắc lại, gợi lại (trí nhớ) 4) đi lắc lư 5) bước đi khó khăn, bước đi thong thả 6) tiến hành, tiến triển, tiếp tục 7) chạy nước kiệu chậm (ngựa) 8) đi, lên đường
+leisure#noun | Leisure is time that is free from work or other duties, when a person can relax and do what they enjoy. | 1) thì giờ rỗi rãi, lúc thư nhàn
+nap#noun | A nap is a short sleep, usually in the daytime. | 1) giấc ngủ chợp, giấc trưa 2) dệt tuyết 3) lối chơi bài napôlêông 4) sự đánh cá tất cả tiền vào một con ngựa; con ngựa mình dốc hết tiền vào để đánh 
+reinforce#verb | If you reinforce something, you make it stronger. | 1) tăng cường, củng cố; tăng viện; tăng thêm sức mạnh
+sender#noun | A sender is someone who sends. | 1) người gửi (thư, quà…) 2) máy điện báo
+vacuum#noun | A vacuum is an area in space where no matter can be found. | 1) chân không
+wireless#adjective | A device, computer, etc. that is wireless does not have any wires, or communicates without using wires. | 1) không dây, rađiô
+yearly#adjective | Something that is yearly happens once every year. | 1) hằng năm 2) kéo dài một năm, suốt một năm
+appreciation#noun | An appreciation of something is the ability to see it's value and understand it. | 1) sự đánh giá 2) sự đánh giá đúng, sự đánh giá cao, sự hiểu rõ giá trị 3) sự thấy rõ, sự nhận thức, sâu sắc 4) sự biết thưởng thức, sự biết đánh giá 5) sự cảm kích 6) sự nâng giá trị 7) sự phê phán (một cuốn tiểu thuyết…)
+cargo#noun | Cargo is goods carried on a ship or airplane. | 1) hàng hoá (chở trên tàu thuỷ)
+cooperate#verb | If people cooperate, they help each other and work together towards the same goal. | 1) (nội động từ) Hợp tác, cộng tác, chung sức 2) hợp lại, góp lại, góp phần, đưa đến kết quả (vật, sự việc)
+distract#verb | If you distract someone, you make them pay attention to something different than what they were paying attention to before. | 1) làm sao lãng, làm lãng đi, làm lãng trí 2) làm rối bời, làm rối trí 3) làm điên cuồng, làm mất trí, làm quẫn trí
+dividend#noun | Dividend is the number that you divide by another number to get the result. | 1) số bị chia, cái bị chia 2) tiền lãi cổ phần; cổ tức
+exemption#noun | Exemption is the act or state of being free from something. | 1) sự miễn (thuế…)
+furnish#verb | To furnish is to give a place furniture or other supplies. | 1) cung cấp 2) trang bị đồ đạc cho (phòng, nhà…)
+hourly#adjective | If something is hourly, then it happens once every hour. | 1) hằng giờ, từng giờ, mỗi giờ một lần 2) hằng giờ, hằng phút, liên miên, luôn luôn
+laundry#noun | Laundry is clothes that need to be washed or that have been newly washed. | 1) chỗ giặt là quần áo; hiệu giặt 2) quần áo đưa giặt; quần áo đã giặt là xong
+mandatory#adjective | If something is mandatory, rules or laws say it must be done. | 1) lệnh 2) sự uỷ nhiệm, (thuộc) sự uỷ thác 3) buộc, bắt buộc
+mechanical#adjective | If something is mechanical it is related to a machine, like a machine, or done by a machine. | 1) máy móc; (thuộc) cơ khí; (thuộc) cơ học 2) máy móc, không sáng tạo
+pharmacy#noun | A pharmacy is a place someone can get prescription medicine. | 1) dược khoa; khoa bào chế 2) hiệu thuốc, nhà thuốc; phòng bào chế; trạm phát thuốc
+promotional#adjective | If something is promotional, it is of or about a promotion. | 1) quảng cáo (để bán hàng)
+quarterly#adjective | Happening four times every year; happening every 3 months. | 1) hàng quý, ba tháng một lần
+residential#adjective | A residential area is one where people live made up mostly of homes, rather than businesses or factories. | 1) nhà ở, (thuộc) nhà riêng 2) có liên quan tới nơi cư trú
+scholarship#noun | A scholarship is a special grant usually provided to a student to continue his/her studies overseas. | 1) sự học rộng, sự uyên thâm, sự uyên bác, sự thông thái 2) học bổng
+seeker#noun | A seeker is someone who seeks. | 1) người đi tìm
+temporarily#adverb | If something happens temporarily, it happens for a short amount of time. | 
+towel#noun | A towel is a large, soft piece of cloth that people use for drying themselves after they have a bath, or for drying dishes after t | 1) khăn lau; khăn tắm
+unattended#adjective | If something is unattended, it is not attended. | 1) không có người đi theo (hầu, giữ, chăm nom, phục dịch) 2) không chăm sóc, bỏ mặc
+accessible#adjective | If something is accessible, you can use it, look at it, enter it, etc. | 1) có thể tới được, có thể gần được 2) dễ bị ảnh hưởng 3) dễ gần (người)
+afterward#preposition | If something happens afterward, it happens after the time that you are talking about. | 
+apology#noun | An apology is words or actions that show you are sorry. | 1) lời biện bạch, lời biện giải 2) sự xin lỗi, sự tạ lỗi 3) cái tồi, vật tồi
+assemble#verb | If you assemble many people or things, you bring them together. | 1) tập hợp, tụ tập, nhóm họp 2) sưu tập, thu thập 3) lắp ráp
+automatic#adjective | If something is automatic, it works by itself. | 1) tự động 2) vô ý thức, máy móc
+carpenter#noun | A carpenter is a person who creates and repairs wooden houses and other objects. | 1) thợ mộc
+caterer#noun | A caterer is a person or company that is paid to provide food and drinks during an event. | 1) người cung cấp lương thực, thực phẩm 2) chủ khách sạn, quản lý khách sạn
+classify#verb | When you classify something, you sort it into different classes or categories. | 1) phân loại
+consultation#noun | Consultation is the process of getting advice or opinions from other people. | 1) sự hỏi ý kiến 2) sự tra cứu, sự tham khảo 3) sự bàn bạc, sự thảo luận, sự trao đổi ý kiến, sự hội đàm, sự hội ý 4) sự hội ý giữa các luật sư 5) sự hội chẩn
+durable#adjective | If something is durable, it can be used for a long period of time as it is able to resist wear and tear. | 1) bền, lâu bền
+glove#noun | A glove is a piece of clothing you wear on your hand to keep your hands warm or safe. | 1) bao tay, tất tay, găng
+hardware#noun | Tools and supplies needed to build and repair things. | 1) phần cứng, cương liệu 2) đồ ngũ kim 3) vũ khí
+malfunction#noun | A malfunction is a bad functioning or failure to function. | 1) sự chạy, trục trặc
+outdated#adjective | If something is outdated, it is too old for it to be used. | 1) lỗi thời, cổ
+patience#noun | If someone has patience, they can wait without feeling upset. | 1) tính kiên nhẫn, tính nhẫn nại; sự bền chí, sự nhẫn nại 2) sự chịu đựng 3) lối đánh bài paxiên (một người)
+postcard#noun | A postcard is a piece of paper with a message on it mailed without an envelope. | 1) bưu thiếp
+prospective#adjective | If someone or something is a prospective event, outcome, or situation, it is expected or likely to happen in the future. | 1) tương lai, sẽ tới về sau 2) tiềm năng
+revision#noun | A revision is a change or edit a to language, a plan, etc. | 1) sự xem lại, sự xét lại, sự duyệt lại 2) sự sửa lại
+strictly#adverb | If something is done strictly, it is done in a strict way. | 1) một cách nghiêm khắc, một cách nghiêm túc 2) hoàn toàn 3) thuần tuý
+tomato#noun | A tomato is a red, roundish fruit, roughly the size of a fist. It does not have a core nor pips. | 1) cây cà chua 2) quả cà chua
+tray#noun | A big plate for many people; a wide, long, flat thing that people put food on. | 1) khay, mâm 2) ngăn hòm
+vendor#noun | A vendor is a person or a company that sells things. | 1) vender 2) người bán nhà đất
+withdrawal#noun | Drug withdrawal is the group of symptoms that occur upon the decrease in intake of medications or recreational drugs. | 1) sự rút khỏi 2) sự rút ra 3) sự rút quân 4) sự rút lui (ý kiến) 5) sự rút (đơn kiện…) 6) sự huỷ bỏ; sự thu hồi (sắc lệnh…)
+anytime#determiner | Anytime is any time at all. | 
+badge#noun | A badge can be any token, sign, or emblem, that is worn on a person's clothing. | 1) huy hiệu, phù hiệu; quân hàm, lon 2) biểu hiện, vật tượng trưng; dấu hiệu
+brake#noun | The part of an object that makes it slow down. | 1) bụi cây 2) bracken 3) xe vực ngựa (tập cho ngựa kéo xe) 4) xe ngựa không mui 5) máy đập (lanh, gai dầu) 6) cái bừa to ((cũng) brake-harrow) 7) cái hãm, cái phanh 8) toa phanh ((cũng) brake-van)
+calculation#noun | Calculation is the act of calculating. | 1) sự tính, sự tính toán 2) kết quả tính toán 3) sự cân nhắc, sự đắn đo; sự tính toán hơn thiệt 4) sự trù liệu, sự trù tính, sự tính
+costly#adjective | If something is costly, it costs a lot of money. | 1) đắt tiền, quý giá 2) tốn kém, tốn tiền, hao tiền tốn của; tai hại (về số thương vong)
+equip#verb | If you equip a person or a place, you give them equipment. | 1) trang bị (cho ai… cái gì)
+excursion#noun | An excursion is a short trip or journey, especially for pleasure, education, or a specific purpose. | 1) (quân sự) cuộc đánh thọc ra 2) sự đi trệch 3) sự trệch khỏi trục
+graphic#adjective | Graphic means something is very clearly described, so that you can easily imagine what it looks like. | 1) đồ thị; minh hoạ bằng đồ thị 2) sinh động 3) tạo hình 4) (thuộc) chữ viết; (thuộc) hình chữ
+lengthy#adjective | If something is lengthy, it is very long. | 1) dài, dài dòng; làm buồn, làm chán
+librarian#noun | A librarian is a person who manages a library. | 1) thủ thư 2) người công tác thư viện, cán bộ thư viện
+meantime#noun | The meantime is the time between two things. | 1) trong lúc ấy, trong khi ấy
+merge#verb | If you merge two or more things, you combine them. | 1) hoà vào; hoà hợp, kết hợp, hợp nhất
+performer#noun | A performer is someone who entertains people with music, dance or acting. | 1) người biểu diễn
+pharmacist#noun | A pharmacist is a person who works in a pharmacy. | 1) dược sĩ; người buôn dược phẩm
+pizza#noun | A pizza is a baked Italian food made of rolled bread dough crust, generally topped with tomato sauce, cheese and other ingredients | 1) bánh pizza
+resignation#noun | Resignation is the act of resigning. | 1) sự từ chức; đơn xin từ chức 2) sự từ bỏ, sự trao, sự nhường (quyền lợi, hy vọng…) 3) sự cam chịu; sự nhẫn nhục
+reviewer#noun | A reviewer is a person who writes reviews things, such as books or movies, for a newspaper or other publications. | 1) nhà phê bình (sách…)
+terminate#verb | If someone terminates something, they bring it to an end or get rid of it; they finish it. | 1) vạch giới hạn, định giới hạn 2) làm xong, kết thúc, hoàn thành, chấm dứt 3) xong, kết thúc, chấm dứt, kết cục, kết liễu 4) tận cùng bằng (chữ, từ…)
+translation#noun | Translation is the process of changing words of sentences from one language to another. | 1) sự dịch; bản (bài) dịch 2) sự chuyển sang, sự biến thành 3) sự giải thích, sự coi là 4) sự thuyển chuyển (một giám mục) sang địa phận khác 5) sự truyền lại, sự truyền đạt lại (một bức điện) 6) (kỹ thuật) sự tịnh tiến 7) chuyển ngữ
+unfamiliar#adjective | If something is unfamiliar to you, it is not known to you; not familiar. | 1) không quen, không biết, lạ
+actress#noun | An actress is a female who performs as a character in a play or other theatrical work. | 1) nữ diễn viên, đào hát
+adjacent#adjective | If x has adjacent y, there is no other thing between x and y. | 1) gần kề, kế liền, sát ngay
+alternate#verb | To alternate is change between two positions. | 1) để xen nhau, xen kẽ, xen nhau; luân phiên, lần lượt kế tiếp nhau
+congratulate#verb | To congratulate somebody is to tell them that they did a good job. | 1) chúc mừng, khen ngợi
+escort#noun | A group of people (often with guns) who protect a famous person; a guard. | 1) đội hộ tống 2) người bảo vệ; người dẫn đường; người đi theo 3) người đàn ông hẹn hò cùng đi (với một người đàn bà)
+inexpensive#adjective | If something is inexpensive, it is not expensive. | 1) không đắt, rẻ
+mask#noun | A mask is something you wear over your face for protection, or to disguise yourself. | 1) mạng che mặt của phụ nữ ngày xưa; mặt nạ ((nghĩa đen) & (nghĩa bóng)) 2) mặt nạ phòng độc
+purse#noun | A purse is a small bag that is used to carry money. | 1) ví tiền, hầu bao 2) tiền, vốn 3) tiền quyên làm giải thưởng, tiền đóng góp làm giải thưởng 4) túi, bìu, bọng 5) ví tay, túi cầm tay (đàn bà)
+realtor#noun | A realtor is a person or business that helps people sell or rent real estate. They are a type of agent. | 1) địa ốc viên, chuyên viên địa ốc, chuyên viên bất động sản
+rearrange#verb | If you rearrange something, you change the order of (or move) it. | 1) sắp xếp lại, bố trí lại, sắp đặt lại
+reopen#verb | If you reopen something, you open it again. | 1) mở lại; lại tiếp tục, bắt đầu lại (sau một thời gian gián đoạn)
+soap#noun | Soap is a solid or liquid that you use to wash things. | 1) xà phòng
+spokesperson#noun | A spokesperson is a person who says what a group of people think or want. | 1) người nói hoặc được chọn để nói (thay mặt cho một nhóm); người phát ngôn (cả nam
+superior#adjective | If x is superior to y, x is better than y. | 1) cao, cao cấp 2) ở trên 3) khá hơn, nhiều hơn 4) tốt, giỏi 5) hợm hĩnh, trịch thượng 6) thượng, trên
+bake#verb | If you bake something, you cook it with dry heat all around it, usually in an oven. | 1) bỏ lò, nướng bằng lò 2) nung 3) làm rám (da mặt, quả cây) (mặt trời); bị rám
+businessperson#noun | A businessperson is a person whose profession is business. | 
+faulty#adjective | If something is faulty it is not working, or has gone wrong. | 1) có thiếu sót, mắc khuyết điểm 2) mắc lỗi 3) không tốt, không chính xác 4) bị rò (mạch)
+hobby#noun | A hobby is an activity that a person likes to do with their extra time. | 1) thú riêng, sở thích riêng 2) con ngựa nhỏ 3) xe đạp cổ xưa 4) chim cắt
+informal#adjective | If something is informal, it is friendly and casual; it is not official. | 1) không theo thủ tục quy định, không chính thức, không chính quy 2) thân mật, không trang trọng, không nghi thức
+kilometer#noun | A kilometer is a measurement of distance. It is 1,000 meters (3,280.8 feet or 0.621 miles). | 1) kilômet
+lawn#noun | Ground (generally in front of or around a house) that is covered with grass that is mowed short. | 1) vải batit (một thứ vải gai mịn) 2) bãi cỏ
+microscope#noun | A microscope is a device that makes tiny things easy to see. | 1) kính hiển vi
+mislead#verb | If I mislead you, I make you believe something that is not true. | 1) làm cho lạc đường, làm cho lạc lối 2) làm cho mê muội, làm cho lầm đường lạc lối 3) lừa dối
+misplace#verb | If you have misplaced something, you have lost it, usually for a short time. | 1) để không đúng chỗ ((nghĩa đen) & (nghĩa bóng))
+overhead#preposition | above your head; in the sky | 
+portfolio#noun | A portfolio is a case for carrying papers, drawings, photographs, maps and other flat documents. | 1) cặp (giấy tờ, hồ sơ) 2) danh sách vốn đầu tư (của một công ty, một nhà ngân hàng); danh mục 3) chức vị bộ trưởng
+rack#noun | A rack is a series of shelves stacked on top of each other. | 1) những đám mây trôi giạt 2) máng ăn (ở chuồng ngựa, chuồng trâu bò) 3) giá (để đồ đạc); giá để hành lý (trên xe lửa) ((cũng) luggage rack) 4) giá bom (trên máy bay oanh tạc) 5) thanh răng; cơ cấu thanh răng 6) cái trăn (công cụ tra tấn ngày xưa); sự tra tấn, sự hành hạ 7) sự đau nhói; nỗi đau khổ 8) nước kiệu (của ngựa)
+remodel#verb | If you remodel something, you change the appearance of it. | 1) làm lại, sửa đổi, tu sửa 2) tổ chức lại
+statistics#noun | Statistics are numbers about information. | 1) thống kê 2) khoa học thống kê
+tunnel#noun | A tunnel is a big hole for vehicles to drive in. | 1) đường hầm 2) hang (chuột…) 3) ống (lò sưởi) 4) đường hầm nằm ngang
+unlimited#adjective | When something is unlimited, it has no limit. | 1) không giới hạn, vô vùng, vô tận, vô kể
+vitamin#noun | A vitamin is something that we need in our food to help us live, that is different from protein, carbohydrates, fat or minerals. | 1) sinh tố, chất bổ, vi-ta-min
+zoo#noun | A zoo is a park that people go to where live animals can be seen. | 1) vường bách thú, vườn thú
+alert#adjective | To be alert is to be awake; attentive | 1) tỉnh táo, cảnh giác 2) linh lợi, nhanh nhẹn, nhanh nhảu, hoạt bát
+auditorium#noun | An auditorium is a room built for an audience to watch a performance. | 1) phòng thính giả, giảng đường
+celebrity#noun | A famous person. | 1) sự nổi danh, sự nổi tiếng, danh tiếng 2) nhân vật có danh tiếng, người nổi danh 3) (thuộc) nhân vật có danh tiếng
+deduct#verb | To deduct is to take one thing away from another; to make smaller; often dealing with money. | 1) lấy đi, khấu đi, trừ đi
+disruption#noun | A disruption happens when the normal flow or sequence of something is interrupted. | 1) sự đập gãy, sự đập vỗ, sự phá vỡ; sự gẫy vỡ 2) tình trạng xâu xé, tình trạng chia rẽ 3) sự đánh thủng 4) sự ngắt quãng
+electrician#noun | An electrician is a person who fixes things related to electricity. | 1) thợ lắp điện; thợ điện
+enthusiastic#adjective | Enthusiastic means having or showing intense enjoyment, interest, or approval. | 1) hăng hái, nhiệt tình; say mê
+graduation#noun | Graduation is when a student finishes a course (usually in school) and gets a diploma. This is usually done with a ceremony. | 1) sự chia độ 2) sự tăng dần dần 3) sự sắp xếp theo mức độ 4) sự cô đặc dần (bằng cách cho bay hơi) 5) sự cấp bằng tốt nghiệp; sự tốt nghiệp; (từ Mỹ, nghĩa Mỹ) lễ trao bằng tốt nghiệp
+icy#adjective | If something is icy it is covered with ice. | 1) đóng băng 2) phủ băng, có băng 3) băng giá, lạnh lẽo 4) lạnh lùng, lânh đạm (thái độ…)
+irregular#adjective | Something that is not standard or regular. | 1) không đều 2) bất quy tắc, không theo quy tắc, bất quy ước
+login#noun | Login is the act of logging in to a computer, or system using a user's identification and password. | 1) khởi nhập, đăng nhập
+mineral#noun | A mineral is a substance in the earth such as calcium, salt, iron, etc. | 1) khoáng vật 2) quặng 3) nước khoáng
+motorcycle#noun | A motorcycle is a vehicle with two wheels and an engine. | 
+necessity#noun | An object that is really needed. | 1) sự cần thiết, điều tất yếu, điều bắt buộc 2) điều kiện cần (so với điều kiện đủ) 3) những thứ cần thiết, những thứ cần dùng 4) cảnh nghèo túng
+planner#noun | A planner is a person who plans. | 1) người đặt kế hoạch
+programmer#noun | A programmer is a person who writes computer programs; a software developer. | 1) người lập trình (trên máy tính)
+recruiter#noun | A recruiter is a person who is hired to recruit other people. | 1) nhà tuyển dụng
+remainder#noun | A remainder is a part remaining or the parts remaining after other parts have been removed from an object. | 1) phần còn lại, chỗ còn lại 2) dư, số dư 3) quyền thừa kế 4) những loại sách ế (đem bán hạ giá)
+statue#noun | A statue is a model of somebody or something. | 1) tượng
+steadily#adverb | If something is done steadily, it is done in a steady way. | 1) vững, vững chắc, vững vàng 2) đều đặn, đều đều 3) kiên định, không thay đổi; trung kiên 4) vững vàng, bình tựnh, điềm tựnh 5) đứng đắn, chín chắn
+vacant#adjective | When something is vacant, it is unused, unoccupied or empty. | 1) trống, rỗng 2) bỏ không, trống 3) khuyết, thiếu 4) rảnh rỗi (thì giờ) 5) trống rỗng (óc); lơ đãng, ngây dại (cái nhìn)
+accessory#noun | An accessory is an extra item, not needed, but which adds to the whole. | 1) đồ phụ tùng; vật phụ thuộc; đồ thêm vào 2) kẻ tòng phạm, kẻ a tòng, kẻ đồng loã
+assembly#noun | A group of people who came together for an event. | 1) cuộc họp 2) hội đồng 3) hội nghị lập pháp; (Mỹ) hội đồng lập pháp (ở một số bang) 4) tiếng kèn tập hợp 5) sự lắp ráp; bộ phận lắp ráp 6) hợp ngữ
+basket#noun | A basket is something like a bucket but with many holes like a net, made of soft sticks or grass or other long, thin material. Peo | 1) cái rổ, cái giỏ, cái thúng 2) tay cầm của roi song; roi song; roi mây 3) hình rổ, hình giỏ 4) bằng song, bằng mây
+certification#noun | Certification is the act of granting a certificate. | 1) sự cấp giấy chứng nhận 2) giấy chứng nhận
+closure#noun | A closure is an event that signifies an ending of something. | 1) sự bế mạc (phiên họp) 2) sự kết thúc (cuộc thảo luận) bằng cách cho biểu quyết 3) sự đóng kín
+dislike#verb | If a person dislikes someone or something, they do not like someone or something. | 1) không ưa, không thích, ghét
+downstairs#preposition | If something is downstairs, it is on the level at the bottom of the stairs. | 
+expiration#noun | Expiration is the ending of the period for which a contract is valid. | 1) sự thở ra 2) sự thở hắt ra; sự tắt thở, sự chết 3) sự mãn hạn, sự kết thúc
+headache#noun | A headache is a pain in your head. | 1) chứng nhức đầu 2) vấn đề hắc búa
+jam#noun | Jam is a sweet spread for bread made by boiling fruit. | 1) mứt lỏng 2) sự kẹp chặt, sự ép chặt 3) sự ấn vào, sự tọng vào, sự nhồi nhét 4) đám đông chen chúc, đám đông tắc nghẽn 5) sự mắc kẹt, sự kẹt (máy…) 6) tình hình khó khăn, tình thế khó xử, hoàn cảnh bế tắc 7) nhiễu (lúc thu)
+nail#noun | A nail is a small, long, thin sharp metal thing for holding wood together. People put it into the wood by hitting it with a hammer | 1) móng (tay, chân); móng vuốt (thú vật) 2) cái đinh 3) nên (đơn vị đo lường cổ, bằng khoảng 55 cm)
+optimistic#adjective | A person who is optimistic expects the best in all possible ways. | 1) lạc quan chủ nghĩa
+pedestrian#noun | A person who is walking or traveling by foot. | 1) người đi bộ, khách bộ hành 2) vận động viên (môn) đi bộ
+projection#noun | A projection is when something juts out. | 1) sự phóng ra, sự bắn ra 2) phép chiếu, sự chiếu, hình chiếu 3) sự dự phóng, sự dự đoán 4) sự chiếu phim 5) sự nhô ra; sự lồi ra; chỗ nhô ra, chỗ lồi ra 6) sự đặt kế hoạch, sự đặt đề án 7) sự hiện hình, sự hình thành cụ thể (một ý nghĩ, một hình ảnh trong trí óc)
+sleeve#noun | A sleeve is the part of a shirt that covers the arm. | 1) tay áo 2) ống ngoài, ống bọc ngoài, măngsông
+suburb#noun | A suburb is the area around a city where people live. | 1) ngoại ô
+takeover#noun | A takeover is the act of gaining control of something, especially a business or organization, often by buying most of its shares. | 1) thu mua
+unsure#adjective | If you are unsure about something, you are not certain or still deciding. | 1) không chắc chắn 2) không thật, không xác thực
+upstairs#preposition | If something is upstairs, it is on the level at the top of the stairs. | 
+verbal#adjective | Something that is verbal is something that has to do with words. | 1) từ, (thuộc) lời 2) bằng lời nói, bằng miệng 3) theo chữ một, từng chữ một (dịch) 4) (thuộc) động từ, có nguồn động từ
+visa#noun | A visa is a document that gives you permission to enter a country. | 
+wildlife#noun | Wildlife is the natural stock of animals and plants found in a particular place. It usually means the native birds and mammals. | 1) những thú vật, chim muông… hoang dã 2) wildlife conservation 3) sự bảo tồn những loài thú, chim rừng
+workforce#noun | A workforce is the total number of people working in an organization or country. | 1) lực lượng lao động
+absent#adjective | If something is absent, it means to be not in a place or missing. | 1) vắng mặt, đi vắng, nghỉ 2) lơ đãng
+accumulate#verb | If you accumulate something, you bring it together. | 1) (ngoại động từ) Chất đống, chồng chất, tích luỹ, gom góp lại 2) làm giàu, tích của 3) thi cùng một lúc nhiều bằng (ở trường đại học)
+appraisal#noun | An appraisal is an opinion or estimated value. | 1) sự đánh giá; sự định giá
+apprentice#noun | An apprentice is one who learns from a mentor or organization. | 1) người học việc, người học nghề 2) người mới vào nghề, người mới tập sự 3) thuỷ thủ mới vào nghề; hoa tiêu mới tập sự
+businessman#noun | A businessman is a man whose profession is business. | 1) nhà kinh doanh, thương gia 2) người quen giao dịch
+ceiling#noun | The top part of a room. | 1) trần (nhà…) 2) độ cao tối đa (của một máy bay) 3) giá cao nhất; bậc lương cao nhất
+colorful#adjective | Something that is colorful has a lot of colors. | 1) rực rỡ 2) (Người) đầy nghị lực, đầy sinh lực 3) báng bổ
+compensate#verb | If you compensate somebody, you give them something because they have lost something or done something for you. | 1) bù, đền bù, bồi thường 2) bù
+costume#noun | A costume is the clothes you wear that makes you look like someone or something else. | 1) quần áo, y phục 2) bộ quần áo cải trang 3) cách ăn mặc, trang phục, phục sức
+editorial#noun | An editorial is an article of a magazine or newspaper that shows the opinion of the editors. | 1) bài xã luận (của một tờ báo…)
+effectiveness#noun | The effectiveness of something is defined as how effective it is. | 1) sự có hiệu lực 2) ấn tượng sâu sắc
+facilitate#verb | If X facilitates Y, X makes Y easier. | 1) làm cho dễ dàng; làm cho thuận tiện
+firefighter#noun | A firefighter is a person whose job is to fight fires and put them out. | 1) lính chữa cháy
+gasoline#noun | Gasoline is also known as fuel for vehicles. | 1) dầu lửa, dầu hoả 2) xăng, dầu xăng
+inappropriate#adjective | If something that is inappropriate, it is not appropriate, something that is not needed. | 1) không thích hợp, không thích đáng
+internet#noun | The Internet, the largest worldwide internet. | 1) liên mạng: một hệ thống mạng lưới máy tính được liên kết với nhau bằng giao thức 2) internet
+landlord#noun | A landlord is a person that owns living space and rents it to people (called tenants). | 1) chủ nhà (nhà cho thuê) 2) chủ quán trọ, chủ khách sạn 3) địa chủ
+layout#noun | A layout is the way items are arranged. | 1) bố cục, bố trí, xếp đặt, layout
+lunchtime#noun | Lunchtime is the time that lunch is usually eaten at. | 1) giờ ăn trưa
+payroll#noun | A payroll is a list of employees of a company and the amount of money (salary) they are paid. | 1) bảng lương 2) tổng số tiền phải trả cho nhân viên (trong công ty)
+pharmaceutical#adjective | Pharmaceutical companies, research, products, etc., are those dealing with the development and production of drugs or medicines. | 1) dược khoa
+plausible#adjective | If an explanation is plausible, it seems valid or true. | 1) có vẻ hợp lý, có vẻ đúng (lời nói, lý lẽ) 2) nói có vẻ ngay thẳng; nói có vẻ đáng tin cậy (người)
+premium#noun | A premium is an amount of money paid for insurance. | 1) phần thưởng 2) tiền thưởng 3) tiền đóng bảo hiểm 4) tiền học việc (trả ngay cho người dạy nghề) 5) tiền các đổi tiền ((cũng) premium on exchange)
+safely#adverb | If something is done safely, it is done in a dangerous manner. | 1) an toàn, chắc chắn (được che chở khỏi nguy hiểm, thiệt hại) 2) có thể tin cậy, chắc chắn 3) thận trọng, dè dặt; tỏ ra thận trọng
+simplify#verb | If you simplify something, you make it easier; you make it less complex. | 1) làm đơn giản, đơn giản hoá
+specialty#noun | A specialty is something that a person is an expert in. | 1) hợp đồng (đặc biệt) có đóng dấu 2) ngành chuyên môn, ngành chuyên khoa 3) nét đặc biệt 4) món đặc biệt (của một hàng ăn…); sản phẩm đặc biệt (của một hãng sản xuất)
+tech#noun | Tech is technology, especially modern computing or advanced technology. | 1) trường cao đẳng kỹ thuật, trường đại học kỹ thuật, học viện kỹ thuật 2) nhà kỹ thuật 3) kỹ thuật cao, (thuộc) công nghệ cao
+unexpected#adjective | When something is unexpected, it is not expected. It was not thought that it would happen. | 1) không mong đợi, bất ngờ, không ngờ, thình lình
+unspecified#adjective | Not specified; without specification. | 1) không chỉ rõ, không nói rõ
+adhere#verb | If one thing adheres to another, they stick to each other. | 1) dính chặt vào, bám chặt vào 2) tham gia, gia nhập 3) tôn trọng triệt để; trung thành với, gắn bó với; giữ vững 4) tán thành, đồng ý
+bankrupt#adjective | If you are bankrupt you have declared bankruptcy (protection by law from debt you cannot pay). | 1) vỡ nợ, phá sản 2) thiếu, không có, mất hết
+caution#noun | Caution is being careful and planning ways to avoid danger or being hurt. | 1) sự thận trọng, sự cẩn thận 2) lời cảnh cáo, lời quở trách 3) người kỳ quái; vật kỳ lạ 4) người xấu như quỷ
+clip#noun | A clip is a small item to hold things on to another. | 1) cái ghim, cái cặp, cái kẹp 2) cái nạp đạn 3) sự đi nhanh 4) đứa bé láo xược, ranh con hỗn xược
+comply#verb | If you comply with something, you act accordingly to meet specific standards. | 1) tuân theo, chiếu theo, đồng ý làm theo
+diner#noun | A diner is a place where people go to eat. It is like a cheap restaurant. | 1) người dự bữa ăn, người dự tiệc 2) toa ăn (trên xe lửa) 3) quán ăn rẻ tiền
+duplicate#noun | A duplicate is an exact copy of something. | 1) bản sao 2) vật trùng lặp, vật giống hệt, vật làm giống hệt (một vật khác) 3) từ đồng nghĩa 4) biên lai cầm đồ
+eager#adjective | To be eager is to hardly be able to wait to do something. | 1) ham, háo hức, hăm hở, thiết tha, hau háu 2) nồng (rượu…) 3) rét ngọt
+economist#noun | An economist is an expert in economics, especially one who studies economic information and extracts higher-level information or p | 1) nhà kinh tế học 2) người tiết kiệm 3) người quản lý (tiền bạc…)
+embassy#noun | The official office and living area of one country in another country. Such as an ambassador. | 1) chức đại sứ, hàm đại sứ; toà đại sứ, sứ quán; đại sứ và cán bộ nhân viên (ở toà  2) sứ mệnh
+fasten#verb | When you fasten a belt, a coat, a bag, etc., you join the two sides of it so it is closed. | 1) buộc chặt, trói chặt 2) đóng chặt 3) dán mắt nhìn; tập trung (suy nghĩ) 4) gán cho đổ cho 5) buộc, trói 6) đóng, cài
+harmful#adjective | Something that causes harm, something that can cause injury, damage, or loss. | 1) gây tai hại, có hại
+informative#adjective | If something is informative, it provides interesting or useful information. | 1) cung cấp nhiều tin tức, có nhiều tài liệu 2) có tác dụng nâng cao kiến thức
+institute#noun | An institute is an organisation such as a school or hospital that does teaching or research. | 1) viện, học viện; hội; trụ sở viện, trụ sở hội 2) cơ sở đào tạo kỹ thuật (cấp đại học) 3) đơn vị nghiên cứu và giảng dạy chuyên đề (ở đại học) 4) thể chế 5) bản tóm tắt những điều cơ bản (về pháp lý…)
+kit#noun | A kit is a collection of tools. | 1) của kitten 2) mèo con 3) thùng gỗ; chậu gỗ 4) đàn viôlông nhỏ 5) đồ đạc quần áo (của bộ đội…); hành lý (đi du lịch); đồ lề (đi săn bắn, đi câu…) 6) dụng cụ làm việc, bộ đồ nghề 7) túi đựng đồ đạc quần áo (của bộ đội…); túi (đầy)
+locally#adverb | If something is true or happens locally, it does so in or near a specific area. | 1) với tính chất địa phương, cục bộ
+mentor#noun | A mentor is a wise and trusted guide and adviser. | 1) người thầy thông thái, người cố vấn dày kinh nghiệm 2) giáo dục viên, mento
+nominate#verb | To name someone for a role or position, including that of an office. | 1) chỉ định, chọn, bổ nhiệm 2) giới thiệu, cử
+opt#verb | If you opt for something, you choose it instead of something else. | 1) chọn, chọn lựa
+parade#noun | A parade is an event which involves moving from one place to another. Sometimes marching is a part of the event. | 1) sự phô trương 2) cuộc diễu hành, cuộc duyệt binh 3) nơi duyệt binh; thao trường ((cũng) parade ground) 4) đường đi dạo mát; công viên
+physician#noun | A physician is someone who treats illness and injuries with medication rather than with surgery. | 1) thầy thuốc 2) người chữa
+polish#verb | Someone polishes something when they rub it with a cloth to make it smooth and shiny. Sometimes wax or a special liquid is used. | 1) đánh bóng, làm cho láng 2) làm cho lịch sự, làm cho thanh nhã, làm cho tao nhã 3) bóng lên
+postage#noun | Postage is money that is paid to have a letter or package delivered to someone. | 1) bưu phí
+recreational#adjective | If a place is used for recreational purposes, it is used for activities that are done for leisure when one is not working. | 1) sự giải trí, (thuộc) sự tiêu khiển; có tính chất giải trí, có tính chất tiêu khi 2) làm giải trí, làm tiêu khiển
+rehearse#verb | To repeat something. | 1) nhắc lại, kể lại 2) diễn tập (vở kịch, bài múa…)
+removal#noun | Removal is the process of removing someone or something. | 1) việc dời đi, việc di chuyển; sự dọn (đồ đạc…) 2) sự dọn nhà, sự đổi chỗ ở 3) sự tháo (lốp xe…) 4) sự cách chức (viên chức) 5) sự tẩy trừ (thói tham nhũng, sự loại bỏ (cái gì…); sự xoá bỏ (dấu vết, tật xấu) 6) sự giết, sự thủ tiêu (ai) 7) sự bóc (niêm phong) 8) sự cắt bỏ
+satisfactory#adjective | If something is satisfactory, it is good enough. | 1) làm thoả mãn, làm vừa ý; đầy đủ, tốt đẹp 2) để đền tội, để chuộc tội
+seasonal#adjective | If something is seasonal, it is related to or is reliant on a season or period of the year. | 1) từng thời, từng lúc, từng mùa, từng vụ
+separately#adverb | If you do something separately, you do it as individual entities. | 1) không cùng nhau; thành người riêng, vật tách riêng ra
+turnover#noun | a turnover is a type of flaky pastry | 1) sự đổ lật (xe) 2) doanh thu 3) sự luận chuyển vốn; vốn luân chuyển 4) số lượng công nhân thay thế (những người thôi việc trong một thời gian nhất định 5) bài báo lấn sang trang 6) bánh xèo, bánh kẹp
+unnecessary#adjective | If something is unnecessary, it is not needed. | 1) không cần thiết, thừa, vô ích
+accordingly#adverb | If something is done accordingly, it is done in a comfortable or agreeable manner. | 1) do đó, vì vậy, cho nên 2) cho thích hợp (với hoàn cảnh)
+apple#noun | An apple is a sweet, red, yellow or green fruit. | 1) quả táo, quả táo tây. [từ thế kỷ IX] 2) thứ gì đó giống với quả táo (tây), như quả địa cầu, quả bóng hay bầu ngực 3) thứ gì đó giống với quả táo (tây), như quả địa cầu, quả bóng hay bầu ngực. Quả b 4) thứ gì đó giống với quả táo (tây), như quả địa cầu, quả bóng hay bầu ngực. Phần  5) thứ gì đó giống với quả táo (tây), như quả địa cầu, quả bóng hay bầu ngực. Táo A 6) trái cấm. [từ thế kỷ XI] 7) cây táo, cây táo tây. [từ thế kỷ XV] 8) gỗ cây táo tây. [từ thế kỷ XIX] 9) nói tắt của apples and pears, từ lóng chỉ cầu thang. [từ thế kỷ XX]
+applicable#adjective | If something is applicable, it is related or applies to the person or situation. | 1) có thể dùng được, có thể áp dụng được, có thể ứng dụng được 2) xứng, thích hợp
+auction#noun | An auction is a sale where the goods are sold to the person who offers the most money. | 1) sự bán đấu giá
+balcony#noun | A balcony is a raised platform that is connected to the building and surrounded with a bar or railing. | 1) bao lơn 2) ban công (trong nhà hát)
+basement#noun | A basement is part of a house or building that is under the ground. | 1) nền móng, móng (của một bức tường…) 2) tầng hầm 3) phần thấp nhất của một cái gì đó, đặc biệt là đá; lớp đá nằm dưới
+beforehand#preposition | Before something else happens. | 
+culinary#adjective | Culinary is something about kitchen and cooking. | 1) nấu nướng, (thuộc) việc bếp núc 2) xào nấu được (rau)
+documentary#noun | A documentary is a type of movie or TV program that gives real information about a specific topic or event. | 1) phim tài liệu
+earthquake#noun | An earthquake is a natural event that causes the ground to shake up and down, and sometimes, may destroy buildings. | 1) sự động đất 2) sự chấn động (xã hội…)

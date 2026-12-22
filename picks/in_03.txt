@@ -1,0 +1,600 @@
+novice#noun | A novice is a person who is new to a field or activity. | 1) người tập việc; người mới học, người chưa có kinh nghiệm 2) tín đồ mới, người mới tu
+onwards#adverb | forward | 1) onward
+oscillation#noun | An oscillation is the movement of something in a regular rhythm. | 1) sự lung lay, sự đu đưa 2) sự lưỡng lự, sự do dự; sự dao động 3) sự dao động
+partition#noun | A partition is a physical barrier which separates a space into two parts. | 1) sự chia ra 2) ngăn phần 3) liếp ngăn, bức vách ngăn 4) sự chia cắt đất nước 5) sự chia tài sản
+physiological#adjective | If something is physiological, it is related to physiology. | 1) sinh lý học
+quiz#noun | A small group of questions asked together. Often a quiz is like a small test at school. | 1) kỳ thi kiểm tra nói (miệng), kỳ thi vấn đáp; câu hỏi kiểm tra nói (miệng), câu h 2) cuộc thi (ở đài phát thanh, đài truyền hình) 3) người hay trêu ghẹo chế nhạo 4) người hay nhìn tọc mạch 5) người lố bịch, người kỳ quặc 6) cái dùng để chế giễu (như hình nộm, tranh vẽ, lời nói…)
+radius#noun | A radius is a straight line between the centre of a circle and its circumference. | 1) bán kính 2) vật hình tia; nan hoa (bánh xe) 3) phạm vi, vòng 4) xương quay 5) vành ngoài (của cụm hoa đầu); nhánh toả ra (của cụm hoa tán) 6) tầm với (của cần trục…)
+receptor#noun | A receptor is a protein on a cell wall that responds to sensory stimuli such as light or, heat. | 1) cơ quan nhận cảm, thụ quan
+repertoire#noun | Your repertoire is all the music, dances, poems, etc. that you know and can perform. | 1) vốn tiết mục biểu diễn (của một nghệ sĩ, một đội văn công) ((cũng) repertory)
+respiratory#adjective | A respiratory problem refers to something that affects breathing or the lungs. | 1) sự thở, (thuộc) hô hấp
+scroll#noun | A scroll is a writing that is formed into a roll of paper or parchment. | 1) cuộn giấy, cuộn da lừa, cuộn sách, cuộc câu đối; (từ cổ, nghĩa cổ) bảng danh sác 2) đường xoáy ốc 3) hình trang trí dạng cuộn
+secrete#verb | If something secretes a substance, it produces and discharges it. | 1) cất, giấu 2) tiết ra
+sensory#adjective | If something is sensory, it is related to sensations or physical senses. | 1) bộ máy cảm giác; (thuộc) cảm giác; (thuộc) giác quan
+solvent#noun | A solvent is a liquid that dissolves a solute to form a solution. | 1) dung môi 2) yếu tố làm tan, yếu tố làm yếu đi
+sperm#noun | A sperm is a single reproductive cell of a male animal. | 1) tinh dịch 2) spermatozoon 3) sperm-whale 4) spermaceti
+syllable#noun | A syllable is a word or part of a word that has one vowel sound in it. The vowel might have consonants around it or be by itself. | 1) âm tiết 2) từ, chữ; chi tiết nhỏ
+terminology#noun | Terminology is the set of terms actually used with a particular technical application in a subject of study or profession | 1) thuật ngữ học 2) thuật ngữ
+transcribe#verb | To change a use of language (usually a speech, but it can also mean sign language or others), to another use. Today, it usually me | 1) sao lại, chép lại 2) phiên âm (bằng dấu phiên âm) 3) chuyển biên 4) ghi lại để phát thanh, phát thanh theo chương trình đã ghi lại
+vector#noun | A vector is a quantity with both a size and a direction. | 1) một phần tử trong không gian véctơ 2) đại lượng có hướng, ví dụ như hướng và tốc độ của chuyển động, vận tốc 3) vật mang các bệnh 4) vị trí trong bộ nhớ 5) danh sách hoặc mảng 1 chiều 6) một người hay vật thể trong xã hội đô thị
+yeast#noun | Yeast is a type of fungus that is used in making alcoholic drinks such as beer and wine, and for making bread swell and become lig | 1) men, men rượu, men bia 2) bọt (rượu lên men, sóng…)
+amino#noun | A basic amino group (-NH2). | 
+artifact#noun | An artifact is an object that was made by a human. | 1) sự giả tạo, giả tượng 2) đồ tạo tác (do người tiền sử tạo ra, để phân biệt với những đồ vật lấy sẵn trong
+bilingual#adjective | If a person is bilingual, they are able to speak two languages. | 1) sử dụng hai thứ tiếng, thông thạo hai thứ tiếng, song ngữ
+chemotherapy#noun | Chemotherapy is the chemical treatment intended to be kill the cancerous cells in a patient. | 1) phép chữa hoá học
+confound#verb | If you confound someone, you surprise them by doing something that they did not expect. | 1) làm thất bại, làm hỏng, làm tiêu tan 2) làm bối rối, làm khó xử, làm ngạc nhiên 3) làm ngượng, làm xấu hổ, làm bẽ mặt 4) làm lộn xộn, làm lẫn lộn, xáo trộn lung tung (đồ vật) 5) lầm, lầm lẫn
+dissection#noun | Dissection is the act of cutting something apart. | 1) sự cắt ra từng mảnh, sự chặt ra từng khúc 2) sự mổ xẻ, sự giải phẫu (con vật, thân cây) 3) sự mổ xẻ, sự phân tích kỹ, sự khảo sát tỉ mỉ, sự phê phán từng li từng tí
+dissertation#noun | A dissertation is a part of research on small basic to reach the doctoral degree. | 1) sự nghị luận, sự bàn luận; sự bình luận 2) bài nghị luận, bài luận văn; bài bình luận
+entrant#noun | An entrant is a person who enters a competition, contest, or event. | 1) người vào (phòng…) 2) người mới vào (nghề…) 3) người đăng tên (dự thi…)
+fetal#adjective | If something is fetal, it is related to a fetus. | 1) thai, (thuộc) bào thai
+gradient#noun | A gradient is a slope or incline. | 1) dốc, đường dốc; độ dốc 2) graddien
+grammatical#adjective | If language is grammatical, it follows the normal grammar. | 1) (thuộc) ngữ pháp 2) theo ngữ pháp
+infinity#noun | Infinity is an unknown number. It is only a concept and not a real number. | 1) infinitude 2) vô cực, vô tận
+innate#adjective | If something is innate, it is present at birth. Often used of abilities and behaviours rather than structures. | 1) bẩm sinh
+longitudinal#adjective | going from the top to the bottom of something | 1) theo chiều dọc dọc
+marrow#noun | a soft, fatty tissue inside bones | 1) bạn nối khố 2) bạn trăm năm 3) hình ảnh giống như hệt 4) tuỷ 5) phần chính, phần cốt tuỷ 6) sức mạnh; lực; nghị lực 7) bí ngô ((cũng) vegetable marrow)
+millimeter#noun | A millimeter is one tenth of a centimeter. | 
+morphological#adjective | If something is morphological, it is related to the study of the form and structure of things. | 1) hình thái học
+morphology#noun | A part of the grammar of a language. Morphology is the rules for putting parts of words together to make a whole word. | 1) hình thái học
+neural#adjective | about the nerves or nervous system | 1) thần kinh
+null#adjective | If a law, contract, rule, etc. is null and void, it has no force. | 1) vô hiệu, không có hiệu lực 2) vô dụng, vô giá trị 3) không có cá tính, không biểu lộ tâm tính 4) bằng không, không
+optimum#adjective | the best or most desirable | 
+phenomenal#adjective | If something is phenomenal, it is very great or impressive. | 1) hiện tượng, có tính chất hiện tượng 2) có thể nhận thức bằng giác quan 3) kỳ lạ, phi thường
+phosphate#noun | A phosphate is a salt or ester the contains phosphoric acid. | 1) photphat
+potassium#noun | Potassium is a soft, silvery metal that is never found unbound in nature. It has a symbol K and an atomic number of 19 and atomic  | 1) kali
+primer#noun | A primer is a part of a pistol, rifle and other firearms that is used to ignite gunpowder or other explosives when struck by the f | 1) sách vỡ lòng 2) ngòi nổ, kíp nổ 3) cỡ chữ
+proton#noun | A proton is a particle that is part of the nucleus of an atom and has a positive charge. | 1) proton
+soluble#adjective | If something is soluble, it is able to be dissolved. | 1) hoà tan được 2) giải quyết được
+substrate#noun | A substrate is a surface or material on which something grows, develops, or is placed. | 1) substratum 2) chất nền
+syllabus#noun | A syllabus is a summary or outline of a course. | 1) đề cương bài giảng; đề cương khoá học 2) kế hoạch học tập
+trajectory#noun | Trajectory is the path that something like an arrow takes when it is shot into the air. | 1) đường đạn; quỹ đạo
+transparency#noun | Transparency is the quality of being transparent. | 1) tính trong suốt; độ trong suốt 2) kính ảnh phim đèn chiếu 3) giấy bóng kinh 4) tính minh bạch (chính phủ)
+vowel#noun | A vowel is one of the letters a, e, i, o and u. All the other letters are consonants. Sometimes y is also considered to be a vowel | 1) nguyên âm
+watershed#noun | A watershed is an event that marks a big change. | 1) đường phân nước 2) lưu vực sông 3) dốc có nước chảy
+algebra#noun | Algebra is a kind of mathematics where a letter (called a variable) can replace a number that is not known. | 1) (không đếm được, toán học) Đại số học 2) (không đếm được, toán học) Môn học nghiên cứu về những cấu trúc này
+amplitude#noun | The measure of how big something is. | 1) độ rộng, độ lớn 2) biên độ 3) sự đầy đủ, sự dồi dào, sự phong phú; sự dư dật 4) tầm hoạt động, tầm rộng lớn (của hiểu biết, tư tưởng…)
+biodiversity#noun | Biodiversity is the number and variety of species in an area. | 1) tính đa dạng sinh học
+chloride#noun | A chloride is any salt of hydrochloric acid | 1) clorua
+circa#noun | an approximate time period | 
+consonant#adjective | a speech sound; any letter in the alphabet that is not a vowel. | 1) thuận tai, êm ái, du dương 2) hoà hợp, phù hợp
+cortex#noun | the outer part of an organ or structure | 1) vỏ 2) vỏ não
+inversion#noun | a change in position of things so they become the opposite | 1) sự lộn ngược, sự đảo ngược; sự bị lộn ngược, sự bị đảo ngược 2) phép đảo (trật tự của từ) 3) sự nghịch chuyển 4) sự yêu người cùng tính; sự đồng dâm 5) phép nghịch đảo
+lexical#adjective | about words | 1) từ vựng học
+phonological#adjective | concerning sound | 1) (thuộc) âm vị học
+postgraduate#noun | graduate studying for a further degree | 1) nghiên cứu sinh (người đang học sau đại học)
+sneeze#verb | If you sneeze, a feeling in your nose makes you suddenly blow air out of your nose and mouth. | 1) hắt hơi
+syntactic#adjective | If something is syntactic, it is related to syntax. | 1) (thuộc) cú pháp
+syntax#noun | A part of the grammar of a language. Syntax is the rules for putting words together to make a sentence. | 1) cú pháp
+theorem#noun | A theorem is a statement that can be proven using logic. | 1) định lý
+aerosol#noun | An aerosol is a fine spray from a can (container) with a button on the top. When you push it, a liquid can be sprayed. | 1) bình phun (nước hoa, thuốc trừ sâu)
+axiom#noun | An axiom is an established principle or statement which is universally accepted. | 1) chân lý, sự thật, đương nhiên 2) tiên đề 3) châm ngôn, phương ngôn
+calculus#noun | Calculus is a branch of mathematics that involves understanding mathematical functions. | 1) phép tính, giải tích, toán học vi phân 2) sỏi (thận)
+capillary#noun | A tiny tube in the body that blood travels through. It connects the end of an artery to the beginning of a vein. | 1) ống mao dẫn, mao quản 2) mao mạch
+comma#noun | A comma is the sign , used to make a short pause in a sentence. | 1) dấu phẩy
+congruent#adjective | If shapes are congruent then they have exactly the same shape and size. | 1) thích hợp, phù hợp, tương đồng 2) đồng dư; tương đẳng
+denominator#noun | The denominator is the lower number of the fraction. | 1) mẫu số; mẫu thức
+equivalence#noun | If there is equivalence between things, they are equal. | 1) tính tương đương; sự tương đương
+exponential#adjective | If something is exponential, it increases or grows very quickly, especially by repeated multiplication. | 1) (thuộc) số mũ, theo luật số mũ
+helix#noun | a 3D spiral shape | 1) hình xoắn ốc; đường xoắn ốc, đường đinh ốc 2) đường xoắn ốc (quanh cột) 3) vành tai 4) ốc sên
+herbicide#noun | Herbicide is a chemical substance that is used to kill plants. | 1) thuốc diệt cỏ
+semi#noun | A semi is a kind of trailer that has no front wheels. Also, a truck pulling this kind of trailer. | 1) nhà chung tường
+splice#noun | A splice is the connection between ropes or wires at their ends. | 1) chỗ nối bện (hai đầu dây) 2) chỗ ghép; sự ghép (hai mảnh gỗ)
+connotation#noun | A connotation of a word is something it means other than its literal meaning. | 1) nghĩa rộng; ý nghĩa, hàm ý (của một từ)
+descriptor#noun | a label; something that describes | 1) ký hiệu (từ, ngữ) để nhận diện hay miêu tả 2) đặc tả
+oxidize#verb | If you oxidize something, you mix it with oxygen or make it into an oxide. | 1) làm gỉ 2) oxy hoá 3) gỉ 4) bị oxy hoá
+parenthesis#noun | one of two symbols ( and ), used in writing | 1) ) dấu ngoặc đơn 2) từ trong dấu ngoặc, câu trong dấu ngoặc 3) sự việc xen vào giữa (hai sự việc khác nhau) khoảng cách; thời gian nghỉ tạm (gi
+volition#noun | A person's volition is the power or act of using your will to make a conscious choice or decision. | 1) ý muốn
+factorial#adjective | concerning factors or factorials | 1) thừa số
+solute#adjective | a substance that has dissolved in a solvent and become part of the liquid, so that they form a solution | 
+mid#adjective | In the middle. | 1) giữa
+artwork#noun | Any piece of art can be called artwork. | 1) nguyên cảo; nguyên đồ; đồ trang sức; đồ nghệ thuật
+breakdown#noun | A breakdown is when something has failed, usually having to do with a machine of some sort. | 1) sự hỏng máy (ô tô, xe lửa) 2) sự sút sức, sự suy nhược 3) sự tan vỡ, sự suy sụp, sự thất bại 4) sự chọc thủng (trận tuyến) 5) sự phân ra, sự chia ra từng món (thi tiêu…) 6) sự phân nhỏ, sự phân tích 7) điệu múa bricđao (của người da đen)
+classroom#noun | A classroom is a room used for instruction and teaching, usually a room in a school. | 1) phòng đọc
+footnote#noun | A footnote is a small line of text found at the bottom of a book that are usually numbered. | 1) cước chú
+halfway#adverb | If something is halfway done, it is partly done, or partly that way. | 1) nửa đường, nửa chừng
+handout#noun | A handout is money someone gives without expecting to get it back. | 1) của bố thí cho ăn mày 2) bản phát tay, Bản thông cáo chưa đăng báo; bản tin phân phát đi
+pathway#noun | A pathway is a path or track. | 1) đường mòn, đường nhỏ
+uplift#noun | to make someone feel happier or more hopeful | 1) sự nâng lên, sự đỡ lên, sự nhấc lên, sự đưa lên, sự đắp cao lên 2) sự nâng cao (trình độ, tinh thần, tâm hồn…) 3) yếu tố kích thích, ảnh hưởng thúc đẩy 4) phay nghịch
+wavelength#noun | The physical length of a wave, especially an electromagnetic wave. For electromagnetic waves, the wavelength is approximately the  | 
+widespread#adjective | If something is widespread, it happens or exists in many situations or places. | 1) lan rộng, phổ biến
+anti#preposition | Against. | 
+ex#noun | Your ex is a husband, wife, boyfriend, or girlfriend that you have ended your relationship with. | 1) từ, bán từ, bán tại (hàng hoá)
+micro#noun | a prefix meaning 'very small', such as microchip | 1) vi, tiểu, nhỏ (micro film: vi phim)
+neo#noun | a prefix meaning 'recent' or 'new' | 1) tiền tố 2) mới; hiện đại; ở dạng mới hơn; tân
+pi#noun | Pi is a Greek letter written "π". | 1) pi 2) ngoan đạo
+pre#preposition | before | 
+sub#noun | Short for submarine. | 1) người cấp dưới 2) tàu ngầm 3) sự mua báo dài hạn 4) sự thay thế; người thay thế
+super#adjective | If something is super it is better than average, better than usual. | 1) thượng hảo hạng 2) vuông, đơn vị đo diện tích (không phải đo bề dài hay đo thể tích); đồng nghĩa vớ 3) cừ, chiến
+headquarter#noun | the main office of a company or organisation | 
+identical#adjective | If two ore more things are identical, they are exactly the same. | 1) giống hệt, y hệt 2) đúng, chính 3) đồng nhất
+maturity#noun | Maturity is the stage of being fully grown or developed; the stage of being mature. This means being able to reproduce. | 1) tính chín; tính thành thực, tính trưởng thành 2) tính cẩn thận, tính chín chắn, tính kỹ càng 3) kỳ hạn phải thanh toán
+depreciation#noun | Depreciation is the state of lowering the price or value of something. | 1) sự sụt giá, sự giảm giá 2) sự gièm pha, sự nói xấu, sự làm giảm giá trị; sự chê bai, sự coi khinh, sự đánh 
+valuation#noun | Valuation is an estimation of the worth of something, it is usually done by a valuer. | 1) sự định giá, sự đánh giá 2) giá 3) giá trị
+default#adjective | The default option or setting is the one that is there without any input. It is what you are given if you do not ask for anything  | 
+subsidiary#noun | A subsidiary is a company that is owned by a larger company. {[ant|parent}} | 1) người phụ, vật phụ; người bổ sung, vật bổ sung 2) công ty lép vốn (bị một công ty khác có quá nửa cổ phần kiểm soát), công ty con,
+volatility#noun | The volatility of something is how volatile it is. | 1) chuyên môn. Sự bất ổn về giá. Thường xem xét trong thị trường chứng khoán
+creditor#noun | A creditor is a person who people owes money to. | 1) người chủ nợ, người cho vay 2) bên có
+surplus#noun | A surplus is when there is more of a good than is strictly needed. | 1) số dư, số thừa, số thặng dư 2) thặng dư
+disclosure#noun | Disclosure is the act of revealing new information. | 1) sự mở ra; sự vạch trần ra, sự để lộ ra 2) cái bị vạch trần ra, cái bị để lộ ra
+risky#adjective | If something is risky, it is dangerous and involves risk. | 1) liều, mạo hiểm 2) đấy rủi ro, đầy mạo hiểm 3) risqué
+leverage#noun | Leverage is the action caused by using a lever. | 1) tác dụng của đòn bẩy; lực của đòn bẩy 2) đầu tư bằng vốn vay; đòn bẩy tư bản, đòn bẩy vốn 3) sức ảnh hưởng của một người hay một tình huống
+parliament#noun | Parliament is the elected people who work together to make and debate a country's laws. | 1) nghị viện; nghị trường 2) nghị viện Anh
+coalition#noun | A temporary group that is formed for a particular reason. | 1) sự liên kết, sự liên hiệp, sự liên minh
+beta#noun | The second letter of the Greek alphabet. | 1) bêta (chữ cái Hy lạp)
+liquidity#noun | Liquidity is the availability of liquid assets to a market or company. | 1) trạng thái lỏng 2) tính thanh khoản, tính thanh tiêu, tính lỏng, tính lưu động, dễ mua dễ bán
+fraud#noun | Fraud is a trick for the purpose of gaining money or other valuables illegally. | 1) sự gian lận, sự gian trá; sự lừa lọc, sự lừa gạt 2) âm mưu lừa gạt, mưu gian 3) cái không đúng như sự mong đợi, cái không đúng như sự mưu tả 4) tính chất lừa lọc
+regulator#noun | A regulator is a person or device that controls, limits, or regulates something. | 1) người điều chỉnh 2) máy điều chỉnh
+trader#noun | A trader is someone who tries to make a profit by buying something at a low price and then selling it at a higher price. | 1) nhà buôn, thương gia 2) tàu buôn
+monopoly#noun | A monopoly is a situation where one company owns all or almost all of the market for a product or service; they have little or no  | 1) độc quyền; vật độc chiếm 2) tư bản độc quyền
+breach#verb | If you breach a duty, you do something that you should not do. | 
+subsidy#noun | A subsidy is a type of financial support, especially the use of tax revenues to support things which might otherwise fail. | 1) tiền cấp 2) tiền trợ cấp
+borrower#noun | A borrower is someone who borrows. | 1) người vay, bên vay; người mượn, bên mượn
+profitability#noun | The profitability of something is how profitable something is. | 1) sự có lợi, sự có ích; sự thuận lợi 2) sự có lãi, tình trạng thu được nhiều lãi
+terrorism#noun | Terrorism is the use of violence for political reasons. | 1) chính sách khủng bố
+regulatory#adjective | A regulatory agency, system, requirement, etc., is one related to rules or laws created by an authority to control how something i | 
+coefficient#noun | A coefficient is a number or item that acts as a measure of something. | 1) (vật lý) hệ số
+infrastructure#noun | A place's infrastructure is the basic public works such as roads, electricity & water supply, and schools, that allow it to functi | 1) cơ sở hạ tầng, hạ tầng cơ sở
+disclose#verb | If you disclose something, you let others know what it is about. | 1) mở ra; vạch trần ra, để lộ ra
+offset#verb | If x offsets y, the loss (because) of y is balanced by x. | 1) bù lại, đền bù, bù đắp 2) in ôpxet
+conversion#noun | Conversion is the act or process of changing from one form to another. | 1) đổi, chuyển hoán/đổi, biến đổi
+stakeholder#noun | Someone who holds a stake for others. The holder has no interest in the stake. | 1) người giữ tiền đặt cược, người có vốn
+taxpayer#noun | A taxpayer is someone who pays taxes. | 1) người đóng thuế
+debtor#noun | A debtor is a person who owes money. | 1) người mắc nợ, con nợ; người chưa thực hiện được (nhiệm vụ, nghĩa vụ…)
+scandal#noun | A scandal is an event that involves people doing bad things that cause shame. People tend to talk and think badly about people who | 1) sự tai tiếng 2) việc xúc phạm đến công chúng; việc làm cho công chúng phẫn nộ; việc xấu xa; việc 3) sự gièm pha, sự nói xấu, sự nói sau lưng 4) sự phỉ báng; lời thoá mạ (ở toà án)
+defer#verb | If you defer something, you delay or postpone it to a later date. | 1) hoãn, trì hoãn, để chậm lại 2) hoãn quân địch 3) theo, chiều theo, làm theo
+payoff#noun | A payoff is a payment in full. | 
+publicly#adverb | If something is done publicly, it is done in public. | 1) công khai
+governance#noun | Governance is the process of governing. | 1) sự cai trị, sự thống trị 2) sự cai quản; nhiệm vụ cai quản
+benchmark#noun | A benchmark is a standard by which something is compared to. | 1) tiêu chuẩn, cơ chuẩn; điểm chuẩn, điểm mốc; kiểm chuẩn
+rebel#noun | A rebel is somebody who fights against power, especially against your own government. | 1) người nổi loạn, người phiến loạn 2) người chống đối (lại chính quyền, chính sách, luật pháp…) 3) (từ lóng) người dân các bang miền nam 4) nổi loạn, phiến loạn; chống đối
+statute#noun | A statute is a law. | 1) đạo luật 2) quy chế, chế độ 3) luật thánh
+restructure#verb | If you restructure something, you change the structure of it; you change the organization of it. | 1) cơ cấu lại; tổ chức lại; sắp xếp lại
+arbitrage#noun | Arbitrage is a market activity in which a tradable item is bought in one market and sold in another so as to profit from the price | 1) kiếm lời từ chênh lệch giá; sáo lợi, cơ lợi 2) hay còn gọi là buôn chứng khoán
+deem#verb | If you deem something safe, necessary, important, etc., you judge it to be that way. | 1) tưởng rằng, nghĩ rằng, cho rằng, thấy rằng
+defendant#noun | A defendant is a person being prosecuted for breaking the law. | 1) người bị kiện, người bị cáo 2) bị kiện, bị cáo
+allowance#noun | An allowance is money that someone gives for doing things, often for going to school. | 1) sự cho phép 2) sự thừa nhận, sự công nhận, sự thú nhận 3) tiền trợ cấp; tiền cấp phát; tiền bỏ túi, tiền tiêu vặt 4) phần tiền, khẩu phần, phần ăn 5) sự kể đến, sự tính đến, sự chiếu cố đến, sự dung thứ 6) sự trừ, sự bớt 7) (vật lý) hạn định cho phép
+enforce#verb | To enforce means to make sure that something will be made into effect and followed. | 1) làm cho có hiệu lực, làm cho có sức mạnh (một lý lẽ), đòi cho được (một yêu sách 2) ép làm, thúc ép, ép buộc (một việc gì) 3) bắt tôn trọng, bắt tuân theo; đem thi hành (luật lệ)
+warrant#noun | A warrant is a certificate that allows someone to do something, as stated in the warrant itself. | 1) sự cho phép; giấy phép 2) lý do, lý do xác đáng (của việc làm, báo cáo…) 3) sự bảo đảm (cho việc gì) 4) lệnh, trát 5) giấy chứng nhận 6) lệnh (trả tiền) 7) bằng phong chuẩn uý
+telecom#noun | Telecom is short for telecommunications. | 
+diversify#verb | If something is being diversified, more choices become included or available; more varieties. | 1) làm cho thành nhiều dạng, làm cho thành nhiều vẻ
+referendum#noun | A referendum is vote on a law by the general public | 1) cuộc trưng cầu dân ý
+taxation#noun | Taxation is the system or process of collecting taxes from people or businesses. | 1) sự đánh thuế 2) hệ thống thuế, thuế 3) tiền thuế thu được 4) sự định chi phí kiện tụng
+technological#adjective | A technological device is something that uses modern scientific technology. | 1) kỹ thuật, có tính chất kỹ thuật 2) công nghệ học
+plaintiff#noun | A plaintiff is someone who files a civil lawsuit against a defendant. | 1) nguyên đơn, người đứng kiện
+tariff#noun | A tariff is a tax charged on the imports or exports of a country. | 1) giá 2) bảng kẻ giá 3) thuế quan, thuế xuất nhập khẩu (một loại hàng gì) 4) biểu thuế quan
+shrink#noun | A shrink is another word for a psychologist. | 1) thầy thuốc bệnh tinh thần, thầy thuốc bệnh tâm thần; nhà tri liệu 2) sự co lại
+foreigner#noun | A foreigner is a person who is from a different country. | 1) người nước ngoài 2) tàu nước ngoài 3) con vật nhập từ nước ngoài; đồ nhập từ nước ngoài
+consolidate#verb | If you consolidate something, you combine many things into a single unit. | 1) làm (cho) chắc, củng cố 2) hợp nhất, thống nhất 3) trở nên chắc chắn, trở nên vững chắc
+taxable#adjective | If something is taxable, it is liable or can be taxed. | 1) có thể đánh thuế được 2) có thể quy cho là, có thể chê 3) chịu phí tổn
+subordinate#adjective | If something is subordinate, it is less important than someone or something else. | 1) phụ, phụ thuộc, lệ thuộc 2) ở dưới quyền, cấp dưới
+pledge#noun | If you made a pledge that means you made promise that you will do something. | 1) của đợ, của tin, của thế nợ, vật cầm cố; sự cầm cố, tình trạng bị cầm cố 2) vật bảo đảm, việc bảo đảm, bằng chứng; (nghĩa bóng) đứa con (vật bảo đảm cho tìn 3) sự chuộc rượu mừng, sự nâng cốc mừng sức khoẻ 4) lời hứa, lời cam kết;, lời cam kết của rượu mạnh
+modest#adjective | If you are modest, you do not show too much pride for what you've done, what you have, or what you can do | 1) khiêm tốn, nhún nhường, nhũn nhặn 2) thuỳ mị, nhu mì, e lệ 3) vừa phải, phải chăng, có mức độ; bình thường, giản dị
+thereby#preposition | in that way or by that means | 
+summit#noun | The summit of a mountain is located at the highest point of it. | 1) đỉnh, chỏm, chóp
+repay#verb | If you repay a person, you pay them back the money they paid you in the past. | 1) trả lại, đáp lại, hoàn lại 2) báo đáp, đền đáp, đền ơn, báo ứng, quả báo
+ministry#noun | A ministry is a government department, such as the ministry of defense. | 1) bộ 2) chính phủ nội các 3) chức bộ trưởng; nhiệm kỳ bộ trưởng 4) đoàn mục sư
+presidency#noun | Presidency is the time when a person is serving as a president. | 1) chức chủ tịch; (từ Mỹ, nghĩa Mỹ) chức tổng thống 2) nhiệm kỳ chủ tịch; (từ Mỹ, nghĩa Mỹ) nhiệm kỳ tổng thống 3) (sử học) quận, bang
+con#noun | A con is a disadvantage of something. | 1) điểm bất lợi, điểm hại 2) tù nhân; kẻ phạm tội 3) trò chơi bội tín, sự lừa gạt 4) hướng tàu 5) hội chợ
+surge#noun | A surge is a sudden increase of something. | 1) sóng, sóng cồn 2) sự dấy lên, sự dâng lên, sự trào lên
+predecessor#noun | A predecessor is someone who held an office before the current holder (incumbent). | 1) người đi trước, người đảm nhiệm trước, người phụ trách trước (công tác gì…) 2) bậc tiền bối, ông cha, tổ tiên
+deputy#noun | A deputy is somebody one level down from another person. The deputy helps the other person or does that person's job sometimes. | 1) người được uỷ quyền, người thay quyền; người thay mặt, đại biểu, đại diện 2) phó 3) nghị sĩ 4) người quản lý nhà trọ (cho người nghèo ở các nước tư bản)
+sole#adjective | only | 1) duy nhất, độc nhất 2) một mình; cô độc, cô đơn
+outsource#verb | If you outsource a business, you move the people in charge of that business or what you do in that business every day to a neutral | 1) thuê ngoài
+chancellor#noun | A chancellor is a senior state or legal official. | 1) đại pháp quan; quan chưởng ấn 2) thủ tướng (Áo, Đức) 3) hiệu trưởng danh dự trường đại học
+lawsuit#noun | A lawsuit is a dispute between two or more people that is brought to a court for resolution. | 1) việc kiện cáo, việc tố tụng 2) vụ kiện
+notably#adverb | If something is notably done, it is worth noticing or is important that it was done. | 1) đáng kể, đáng chú ý 2) đặc biệt, nhất là
+fluctuation#noun | A fluctuation is when something changes back and forth quickly. | 1) sự dao động, sự lên xuống, sự thay đổi bất thường
+goodwill#noun | Goodwill is the friendly and helpful attitude towards someone or something. | 1) thiện ý, thiện chí; lòng tốt 2) khách hàng; sự tín nhiệm (đối với khách hàng) 3) đặc quyền kế nghiệp
+metric#adjective | If something is metric, it is related to the metric system. | 1) (Thuộc) mét, (thuộc) hệ mét 2) mêtric
+insider#noun | An insider is a person who belongs to a group or organization. | 1) người ở trong 2) người của nội bộ (một hội…); người nắm được tình hình nội bộ (một tổ chức…) 3) người trong cuộc 4) (thông tục) người được hưởng một đặc quyền
+constitutional#adjective | If a law, a right, an action, etc. is constitutional, it is legal within the constitution of the particular country. | 1) (Thuộc) hiến pháp 2) hợp hiến, hợp với hiến pháp, theo hiến pháp, đúng với hiến pháp 3) lập hiến 4) (Thuộc) thể tạng, (thuộc) thể chất
+privatization#noun | Privatization refers to the transfer of a company from being controlled by the government and the people to one that is controlled | 1) sự tư nhân hoá, sự tư hữu hoá
+remedy#noun | A remedy is something that corrects or counteracts something. | 1) thuốc, phương thuốc; cách điều trị, cách chữa cháy 2) phương pháp cứu chữa, biện pháp sửa chữa 3) sự đền bù; sự bồi thường 4) sai suất (trong việc đúc tiền)
+accordance#noun | If two or more things are in accord, they match or agree. | 1) sự đồng ý, sự thoả thuận (với ai) 2) sự phù hợp, sự theo đúng (cái gì) 3) sự cho, sự ban cho
+parliamentary#adjective | If something is parliamentary, it is related to or is enforced by a parliament. | 1) nghị trường; của nghị viện 2) nghị viện Anh; do nghị viện Anh ban bố 3) có thể dùng được ở nghị viện, được phép dùng trong nghị viện Anh (lời lẽ) 4) lịch sự
+vertical#noun | A line that is upright is called a vertical. | 1) đường thẳng đứng 2) mặt phẳng thẳng đứng
+activist#noun | An activist is someone who is trying to change a situation, especially one that is political or environmental. | 1) nhà hoạt động xã hội, nhà hoạt động chính trị
+consultancy#noun | A consultancy is a consultant or consulting firm. | 1) sự giúp đỡ ý kiến; sự cố vấn; sự tư vấn 2) cơ quan/văn phòng tư vấn về một lĩnh vực nào đó 3) địa vị của người tư vấn
+upward#preposition | moving or facing up | 
+charter#noun | A charter is a document issued an authority, creating a public or private institution, and defining its purposes and privileges. | 1) hiến chương 2) đặc quyền 3) sự thuê tàu; hợp đồng thuê tàu 4) giấy nhượng đất
+vulnerable#adjective | If something is vulnerable, it can be harmed or attacked easily. | 1) có thể bị tổn thương; có thể bị tấn công, công kích được; có chỗ yếu, có nhược đ
+citation#noun | A citation is a notice given to a person who has to go to court. | 1) sự dẫn, sự trích dẫn 2) câu trích dẫn, đoạn trích dẫn 3) trát đòi hầu toà 4) (quân sự) sự biểu dương, sự tuyên dương
+lessee#noun | A lessee is a person or company who leased something from the owner of an asset. | 1) người thuê theo hợp đồng (nhà, đất)
+communist#noun | A communist is a person who supports the political idea of communism, which believes in everyone owning everything (such as proper | 1) người cộng sản
+bust#noun | A bust sculpture of a person's head and shoulders | 1) tượng nửa người 2) ngực (của phụ nữ); đường vòng ngực (của phụ nữ)
+rally#noun | A rally is a large meeting where people gather to protest to support or oppose something. | 1) sự tập hợp lại 2) sự lấy lại sức 3) đường bóng qua lại nhanh (quần vợt, bóng bàn) 4) đại hội 5) mít tinh lớn
+successor#noun | A successor is a person that comes after someone and takes their place. | 1) người nối nghiệp; người nối ngôi; người thừa tự
+exempt#adjective | If you are exempt from something, you do not need to fulfill the duty or obligation. | 1) được miễn (thuế…)
+weaken#verb | If you weaken something, then you make it less strong. | 1) làm yếu đi, làm nhụt 2) yếu đi, nhụt đi
+accrue#verb | If something accrues, it increases. | 1) đổ dồn về (ai…) 2) sinh ra (từ…), do… mà ra 3) dồn lại, tích luỹ lại (tiền lãi…)
+payout#noun | A payout is the amount of money paid for a job. | 
+suppress#verb | If something is suppressed, it is eliminated, stopped, or held back. | 1) chặn (bệnh); triệt (tiếng ồn) 2) đàn áp 3) bỏ, cấm, cấm hoạt động 4) nín, nén, cầm lại 5) giữ kín; lấp liếm, ỉm đi
+electoral#adjective | Something that is electoral has to do with elections or electing. | 1) sự bầu cử; (thuộc) cử tri
+jurisdiction#noun | Jurisdiction is the power or right to exercise authority. | 1) quyền lực pháp lý, quyền xử xét, quyền tài phán 2) quyền hạn, phạm vi quyền hạn; khu vực nằm trong phạm vi quyền hạn
+ambition#noun | If you have ambition, then you have a want to accomplish (complete) a task. | 1) hoài bão, khát vọng 2) lòng tham, tham vọng
+outsider#noun | An outsider is a person who is not part of a community or organization. | 1) người ngoài cuộc; người không thể cho nhập bọn 2) người không cùng nghề; người không chuyên môn 3) đấu thủ ít có khả năng thắng; ngựa đua ít có khả năng thắng
+prevail#verb | If something prevails, it shows that it is superior or better in strength against others. | 1) + against, over) thắng thế, chiếm ưu thế 2) thịnh hành, lưu hành, phổ biến khắp, lan khắp, thường xảy ra nhiều 3) khiến, thuyết phục
+virtual#adjective | A virtual world, tour, address, etc. is one that is made to look like or replace a real one, usually using a computer. | 1) thực sự, thực tế 2) ảo
+counterpart#noun | A counterpart is either of two parts that fit together, or complement one another. | 1) bản sao, bản đối chiếu 2) người giống hệt (người khác); vật giống hệt (vật khác) 3) bộ phận tương ứng, tổ chức tương ứng, bên trong tương ứng; vật bổ sung, người bổ
+diminish#verb | When something diminishes it gets smaller or less important or makes something that way. | 1) bớt, giảm, hạ bớt, giảm bớt; thu nhỏ
+repayment#noun | A repayment the act of giving back money, or a part of the money, that you have borrowed. | 1) sự trả lại 2) sự báo đáp, sự đền đáp
+offshore#preposition | In the sea, away from the shore. | 
+marketplace#noun | A marketplace is an open area where a market is. | 1) nơi họp chợ
+proxy#noun | A proxy is something or someone that acts in place of another. | 1) sự uỷ nhiệm, sự uỷ quyền 2) người đại diện, người thay mặt, người được uỷ nhiệm (làm thay việc gì) 3) giấy uỷ nhiệm bầu thay; sự bầu thay 4) do uỷ nhiệm, do uỷ quyền
+hostile#adjective | If someone is hostile, they are angry and not friendly. | 1) thù địch 2) không thân thiện 3) chống đối
+mandate#noun | A mandate is an official order to do something. | 1) lệnh, trát 2) sự uỷ nhiệm, sự uỷ thác 3) sự uỷ mị 4) chỉ thị, yêu cầu (của người bỏ phiếu đối với nghị viên, cho công đoàn viên đối v
+gamble#verb | If you gamble, you take a risk. | 1) đánh bạc 2) đầu cơ (ở thị trường chứng khoán) 3) liều làm một công việc gì
+tighten#verb | If you tighten something, you make it tighter. | 1) chặt, căng, khít lại 2) căng ra, căng thẳng ra 3) mím chặt (môi) 4) thắt chặt, siết chặt 5) kéo căng 6) giữ chặt
+amend#verb | If you amend a law, statement, or piece of writing, you change it to make it better or fix a mistake. | 1) sửa cho tốt hơn, làm cho tốt hơn; cải thiện 2) bồi bổ, cải tạo (đất) 3) sửa đổi, thay đổi (văn kiện pháp lý); bổ sung (chỗ thiếu sót, sai lầm trong một  4) trở nên tốt hơn, cải tà quy chánh 5) bình phục, hồi phục sức khoẻ
+squeeze#verb | When you squeeze something, you press it very tightly in your hand. | 1) ép, vắt, nén, siết chặt 2) chen, ẩn, nhét 3) tống tiền, bòn mót (tiền của), bóp nặn 4) thúc ép, gây áp lực 5) nặn ra, ép ra, cố rặn ra 6) in dấu (tiền đồng) (lên giấy hay sáp) 7) ép, vắt, nén 8) + in, out, through…) chen lấn
+scrap#noun | A scrap of paper or fabric is a small piece that is left unused after something is made. | 1) mảnh nhỏ, mảnh rời 2) đầu thừa đuôi thẹo, mấu thừa 3) đoạn cắt, ảnh cắt (cắt ở báo để đóng thành tập) 4) kim loại vụn; phế liệu 5) tóp mỡ, bã cá (để ép hết dầu) 6) cuộc ẩu đả, cuộc đánh nhau
+petrol#noun | Petrol is a liquid fuel made from oil. | 1) dầu xăng
+uncertain#adjective | Uncertain is the opposite of certain. You don't know whether it is going to happen or not. You have doubts about it. | 1) không chắc, còn ngờ 2) hay thay đổi, không kiên định 3) không đáng tin cậy
+terror#noun | Very strong or intense fear. | 1) sự kinh hãi, sự khiếp sợ 2) vật làm khiếp sợ, người làm khiếp sợ; mối kinh hãi, nỗi khiếp sợ 3) sự khủng bố
+quota#noun | A quota is a limit to the numbers or amounts which are allowed. | 1) phần (phải đóng góp hoặc được chia) 2) chỉ tiêu
+trustee#noun | A trustee is a person to who is given control of a property and has a legal obligation to manage it for others. | 1) người được uỷ thác trông nom 2) uỷ viên quản trị (của một trường học, tổ chức từ thiện…)
+frontier#noun | The frontier is part of a country that is next to another country. | 1) biên giới 2) giới hạn (của văn minh) 3) ở biên giới
+seize#verb | If you seize something, you take it with force and without consent by the owner. | 1) chiếm đoạt, cướp lấy, nắm lấy 2) tóm bắt (ai) 3) nắm vững, hiểu thấu 4) cho chiếm hữu ((cũng) seise) 5) tịch thu, tịch biên 6) buộc dây 7) bị kẹt, kẹt chặt
+beneficiary#noun | A beneficiary is someone who benefits. | 1) người hưởng lợi, người thụ hưởng, người thụ ích 2) người kế thừa, người thừa hưởng 3) người nhận (tiền)
+solely#adverb | You use solely to say that somebody or something is the only one like that or that did it. | 1) duy nhất, độc nhất
+pioneer#noun | A pioneer is a person who is the first to go somewhere. | 1) đội tiên phong, đội mở đường ((thường) là công binh) 2) người đi tiên phong, người đi đầu (trong một công cuộc gì); nhà thám hiểm đầu ti
+diplomat#noun | A diplomat is an official who represents a government in other countries. | 1) nhà ngoại giao 2) người khéo giao thiệp; người có tài ngoại giao
+endorse#verb | If you endorse a person, project, action, or idea, you express your support or approval for them officially. | 1) chứng thực đằng sau (séc…); viết đằng sau, ghi đằng sau (một văn kiện) 2) xác nhận; tán thành (lời nói, ý kiến…); (thông tục) xác nhận chất lượng được quả
+cheque#noun | A cheque is a written promise that allows the receiver to take money from a bank account. It is used instead of cash to pay for th | 1) séc
+intent#noun | Your intent is what you have in your mind as you plan, goal, wish, etc. | 1) ý định, mục đích 2) nghĩa
+lessor#noun | A lessor is the owner of property that is leased. | 1) chủ cho thuê theo hợp đồng (nhà, đất)
+affiliate#noun | An affiliate is someone or something that is associated with or a member of something. | 1) hội viên; người hay công ty được liên kết với tổ chức lớn hơn
+statutory#adjective | Statutory rules are government rules imposed by statute. | 1) luật; do luật pháp quy định 2) theo đúng luật
+exporter#noun | An exporter is a person or company that exports things. | 1) người xuất khẩu; hàng xuất khẩu
+prosecutor#noun | A prosecutor is a lawyer who tries to show that a person is guilty of a crime. | 1) người khởi tố, bên nguyên
+slump#verb | If a person slumps, they sit or lean heavily. | 1) hạ nhanh, sụt thình lình (giá cả) 2) ế ẩm, đình trệ (việc buôn bán) 3) sụp xuống
+lag#noun | A lag is an instance of lagging. | 1) người tù khổ sai 2) án tù khổ sai 3) sự trễ, sự chậm 4) nắp không dẫn nhiệt (của nồi hơi…)
+volatile#adjective | If something is volatile, it will evaporate easily. | 1) dễ bay hơi 2) không kiên định, hay thay đổi; nhẹ dạ 3) vui vẻ, hoạt bát
+sack#noun | A sack is a bag used to hold things. | 1) bao tải 2) áo sắc (một loại áo choàng của đàn bà) 3) (từ lóng) cái giường 4) sự cướp phá, sự cướp giật 5) rượu vang trắng (Tây ban nha)
+obstacle#noun | An obstacle is something that blocks your way. | 1) vật chướng ngại, trở lực 2) sự cản trở, sự trở ngại
+coup#noun | A coup is a successful act of achieving something difficult. | 1) việc làm táo bạo; hành động phi thường 2) viết tắt của coup d'état—một cuộc đảo chính
+capitalist#adjective | A capitalist system or country is one that supports capitalism. | 1) tư bản, tư bản chủ nghĩa
+capitalize#verb | In capitalize words when writing, you write the words in capital letters. | 1) tư bản hoá, chuyển thành tư bản; dùng làm vốn 2) viết bằng chữ hoa, in bằng chữ hoa 3) lợi dụng
+contractual#adjective | If something is contractual, it is enforced by a contract | 1) bằng hợp đồng, bằng giao kèo, bằng khế ước
+differential#noun | A differential is a difference between amounts or values. | 1) vi phân 2) truyền động vi sai 3) sự chênh lệch về lương (giữa hai ngành công nghiệp hoặc giữa hai loại công nhân 
+unfair#adjective | If something is unfair, it is not fair. | 1) bất công, không công bằng, thiên vị (người); không ngay thẳng, không đúng đắn; g 2) quá chừng, quá mức, thái quá
+inter#verb | To bury in a grave. | 1) chôn, chôn cất, mai táng
+elite#adjective | If something is elite, it is special or exclusive. | 1) ưu tú, xuất sắc
+nationalist#noun | A nationalist is a person who supports the interests, culture, and identity of their nation, often against other nations. | 1) người theo chủ nghĩa dân tộc
+demographic#adjective | If something is demographic, it is related to the demography of a place. | 1) nhân khẩu học
+conglomerate#noun | A conglomerate is a corporation formed by the combination of several smaller corporations whose activities are not related to the  | 1) khối kết 2) cuội kết
+senator#noun | A senator is a member in the senate. | 1) thượng nghị sĩ
+adoption#noun | An act of adopting a child by different parents so that the child becomes one of their own. | 1) sự nhận làm con nuôi; sự nhận làm bố mẹ nuôi 2) sự theo, sự làm theo (phương pháp…) 3) sự chọn (nghề, người cho một chức vị) 4) sự chấp nhận và thực hiện (lời đề nghị…)
+headline#noun | A headline is something that is on a front cover page. Especially on newspapers. | 1) tiêu đề, phiêu đề: Hàng chữ bên dưới nhan đề, nêu vắn tắt mục tiêu của nhan đề đ 2) phần tóm tắt những tin chính ở đầu bản tin (nói trên đài…)
+deploy#verb | If a country deploy troops, they prepare and arrange them for military action. | 1) dàn quân, dàn trận, triển khai 2) triển khai, ứng dụng, đưa vào sử dụng
+concession#noun | A concession is when someone concedes--they give up or give in to something. | 1) sự nhượng, sự nhượng bộ; sự nhường (đất đai…) 2) đất nhượng (đất đai, đồn điền, mỏ do chính quyền thực dân chiếm đoạt của nhân dâ 3) nhượng địa, tô giới
+contingent#noun | A quota of troops. | 1) đạo quân (để góp thành một đạo quân lớn hơn) 2) nhóm con (nhóm người trong một nhóm lớn hơn) 3) contingency
+privately#adverb | If something is done privately, it is done in a private way. | 1) riêng, tư, cá nhân 2) tư nhân 3) riêng, mật, kín (về vấn đề, cuộc họp) 4) riêng, kín, bí mật; kín đáo (không thích chia sẻ tình cảm, ý nghĩ của mình) 5) nơi kín đáo (yên tựnh, không có người); riêng với nhau, không bị người khác quấy 6) thích ẩn dật, thích sống cách biệt (người)
+guerrilla#noun | A guerrilla is a member of a small independent group in military who fights against larger forces such as the government. | 1) du kích, quân du kích 2) chiến tranh du kích ((cũng) guerilla war)
+repurchase#verb | If you repurchase something, you purchase it again or buy it back from someone. | 1) mua lại
+plunge#verb | If you plunge into something, you jump or dive quickly into it. | 1) nhúng, thọc 2) đâm sâu vào, đâm ngập vào 3) đẩy vào, làm chìm ngập vào, nhận chìm 4) chôn sâu, chôn ngập (một chậu cây…) 5) lao mình xuống, nhảy đâm đầu xuống (nước…) 6) lao vào, lao lên, lao xuống 7) lao tới (ngựa) 8) chúi tới (tàu) 9) cờ bạc liều, máu mê cờ bạc; mang công mắc nợ
+nonetheless#adverb | When x is true, and nonetheless y is true, then x being true didn't stop y from being true. | 1) tuy nhiên, dù sao
+legally#adverb | If something can be done legally, it can be done as it is allowed by law. | 1) về phương diện pháp lý 2) hợp pháp, đúng pháp luật
+revive#verb | To revive is to restore to life. | 1) làm sống lại, làm tỉnh lại 2) đem diễn lại 3) nắn lại, sửa lại cho khỏi nhăn nheo (cái mũ, cái áo) 4) làm phấn khởi, làm hào hứng; khơi lại 5) sống lại, tỉnh lại 6) phấn khởi lại, hào hứng lại 7) khoẻ ra, hồi tỉnh, phục hồi 8) lại được thịnh hành, lại được ưa thích (mốt…)
+inevitable#adjective | When something is inevitable, you cannot avoid or prevent it. | 1) không thể tránh được, chắc chắn xảy ra, bất khả kháng ((nghĩa đen) & (nghĩa bóng 2) vẫn thường thấy; vẫn thường nghe; quen thuộc
+ballot#noun | A ballot is a piece of paper or a card that is used in voting. | 1) lá phiếu 2) sự bỏ phiếu kín 3) tổng số phiếu (bỏ vào thùng) 4) sự rút thăm, sự bắt thăm (nghị viện)
+treasury#noun | A treasury is a government department handling money. | 1) kho bạc, ngân khố; ngân quỹ, quỹ 2) bộ tài chính (Anh) 3) kho
+intermediary#noun | An intermediary is a person who acts as a mediator to facilitate the agreement or cooperation of sides. | 1) người làm trung gian, người hoà giải 2) vật ở giữa, vật trung gian 3) hình thức trung gian, giai đoạn trung gian 4) phương tiện
+boast#verb | To boast means to brag about yourself. Usually about what you do, and the good things about you. | 
+militant#adjective | A militant person is someone who favours fighting to show that they support a political or social cause. | 1) chiến đấu
+discourage#verb | If someone discourages you, they are persuading you not to do something. | 1) làm mất hết can đảm, làm chán nản, làm ngã lòng, làm nản lòng 2) can ngăn (ai làm việc gì)
+fate#noun | Fate is a power that decides what will happen to us in the future. | 1) thiên mệnh, định mệnh, số mệnh, số phận 2) thần mệnh 3) điều tất yếu, điều không thể tránh được 4) nghiệp chướng 5) sự chết, sự huỷ diệt
+widen#verb | If you widen something, you make it wider. | 1) làm cho rộng ra, nới rộng ra, mở rộng 2) làm lan rộng, khuếch trưng 3) rộng ra, mở ra 4) lan rộng
+gang#noun | A gang is a group of criminals that work together. These criminals are often called gangsters. | 1) đoàn, tốp, toán, kíp 2) bọn, lũ; băng đảng 3) bộ (đồ nghề…)
+curb#noun | A curb is a stone or concrete edging between a sidewalk and a road. | 1) dây cằm (ngựa) 2) sự kiềm chế, sự nén lại, sự kìm lại; sự hạn chế 3) bờ giếng, thành giếng; lề đường 4) chỗ sưng, cục u (ở chân ngựa)
+robust#adjective | If something is robust, it is physically strong. | 1) khoẻ mạnh, tráng kiện, cường tráng 2) làm mạnh khoẻ; đòi hỏi sức mạnh 3) ngay thẳng, thiết thực (trí óc…)
+devise#verb | If you devise something, you plan or design something using your intelligence. | 1) nghĩ ra, đặt (kế hoạch), sáng chế, phát minh 2) bày mưu, bày kế, âm mưu, mưu đồ 3) để lại (bằng chúc thư)
+speculation#noun | Speculation is the ideas you have about the truth when you don't have all the important information. | 1) sự suy xét, sự nghiên cứu 2) sự suy đoán, sự ức đoán 3) sự đầu cơ tích trữ 4) trò chơi mua bán
+incremental#adjective | If something is incremental, it occurs over a series of increments or small steps. | 1) sự lớn lên 2) tiền lãi, (thuộc) tiền lời
+fighter#noun | A fighter is someone who fights for a cause, a job, or a sport. Another word for a boxer. | 1) chiến sĩ, chiến binh, người đấu tranh, người chiến đấu 2) võ sĩ quyền Anh nhà nghề 3) máy bay chiến đấu; máy bay khu trục
+grip#verb | Someone grips a thing by holding it tightly in their hand. | 1) nắm chặt, ôm chặt, kẹp chặt 2) thu hút (sự chú ý) 3) nắm vững (kiến thức…) 4) kép chặt; ăn (phanh)
+compel#verb | If you are compelled to do something, you are forced to do it. | 1) buộc phải, bắt phải, bắt buộc, ép, thúc ép
+multiplier#noun | A multiplier is a number by which another (the multiplicand) is to be multiplied. | 1) số nhân 2) máy nhân, điện kế nhân 3) người làm cho bội (tăng) lên
+suspicion#noun | A suspicion is a feeling that something, often bad, might be true. | 1) sự ngờ, sự nghi ngờ, sự ngờ vực 2) tí, chút
+flee#verb | If you flee, you run away or escape. | 1) chạy trốn, bỏ chạy; lẩn trốn 2) biến mất; qua đi, trôi qua 3) chạy trốn, vội vã rời bỏ 4) trốn tránh, lẩn tránh
+bureaucracy#noun | Bureaucracy is a system of government where most of the important decisions are made by state officials. | 1) quan lại, công chức (nói chung); bọn quan liêu 2) chế độ quan liêu; bộ máy quan liêu 3) thói quan liêu
+wholesale#noun | Wholesale is the sale of a large amount of an item to other businesses. | 1) sự bán buôn, sự bán sỉ 2) cả lô, cả khối
+privacy#noun | If you have privacy, you are not watched or disturbed by others. | 1) sự riêng tư 2) sự xa lánh, sự cách biệt 3) sự bí mật, sự kín đáo
+tangible#adjective | If something is tangible, it can be touched. | 1) có thể sờ mó được, hữu hình 2) đích xác, xác thực, hiển nhiên, rõ ràng, không thể nghi ngờ được
+dump#verb | If you dump something, you get rid of it. | 1) đổ thành đống (rác); vứt bỏ, gạt bỏ (ai…) 2) đổ ầm xuống, ném phịch xuống 3) đánh gục, đánh ngã 4) đưa (dân di trú thừa) ra nước ngoài 5) đổ rác 6) ngã phịch xuống, rơi phịch xuống
+bail#noun | A bail is an amount of money paid for the release of someone who has been arrested with the promise that he/she will appear in cou | 1) tiền bảo lãnh 2) người bảo lãnh 3) vòng đỡ mui xe 4) quai ấm 5) giá đỡ đầu bò cái (khi vắt sữa) 6) gióng ngang ngăn ô chuồng ngựa 7) hàng rào vây quanh; tường bao quanh sân lâu đài 8) sân lâu đài
+albeit#preposition | You use albeit to give more information that weakens earlier information. | 
+spokesman#noun | A spokesman is someone that speaks for a group of people. | 1) người phát ngôn
+contingency#noun | A contingency is a future event or circumstance that is possible but cannot be predicted with certainty. | 1) sự ngẫu nhiên, sự tình cờ; việc bất ngờ 2) món chi tiêu bất ngờ
+surrender#verb | When an army stops fighting and lets the other side win, we say that the army surrenders. Sometimes people wave a white flag to sh | 1) bỏ, từ bỏ 2) giao lại, dâng, nộp (thành trì… để đầu hàng) 3) đầu hàng 4) chịu để cho (tập quán, ảnh hưởng…) chi phối mình
+judicial#adjective | If something is judicial, it is related to the administration of justice. | 1) (Thuộc) Toà án; (thuộc) quan toà; (thuộc) pháp luật 2) do toà án xét xử, do toà quyết định 3) bị Chúa trừng phạt 4) có phán đoán, có suy xét, có phê phán 5) công bằng, vô tư
+certainty#noun | Certainty is the state of being 100% sure. | 1) điều chắc chắn 2) vật đã nắm trong tay 3) sự tin chắc, sự chắc chắn
+mainstream#adjective | Something that is mainstream is used or accepted by a lot of people. | 
+rebuild#verb | If you rebuild something, you build it again. | 1) (ngoại động từ, nội động từ) Xây dựng lại hoặc làm mới
+corrupt#adjective | If someone is corrupt, they are weak in morals; it is depraved or perverted. | 1) bị đút lót, bị mua chuộc, ăn hối lộ 2) đồi bại, thối nát, mục nát 3) bị sửa đổi lại; sai lạc đi (bài văn, ngôn ngữ…) 4) bẩn (không khí…)
+integrity#noun | Integrity is the quality of being honest and of doing only good things. | 1) tính chính trực, trung thực, thành thực
+amid#preposition | You use amid to talk about something happening at the same time as many other things. | 1) giữa, ở giữa ((nghĩa đen) & (nghĩa bóng)) 2) trong quá trình
+bold#adjective | If someone is bold, that means they are brave and willing to take risks. | 1) dũng cảm, táo bạo, cả gan 2) trơ trẽn, trơ tráo, liều lĩnh 3) rõ, rõ nét 4) dốc ngược, dốc đứng
+handful#noun | A handful of something is the amount of it you can hold in the palm of one hand. | 1) nhúm, (một) nắm; (một) ít (người…) 2) người khó chịu, việc khó chịu
+unchanged#adjective | If something is unchanged, it is not changed. | 1) không thay đổi, như cũ, y nguyên
+queue#noun | A queue is a line, usually of people waiting for something. (mainly British; American English uses line [n.,3]) | 1) đuôi sam 2) hàng (người, xe ô tô ở ngã tư khi có đèn đỏ…) xếp nối đuôi
+bidder#noun | A bidder is a person who bids for something. | 1) người trả giá 2) người mời 3) người xướng bài (bài brit)
+respective#adjective | If something is said to be respective, it is relating to particular persons or things. | 1) riêng từng người, riêng từng cái; tương ứng (với vị trí, thứ tự, địa vị…)
+odds#noun | In statistics, the odds are the chance something will happen divided by the chance it will not happen: If "p" is the odds it will  | 1) sự chênh lệch; sự so le 2) sự khác nhau 3) sự xung đột, sự bất hoà 4) sự lợi thế 5) sự chấp (chơi cò, thể thao…) 6) tỷ lệ (tiền cuộc)
+allegation#noun | An allegation is a claim or a statement that is not proven and may or may not be true. | 1) sự viện lý, sự viện lẽ 2) luận điệu; lý để vin vào, cớ để vin vào (thường không đúng sự thật)
+redemption#noun | Redemption is the act of saving or being saved from sin, error, or evil. | 1) sự mua lại, sự chuộc lại (vật cầm thế); sự trả hết (nợ) 2) sự chuộc (lỗi); sự bỏ tiền ra chuộc (một tù nhân) 3) sự thực hiện, sự giữ trọn 4) sự chuộc tội cho loài người, sự cứu thế (Chúa)
+downward#preposition | moving or facing down | 
+depreciate#verb | If you depreciate something, you lower its price or value. | 1) làm sụt giá, làm giảm giá 2) gièm pha, nói xấu, làm giảm giá trị; chê bai, coi khinh, đánh giá thấp 3) sụt giá 4) giảm giá trị
+digit#noun | A digit is any of the numerals from 0 to 9, especially when forming part of a number. | 1) ngón chân, ngón tay 2) ngón (bề ngang ngón tay dùng làm đơn vị đo) 3) ngón (một phần mười hai đường kính mặt trời hoặc mặt trăng để đo nhật thực, nguy 4) con số (A-rập)
+hybrid#noun | A hybrid is an offspring of two different organisms of different species or varieties. | 1) cây lai; vật lai; người lai 2) từ ghép lai
+provoke#verb | To cause or to bring about a reaction. | 1) khích, xúi giục, kích động 2) khiêu khích, trêu chọc, chọc tức 3) kích thích, khêu gợi, gây
+secular#adjective | If something is secular, it is not religious or important in a religion. | 1) trăm năm một lần 2) trường kỳ, muôn thuở 3) già, cổ 4) thế tục
+cease#verb | If you cease something, you stop doing it. | 1) dừng, ngừng, ngớt, thôi, hết, tạnh
+distress#verb | Distress means someone who is intensely upset, worried, anxious, or is suffering from physical or emotional pain. | 1) làm đau buồn, làm đau khổ, làm đau đớn 2) làm lo âu, làm lo lắng 3) bắt chịu gian nan, bắt chịu khốn khổ 4) làm kiệt sức
+withhold#verb | If you withhold something, you keep it to yourself instead of returning it or letting others know. | 1) từ chối không làm; Từ chối không cho; Thu hồi 2) giấu 3) kìm, Nín, Nhịn 4) ngăn cản, giữ lại 5) chiếm giữ
+legacy#noun | A legacy is something that is passed down from the past, often from an earlier generation. | 1) tài sản kế thừa, gia tài, di sản
+thrive#verb | To thrive is to grow or develop well or vigorously. | 1) thịnh vượng, phát đạt 2) lớn nhanh, mau lớn, phát triển mạnh
+commander#noun | A commander is a person who controls and directs an organization. | 1) người điều khiển, người cầm đầu người chỉ huy, sĩ quan chỉ huy 2) cái vồ lớn 3) trung tá hải quân (Anh, Mỹ)
+accountability#noun | Accountability is the state of being open and honest about your responsibilities, especially when there are problems. | 1) năng lực chịu trách nhiệm 2) trách nhiệm, trách nhiệm phải giải thích, có trách nhiệm giải trình
+batch#noun | A batch of things or people is a group that are dealt with at one time. | 1) mẻ (bánh) 2) đợt, chuyển; khoá (học)
+unveil#verb | If you unveil something that is hidden, you reveal it. | 1) bỏ mạng che mặt 2) bỏ màn; khánh thành (một bức tượng) 3) để lộ, tiết lộ
+intrinsic#adjective | x is intrinsic to y if x is an important part of y. y must always have x as a part. | 1) bản chất, thực chất; bên trong 2) ở bên trong
+diplomatic#adjective | If someone is diplomatic, they act and speak with care about how other people will feel. | 1) ngoại giao 2) có tài ngoại giao; có tính chất ngoại giao 3) văn kiện chính thức; (thuộc) văn thư công
+formerly#adverb | If something was done formerly, it was done some time in the past | 1) trước đây, thuở xưa
+halt#verb | When someone halts something, they make it stop. | 1) dừng chân, nghỉ chân 2) cho dừng lại; bắt dừng lại 3) đi khập khiễng, đi tập tễnh 4) đi ngập ngừng 5) ngập ngừng, lưỡng lự, do dự 6) què quặt, không chỉnh (lý luận, của thơ…)
+shed#noun | A shed is a small building made out of wood that is often used to hold tools. | 1) lán, túp lều (đề hàng hoá, dụng cụ) 2) chuồng (trâu, bò, ngựa)
+whereby#preposition | by which; because of which | 
+wholly#adverb | If something is wholly something or some way, it is so in every way or as much as possible. | 1) toàn bộ, hoàn toàn
+commissioner#noun | A commissioner is a member of a commission. | 1) người được uỷ quyền 2) uỷ viên hội đồng 3) người đại biểu chính quyền trung ương (ở tỉnh, khu…)
+blank#verb | If you blank something, you make it empty. | 1) tẩy trống 2) thắng tuyệt đối, thắng hoàn toàn (đội bạn)
+legislature#noun | A legislature is a governmental body with the power to make, amend and repeal laws. | 1) cơ quan lập pháp
+predictable#adjective | If something is predictable, you know when or how it is going to happen. | 1) có thể nói trước; có thể đoán trước, có thể dự đoán
+liquidation#noun | Liquidation is the process of converting assets into cash to settle a debt. | 1) sự thanh toán (nợ…) 2) sự đóng cửa (công ty), sự thanh toán mọi khoản để thôi kinh doanh 3) sự bán chạy, sự bán tống (hàng hoá còn tồn lại) 4) sự trừ khử, sự tiểu trừ, sự thủ tiêu
+chaos#noun | Chaos is a state of disorder or confusion. | 1) thời đại hỗn nguyên, thời đại hỗn mang 2) sự hỗn độn, sự hỗn loạn, sự lộn xộn
+migrant#noun | A migrant is a person who travels to another area or country to find work or a better living condition. | 1) người di trú 2) chim di trú
+confront#verb | If you are confronted with something, you come face to face with it. | 1) mặt giáp mặt với, đối diện với, đứng trước; chạm trán, đương đầu với 2) đối chất 3) đối chiếu (tài liệu, bản sao…)
+passive#adjective | If someone is passive, they do not normally respond or take action. | 1) bị động, thụ động 2) tiêu cực 3) bị động 4) không phải trả lãi (nợ)
+scrutiny#noun | Scrutiny is the thorough study or observation of something. | 1) sự nhìn chăm chú, sự nhìn kỹ 2) sự xem xét kỹ lưỡng, sự nghiên cứu cẩn thận 3) sự kiểm tra lại phiếu (khi có sự sát nút hay nghi ngờ gian lận)
+exile#noun | An exile is someone who is not allowed to go to the place they came from. | 1) sự đày ải, sự đi đày hay sự lưu đày 2) cảnh tha hương; sự xa cách quê hương lâu ngày 3) người bị đày ải, người đi đày
+inherent#adjective | A part of something that is natural and cannot be separated from it. | 1) vốn có, cố hữu 2) vốn thuộc về, vốn gắn liền với
+payback#noun | Payback is an act of revenge. | 1) lợi tức thu được từ một cuộc đầu tư
+sacrifice#noun | A sacrifice is something that a person gives up in order to help him or somebody else. A person who makes a sacrifice for a friend | 1) sự giết (người, vật) để cúng thần 2) người bị giết để cúng thần; vật bị giết để cúng thần 3) sự hy sinh 4) sự bán lỗ; hàng bán lỗ; sự lỗ
+feasible#adjective | When something is feasible, it is something that can be done, something that is possible to be done. | 1) khả thi, có thể thực hành được, có thể thực hiện được, có thể làm được 2) tiện lợi 3) có thể tin được, nghe xuôi tai (truyện, luận thuyết…)
+conviction#noun | A conviction is when a court finds a person guilty of doing a crime. | 1) sự kết án, sự kết tội 2) sự tin chắc; sức thuyết phục 3) sự nhận thức thấy tội lỗi 4) sự làm cho nhận thức thấy tội lỗi
+continuously#adverb | If something is done continuously, it is done without interruption or pauses. | 1) liên tục, liên tiếp
+tier#noun | A tier is one of a number of levels or layers. | 1) tầng, lớp 2) bậc (của một hội trường, một giảng đường) 3) bậc thang (trên một cao nguyên) 4) người buộc, người cột, người trói
+inadequate#adjective | If something is inadequate, there is not enough of it. Something that is inadequate is lacking. | 1) không tương xứng, không xứng, không thích đáng, không thoả đáng 2) không đủ, không đầy đủ, thiếu 3) không thể thích nghi đầy đủ với xã hội; không trưởng thành được về tâm lý
+acre#noun | An acre is an imperial measure of area. One acre is 4,840 square yards or 4047 square metres. | 1) mẫu Anh (khoảng 0, 4 hecta) 2) cánh đồng, đồng cỏ
+levy#verb | If you levy a charge or a tax, you legally make people pay it. | 1) thu (thuế) 2) tuyển (quân) 3) đánh (thuế)
+reliance#noun | If x has a reliance on y, x needs y. {{ant|independence} | 1) sự tin cậy, sự tín nhiệm 2) nơi nương tựa
+prosecute#verb | When you prosecute someone, you are taking legal action against a person, especially criminal legal action against the person if h | 1) theo đuổi, tiếp tục (việc nghiên cứu…), tiến hành (cuộc điều tra…); hành (nghề…) 2) khởi tố, kiện
+convict#verb | If a judge or a jury convicts someone, they officially decide the person is guilty of a crime. | 1) kết án, tuyên bố có tội 2) làm cho nhận thức thấy (sai lầm, tội tù…)
+procurement#noun | Procurement is the purchasing department of a company. | 1) sự kiếm được, sự thu được, sự mua được
+clash#verb | If two individuals or groups clash, they get into a fight. | 1) va vào nhau chan chát, đập vào nhau chan chát 2) đụng, va mạnh; đụng nhau 3) va chạm, đụng chạm; mâu thuẫn 4) không điều hợp với nhau (màu sắc) 5) rung (chuông) cùng một lúc; đánh (chuông…) cùng một lúc 6) xông vào nhau đánh
+deter#verb | If X deters Y from happening, X stops Y, or makes Y less likely. | 1) ngăn cản, ngăn chặn, cản trở; làm nản lòng, làm nhụt chí, làm thoái chí
+prosecution#noun | Prosecution is the act of taking legal action against a person, especially criminal action. | 1) sự theo đuổi, sự tiếp tục (công việc nghiên cứu…); sự tiến hành (việc điều tra…) 2) sự khởi tố, sự kiện; bên khởi tố, bên nguyên
+condemn#verb | If you condemn something, you say it is very bad. | 1) kết án, kết tội, xử, xử phạt 2) chỉ trích, chê trách, lên án, quy tội 3) bắt buộc, ép 4) tịch thu (hàng lậu…) 5) thải, loại bỏ đi (đồ dùng cũ…) 6) chạy, tuyên bố hết hy vọng, tuyên bố không chữa được (người bệnh)
+operative#adjective | If something is operative, it is able to work. | 1) có tác dụng, có hiệu lực 2) thực hành, thực tế 3) (thuộc) mổ xẻ 4) (thuộc) toán tử
+privatize#verb | When a government privatizes something, it removes government control over an industry or a part of the economy, and let people ma | 1) tư hữu hoá, tư nhân hoá
+endure#verb | If you endure something difficult or painful, you experience it for a long time. | 1) chịu đựng, cam chịu, chịu được 2) kéo dài, tồn tại
+doctrine#noun | A doctrine is a particular principle, position, or policy taught or advocated, as of a religion or government. | 1) học thuyết, chủ nghĩa 2) nguyên tắc
+distort#verb | If something is distorted, its shape or meaning is changed, often in a bad or unnatural way. | 1) vặn vẹo, bóp méo, làm méo mó 2) bóp méo, xuyên tạc (sự việc…)
+triple#adjective | If something is triple, it is 200% bigger than something else. | 1) có ba cái, gồm ba phần 2) ba lần, gấp ba
+textile#noun | A textile is cloth made out of fabric. | 1) hàng dệt, vải 2) nguyên liệu dệt (bông, gai, đay…)
+alpha#noun | First letter of Greek. | 1) chữ anfa
+refine#verb | When someone refines something, they make it better. | 1) lọc, lọc trong, luyện tinh, tinh chế 2) tinh tế, tế nhị (trong cách suy nghĩ, ăn nói…) 3) làm tăng thêm phần tinh tế, làm tăng thêm phần tế nhị
+deflation#noun | Deflation is a general decrease in the price of goods and services. | 1) sự tháo hơi ra, sự xẹp hơi 2) sự giải lạm phát
+prosperity#noun | Prosperity refers to the state when someone has a lot of money or good fortune. | 1) sự thịnh vượng, sự phát đạt, sự phồn vinh, sự thành công
+riot#noun | A riot is a violent disturbance of the public peace by a crowd. | 1) sự náo động, sự náo loạn, sự tụ tập phá rối (trật tự công cộng…) 2) cuộc nổi loạn, cuộc dấy loạn 3) sự phóng đãng, sự trác táng, sự ăn chơi hoang toàng 4) cuộc chè chén ầm ĩ, cuộc trác táng ầm ĩ, sự quấy phá ầm ĩ (của những người chè c 5) sự bừa bãi, sự lộn xộn, sự lung tung 6) sự đánh hơi lung tung, sự theo vết lung tung (chó)
+align#verb | If you align some things, you make them point the same direction. | 1) sắp cho thẳng hàng 2) sắp hàng, đứng thành hàng
+reinvest#verb | To reinvest is to invest again, either repeatedly investing into the same thing or switching over to investing in something new. | 
+provincial#adjective | Provincial is when something is of or relating to a province or provinces. | 1) tỉnh 2) có tính chất tỉnh lẻ, có tác phong tỉnh lẻ (đối với thủ đô) 3) thịnh hành ở tỉnh lẻ
+concede#verb | If you concede, you admit to something after resisting it. | 1) nhận, thừa nhận 2) cho, nhường cho 3) thua
+fierce#adjective | If something or someone is fierce, then they are violent or aggressive. | 1) hung dữ, dữ tợn, hung tợn 2) dữ dội, mãnh liệt, ác liệt, sôi sục 3) (từ lóng) hết sức khó chịu, hết sức ghê tởm, xấu hổ vô cùng
+veto#noun | A veto is a political right to reject a decision or law. | 1) quyền phủ quyết; sự phủ quyết, sự bác bỏ 2) sự nghiêm cấm
+instant#noun | An instant is a very short time. | 1) lúc, chốc lát 2) (thông tục) đồ ăn uống dùng ngay được
+ceasefire#noun | A ceasefire is an agreement to stop fighting temporarily during a war. | 
+sentiment#noun | Sentiments are thoughts or beliefs that are based on emotion more than on reason. | 1) tình, tình cảm, cảm xúc 2) cảm nghĩ, ý kiến 3) tính chất truyền cảm (trong nghệ thuật) 4) cảm tính 5) sự đa cảm, sự thương cảm; tính uỷ mị 6) câu nói chúc tụng xã giao 7) ẩn ý, ngụ ý
+vest#noun | A vest is a piece of clothing that covers the chest; a vest is like a shirt with no sleeves. | 1) áo lót 2) áo gi lê
+beef#noun | Beef is the meat of a cow. | 1) thịt bò 2) con bò 3) bò thịt (để giết ăn thịt) 4) sức mạnh, thể lực; bắp thịt (người) 5) lời phàn nàn, lời than vãn
+combat#noun | A combat is a fight or a battle. | 1) trận, trận đấu, trận đánh, trận chiến đấu
+centralize#verb | When a decision is made to centralize a government, power in the government is being concentrated more in the center of the govern | 1) tập trung 2) quy về trung ương
+sovereign#adjective | A country that is sovereign is able to control itself without the influence of other countries. | 1) tối cao 2) có chủ quyền 3) hiệu nghiệm, thần hiệu
+lucrative#adjective | If something is lucrative, you can make money doing it. | 1) có lợi, sinh lợi, hái ra tiền
+strive#verb | If you strive, you struggle or try something very hard. | 1) cố gắng, phấn đấu 2) đấu tranh
+cure#verb | If you cure something that is wrong, you fix or solve it. | 1) chữa bệnh, điều trị 2) chữa (thói xấu, tật xấu) 3) xử lý để có thể để lâu (bằng cách ướp muối, xông khói, phơi khô) 4) lưu hoá (cao su)
+bribe#noun | A bribe is a reward that is given to someone, so that they do something they normally would not. It's different from payment in th | 1) của đút lót, vật đút lót, vật hối lộ
+militia#noun | A militia is a civilian army that can be called upon in time of need. | 1) dân quân
+enact#verb | If you enact a bill, you make it into a law. | 1) ban hành (đạo luật) 2) đóng, diễn (vai kịch… trên sân khấu, trong đời sống)
+controller#noun | A controller is something or someone that controls. | 1) người kiểm tra, người kiểm soát 2) quản gia, quản lý, trưởng ban quản trị (bệnh viện, trường học, doanh trại quân đ 3) bộ điều chỉnh (nhiệt độ, áp lực, tốc độ của máy…)
+shield#noun | A piece of metal that is used for defense. | 1) cái mộc, cái khiên 2) tấm chắn, lưới chắn (ở máy) 3) người che chở, vật che chở 4) bộ phận hình khiên 5) miếng độn (ở cổ áo, nách áo, cho khỏi bẩn mồ hôi…)
+pact#noun | A pact is an agreement between two or more governments. | 1) hiệp ước, công ước
+discretion#noun | Discretion is the ability and power to decide. | 1) sự tự do làm theo ý mình 2) sự thận trọng 3) sự suy xét khôn ngoan
+supervision#noun | Supervision is the act of supervising | 1) sự trông nom, sự giám sát
+pursuit#noun | A pursuit is an act of going after something, to pursue it. | 1) sự đuổi theo, sự đuổi bắt, sự truy nã, sự truy kích 2) sự theo đuổi, sự đeo đuổi (một mục đích…) 3) sự đi tìm, sự mưu cầu 4) nghề nghiệp theo đuổi, công việc đeo đuổi, thú vui đeo đuổi
+endowment#noun | Endowment is the act of endowing something or someone. | 1) sự cúng vốn cho (một tổ chức…); vốn cúng cho (một tổ chức…) 2) sự để vốn lại (cho vợ, con gái…); vốn để lại (cho vợ, con gái…) 3) tài năng, thiên tư 4) endowment insurance sự bảo hiểm có tiền thưởng trong lúc còn sống
+governmental#adjective | If something is governmental, it is part of or related to a government. | 1) chính phủ 2) chính quyền
+logistics#noun | Logistics is the process of organizing and implementing a complex operation. | 1) logictic 2) ngành hậu cần, ngành tiếp vận
+scarce#adjective | If something is scarce, then there is almost nothing to very little left. | 1) khan hiếm, ít có, thiếu, khó tìm
+restraint#noun | Restraint is the quality people show when they don't do something they shouldn't do. | 1) sự ngăn giữ, sự kiềm chế 2) sự hạn chế, sự gò bó, sự câu thúc 3) sự gian giữ (người bị bệnh thần kinh) 4) sự dè dặt, sự giữ gìn, sự thận trọng, sự kín đáo 5) sự giản dị; sự có chừng mực, sự không quá đáng (văn) 6) sự tự chủ được, sự tự kiềm chế được
+follower#noun | A follower is someone who follows. | 1) người theo, người theo dõi; người theo (đảng, phái…) 2) người bắt chước, người theo gót 3) người tình của cô hầu gái 4) môn đệ, môn đồ 5) người hầu 6) bộ phận bị dẫn
+torture#noun | A torture is the act of torture is to hurt someone | 1) sự tra tấn, sự tra khảo 2) cách tra tấn 3) nỗi giày vò, nỗi thống khổ
+crunch#verb | If you crunch something, you crush it and it makes a breaking noise. | 1) nhai, gặm 2) nghiến kêu răng rắc, làm kêu lạo xạo 3) kêu răng rắc, kêu lạo xạo 4) giẫm chân lên lạo xạo, bước đi lạo xạo (trên sỏi…)
+receiver#noun | A receiver is an electronic device that changes a radio signal into useful information. | 1) người nhận, người lĩnh 2) người quản lý tài sản (tài sản đang tranh tụng hoặc của một công ty bị vỡ nợ, đư 3) người chứa chấp đồ trộm cắp 4) (hoá học) bình chứa, thùng chứa, bể chứa 5) máy thu 6) ống nghe (máy điện thoại)
+encyclopedia#noun | An encyclopedia is a type of book that has information about various things. Often, an encyclopedia is a set of many books and can | 1) bộ sách bách khoa 2) sách giáo khoa về kiến thức chung
+aversion#noun | An aversion is a dislike of something without any reasoning. | 1) sự ghét; ác cảm 2) sự không thích, sự không muốn 3) cái mình ghét
+reconcile#verb | If you reconcile with someone, you restore a friendly relationship with them. | 1) giải hòa, giảng hòa, làm cho hòa thuận, làm cho hài hòa 2) điều hòa, làm hòa hợp, làm cho nhất trí 3) đành cam chịu 4) tẩy uế (giáo đường, nơi thờ phượng bị xúc phạm) 5) chỉnh hợp; đối chiếu
+indirectly#adverb | If something is done indirectly, it is not done in the shortest possible way. | 1) gián tiếp
+liberty#noun | Liberty is the state of being free from someone else's control, not a slave or a prisoner. | 1) tự do, quyền tự do 2) sự tự tiện, sự mạn phép 3) đặc quyền 4) nữ thần tự do
+decent#adjective | If something is decent, it is good enough. | 1) hợp với khuôn phép 2) đứng đắn, đoan trang, tề chỉnh 3) lịch sự, tao nhã, đàng hoàng 4) kha khá, tươm tất 5) tử tế, tốt 6) (từ lóng) hiền, không nghiêm khắc
+appetite#noun | When you have appetite, you feel hungry and would like to eat some food. | 1) sự ngon miệng, sự thèm ăn 2) lòng thèm muốn, lòng ham muốn, sự khao khát
+tobacco#noun | Tobacco is a plant that is used to make cigarettes. | 1) thuốc lá 2) cây thuốc lá ((cũng) tobacco-plant)
+unpopular#adjective | Not popular, not having popularity. | 1) không có tính chất quần chúng 2) không được quần chúng yêu chuộng, không được quần chúng ưa thích
+quantify#verb | If you quantify something, you assign a quantity to it. | 1) xác định số lượng
+persist#verb | To persist is to continue to do something even if people want you to stop. | 1) kiên gan, bền bỉ 2) khăng khăng, cố chấp 3) vẫn còn, cứ dai dẳng
+corn#noun | Corn is a kind of grain, usually with large yellow seeds, that is often eaten (also called maize). | 1) chai (chân) 2) hạt ngũ cốc 3) cây ngũ cốc 4) ngô, bắp ((cũng) Indian corn) 5) (thông tục) rượu ngô
+skeptical#adjective | If someone is skeptical, they doubt that something is true or correct. | 1) hoài nghi, đa nghi, hay ngờ vực
+legislative#adjective | If someone has a legislative role, they have the power to make a law. | 1) làm luật, lập pháp
+negligence#noun | Negligence is the state of being careless and negligent. | 1) tính cẩu thả, tính lơ đễnh 2) việc cẩu thả; điều sơ suất 3) sự phóng túng (trong nghệ thuật)
+redeem#verb | If you redeem a debt, you finish paying it off. | 1) mua lại, chuộc lại (vật cầm thế); trả hết (nợ) 2) chuộc lỗi 3) bù lại 4) thực hiện, giữ trọn (lời hứa…) 5) cứu chuộc, cứu (loài người) khỏi vòng tội lỗi (Chúa…)
+tribunal#noun | A tribunal is a group of people who listen to evidence and come to a decision about a particular issue. | 1) toà án 2) rent tribunal 3) toà chuyên xử những vụ kiện về giá thuê nhà; toà án địa ốc
+proprietary#adjective | If something is proprietary, it is of or relating to property or ownership, as proprietary rights. | 1) thuộc chủ, người có quyền sở hữu 2) có tài sản, có của 3) quyền sở hữu, giữ làm tài sản riêng; giữ độc quyền (bán, sản xuất…)
+icon#noun | An image, picture, or other representation of something. | 1) biểu tượng 2) thần tượng 3) tượng, tượng thánh, hình tượng
+steep#adjective | If a hill or slope is steep, it goes up at a high angle. | 1) dốc 2) quá quắt, không biết đều 3) ngoa, phóng đại, không thể tin được
+safeguard#noun | A safeguard is measure taken to guard or protect someone from something bad. | 1) cái để bảo vệ, cái để che chở 2) safe-conduct 3) bộ phận an toàn
+loom#noun | A loom is a machine used for weaving thread or yarn into cloth. | 1) khung cửi (dệt vải) 2) bóng lờ mờ 3) bóng to lù lù
+uranium#noun | Uranium is an element of the periodic table with atomic number 92. Its symbol is U. | 1) urani
+deductible#adjective | If something is deductible, it can or is eligible to be deducted. | 1) có thể trừ đi, có thể khấu trừ
+assault#verb | When you assault someone, you attack and hurt that person. | 
+optimism#noun | Optimism is the tendency to expect the best or a favourable outcome. | 1) sự lạc quan; tính lạc quan 2) chủ nghĩa lạc quan
+faction#noun | A faction is a group within a larger group that has different ideas and opinions than the rest of the group. | 1) bè phái, bè cánh 2) óc bè phái, tư tưởng bè phái
+forge#noun | A forge is a fire or furnace used to heat metal. | 1) lò rèn; xưởng rèn 2) lò luyện kim, xưởng luyện kim
+rig#noun | A rig is a machine or piece of equipment that is designed for a specific purpose. | 1) cách sắp đặt, các thiết bị (như buồm, cột buồm, dây thừng trên tàu thuyền) 2) cách ăn mặc 3) thiết bị 4) con thú đực (ngựa, bò…) chỉ có một hòn dái; con thú đực bị thiến sót 5) sự lừa đảo, sự lừa gạt, thủ đoạn xảo trá; trò chơi khăm 6) sự mua vét hàng hoá để đầu cơ 7) sự đầu cơ làm biến động thị trường chứng khoán
+accountable#adjective | If you are accountable for something that people are not happy about, you need to explain or apologize for it. | 1) chịu trách nhiệm, có trách nhiệm phải giải thích 2) có thể nói rõ được, có thể giải thích được
+abolish#verb | When you abolish something, you end it by making it invalid or illegal. You usually use the word "abolish" in regard to laws or ac | 1) thủ tiêu, bãi bỏ, huỷ bỏ
+predetermine#verb | If you predetermine something, you determine or decide it in advance. | 1) định trước, quyết định trước 2) thúc ép (ai… làm gì) trước
+inherit#verb | Getting the characteristics of its parents. | 1) hưởng, thừa hưởng, thừa kế 2) là người thừa kế
+analytical#adjective | When someone is analytical, that person is skilled in using analysis. | 1) dùng phép phân tích 2) dùng phép giải tích
+spy#noun | A spy is a person whose job is to get secret information. | 1) gián điệp; người do thám, người trinh sát
+stall#noun | A stall is a small room or area, usually for one person, animal, etc. | 1) chuồng (ngựa, trâu bò); ngăn chuồng 2) ngăn (hầm mỏ than) 3) quầy, bàn bày hàng 4) quán, quầy bán hàng 5) cửa hàng 6) gian triển lãm 7) chỗ ngồi trước sân khấu 8) ghế ngồi ở chỗ hát kinh (trong nhà thờ) 9) chức vị giáo sĩ
+lure#noun | A lure is something that tempts. | 
+populist#noun | A person who wants more democracy. | 1) người theo phái dân tuý (Nga) 2) người theo phái dân kiểm (Mỹ)
+contemplate#verb | If you contemplate something, you think it over slowly and carefully. | 1) ngắm, thưởng ngoạn 2) lặng ngắm 3) dự tính, dự định, liệu trước, chờ đợi (một việc gì) 4) trầm ngâm
+raid#noun | A raid is a rapid surprise attack on an enemy. | 1) cuộc tấn công bất ngờ; cuộc đột kích 2) cuộc lùng sục bất ngờ, cuộc vây bắt bất ngờ; cuộc bố ráp 3) cuộc cướp bóc
+diplomacy#noun | Diplomacy is the practice of managing international relations. | 1) thuật ngoại giao; ngành ngoại giao; khoa ngoại giao 2) sự khéo léo trong giao thiệp, tài ngoại giao
+liquidate#verb | If something is being liquidated, it is being converted into cash to settle a debt. | 1) thanh lý, thanh toán 2) thanh toán nợ; thanh toán mọi khoản để thôi kinh doanh
+rocket#noun | A rocket is an object that can be sent into space for science experiments. | 1) cải lông 2) pháo hoa, pháo sáng, pháo thăng thiên 3) tên lửa, rôcket 4) lời quở trách 5) (thuộc) tên lửa 6) phản lực
+collar#noun | The neck part of a shirt, coat etc. | 1) cổ áo 2) vòng cổ (chó, ngựa) 3) vòng đai; vòng đệm 4) vòng lông cổ (chim, thú) 5) chả cuộn (thịt, cá)
+outperform#verb | If you outperform someone, you perform better than them. | 1) làm tốt hơn
+optimize#verb | If you optimize something, you make it the best that it can be, or the most efficient that it can be. | 1) lạc quan; theo chủ nghĩa lạc quan 2) đánh giá một cách lạc quan, nhìn bằng con mắt lạc quan
+entail#verb | If x entails y, y is involved in x as an important part. | 1) cho kế thừa theo thứ tự 2) bắt phải (tiêu tiền, làm việc…) 3) đòi hỏi; gây ra, đưa đến
+discretionary#adjective | If something is discretionary, it is available at a person's discretion or judgment. | 1) được tự do làm theo ý mình, tuỳ ý mình
+directive#adjective | If something is directive, it is something that directs or guides you on what to do. | 1) chỉ huy, chi phối; chỉ dẫn, hướng dẫn
+mutually#adverb | If something is done mutually, it is done in a shared manner and affects all parties the same way. | 1) lẫn nhau, qua lại
+refusal#noun | A refusal to a request, offer, invitation, or command, is saying no to it. | 1) sự từ chối, sự khước từ, sự cự tuyệt 2) quyền ưu tiên (chọn trước nhất)
+geographic#adjective | If something is geographic, it is determined by the physical features of an area. | 1) địa lý
+consortium#noun | A consortium is an association or combination of businesses to engage in a joint venture. | 1) liên doanh 2) (sinh học) Nhóm vi khuẩn cộng sinh
+policeman#noun | A policeman is someone who works for the police. | 1) cảnh sát, công an
+exploration#noun | Exploration is the act of exploring. | 1) sự thăm dò, sự thám hiểm 2) sự thông dò 3) sự khảo sát tỉ mỉ
+mill#noun | A mill is a place where things are processed with machines. A mill is a place where grain is ground to make flour. | 1) min (bằng 1 qoành 000 đô la) 2) cối xay, máy xay, nhà máy xay; máy nghiền, máy cán 3) xưởng, nhà máy 4) cuộc đấu quyền Anh 5) sự thử thách gay go, nỗi cực khổ; sự tập luyện gian khổ; công việc cực nhọc
+loser#noun | A loser is someone that did not win a competition. In sports, a loser would be one that did not come in first place. | 1) người mất 2) người thua (cuộc, bạc); ngựa… (thua cuộc đua…) 3) (từ lóng) người tồi, vật tồi
+builder#noun | A builder is a person who builds things. This is most often a person who makes houses or buildings. | 1) người xây dựng 2) chủ thầu
+mainland#noun | The mainland is a large area of land that forms a country or a continent. It does not include islands. | 1) lục địa, đất liền
+peaceful#adjective | A place or person is peaceful when there is silence or quiet. There is no noise and nothing happening suddenly. | 1) hoà bình, thái bình 2) yên ổn, thanh bình 3) yên lặng
+backward#preposition | If something is backward, it is facing the back. | 
+overwhelm#verb | If you are overwhelmed by a feeling, you feel it very strongly, and you cannot deal with it. | 1) chôn vùi, tràn, làm ngập 2) áp đảo, lấn át
+consistency#noun | The quality of being consistent or uniform. | 1) tính kiên định, tính trước sau như một; tính nhất quán
+unprecedented#adjective | If something is unprecedented, it is never seen or experienced before. | 1) không hề có; chưa hề thấy, chưa từng nghe thấy; vô tiền khoáng hậu
+declaration#noun | A written or spoken statement of a fact, opinion, or belief. | 1) sự tuyên bố; lời tuyên bố 2) bản tuyên ngôn 3) sự công bố 4) sự khai, lời khai; tờ khai 5) sự xướng lên 6) câu lệnh khai báo
+harsh#adjective | When someone is harsh, that person is very unpleasant, rough and cruel. | 1) thô, ráp, xù xì 2) chói (mắt, tai); khó nghe, nghe khó chịu; khàn khàn (giọng) 3) chát (vị) 4) lỗ mãng, thô bỉ, thô bạo, cục cằn 5) gay gắt; khe khắt, ác nghiệt, khắc nghiệt, cay nghiệt; nhẫn tâm, tàn nhẫn
+contend#verb | If you contend that something is true, you state or argue that it is true. | 1) chiến đấu, đấu tranh 2) tranh giành, ganh đua 3) tranh cãi, tranh luận 4) dám chắc rằng, cho rằng
+jointly#adverb | When two or more people do something jointly, they do it together; they cooperate on it. | 1) cùng, cùng nhau, cùng chung
+exclusion#noun | Exclusion is the act of excluding someone from an activity. | 1) sự không cho vào (một nơi nào…), sự không cho hưởng (quyền…) 2) sự ngăn chặn 3) sự loại trừ 4) sự đuổi ra, sự tống ra
+bomber#noun | A bomber is a person that sets bombs. | 1) máy bay ném bom 2) người phụ trách cắt bom
+viewer#noun | A viewer is someone who views. | 1) người xem 2) người khám xét, người thẩm tra 3) người xem truyền hình
+spur#verb | If you spur someone or something, you encourage or push them to take action. | 1) thúc (ngựa) 2) lắp đinh (vào giày) 3) lắp cựa sắt (vào cựa gà) 4) khích lệ, khuyến khích 5) thúc ngựa 6) phi nhanh, chạy nhanh 7) vội vã
+prospectus#noun | A prospectus is a printed booklet advertising an institution or business, giving details of the benefit of members or investors. | 1) giấy cáo bạch; giấy quảng cáo, giấy rao hàng
+buffer#noun | A buffer is a physical object at the end of a train line which stops the train going any further. | 1) vật đệm, tăng đệm; cái giảm xóc 2) old buffer ông bạn già; người cũ kỹ bất tài 3) người giúp việc cho viên quản lý neo buồm
+formulate#verb | To formulate is to create something. | 1) làm thành công thức; đưa vào một công thức 2) trình bày rõ ràng chính xác, phát biểu có hệ thống (ý kiến…)
+socialist#noun | A socialist is someone who practices socialism, a type of government that makes the goods produced in a country owned by the peopl | 1) người theo chủ nghĩa xã hội 2) đảng viên đảng Xã hội
+browser#noun | A browser is a person or an animal that browses. | 1) người kiểm tra hàng hóa để bán nhưng không mua gì 2) trình duyệt web
+exaggerate#verb | If you exaggerate, then you make something look bigger or more important than it really is. | 1) thổi phồng, phóng đại, cường điệu 2) làm tăng quá mức
+triumph#noun | A triumph is a great success. | 1) chiến thắng lớn, thắng lợi lớn; thành công lớn 2) niềm vui chiến thắng, niềm vui thắng lợi, niềm hân hoan 3) lễ khải hoàn, lễ mừng chiến thắng
+rationale#noun | A rationale is an explanation or reasons given for an action. | 1) lý do căn bản, nhân tố căn bản, cơ sở hợp lý (của một sự vật) 2) cách phân tích nguồn gốc, cách phân tích nguyên nhân (của một ý kiến…)
+divert#verb | If you divert something, you change its path or flow so that it avoids a place it would have gone. | 1) làm chệch đi, làm chệch hướng 2) hướng (sự chú ý…) sang phía khác, làm lãng (trí…) 3) làm giải trí, làm tiêu khiển, làm vui
+delegation#noun | Delegation is the act of delegating. | 1) phái đoàn, đoàn đại biểu 2) sự cử đại biểu 3) sự uỷ quyền, sự uỷ thác
+arguably#adverb | If something is in a condition that is not certain, it is said to be arguably the case. | 1) người ta có thể cho rằng
+casualty#noun | A casualty is a person who has been hurt, even killed, in an accident, or an act of violence. | 1) tai hoạ, tai biến; tai nạn 2) (quân sự) số thương vong, số người chết, số người bị thương, số người mất tích 3) người chết, người bị thương, nạn nhân (chiến tranh, tai nạn…)
+verdict#noun | A verdict is a decision on an issue in a civil or criminal case. | 1) lời tuyên án, lời phán quyết 2) sự quyết định, sự nhận định; dư luận
+dot#noun | A dot is a small round mark. | 1) của hồi môn 2) chấm nhỏ, điểm 3) dấu chấm (trên chữ i, j…); dấu chấm câu 4) chấm 5) đứa bé tí hon; vật nhỏ xíu
+distinctive#adjective | Distinctive is something that's noticeable because it's different. | 1) đặc biệt; để phân biệt
+tort#noun | A tort is a wrongful act that leads to a legal liability. | 1) điều lầm lỗi; việc làm có hại
+constituency#noun | A constituency is a specific area that is represented by an official who is elected by the voters of that area. | 1) các cử tri, những người đi bỏ phiếu (của một khu vực bầu cử) 2) khu vực bầu cử 3) khách hàng 4) một nhóm người có những mối quan tâm hay những ý kiến chính trị giống nhau
+explosion#noun | An explosion is when something explodes. | 1) sự nổ; sự nổ bùng (cơn giận) 2) tiếng nổ 3) sự phát triển ồ ạt và nhanh chóng
+spark#noun | A spark is something that is created by rubbing two objects quickly. Used for starting fires with fuels. | 1) tia lửa, tia sáng; tàn lửa 2) tia loé, ánh loé, chấm sáng loé (ở đá quý) 3) lời đối đáp nhanh trí; nét sắc sảo (của trí thông minh) 4) phủ định) một tia, một tị 5) nhân viên rađiô 6) người vui tính 7) người trai lơ
+dip#noun | A dip is a lower section of a road or geological feature. | 1) sự nhúng, sự ngâm vào, sự dìm xuống (nước…) 2) sự đầm mình, sự tắm (ở biển) 3) nước chấm 4) lượng đong (gạo… vào đấu), lượng mức (nước… vào gàu) 5) mức chìm, ngấn nước (tàu, thuyền…) 6) nước tắm (cho cừu); nước ngâm (ngâm kim loại để tẩy sạch mà mạ vàng…) 7) cây nến (mỡ bò, mỡ cừu…) 8) chỗ trũng, chỗ lún xuống 9) độ nghiêng (kim la bàn); độ dốc, chiều dốc (của vỉa mô); đường võng chân trời
+slogan#noun | A slogan is like a motto, but longer. It is like a catchphrase used in promoting products, candidate or a cause. | 1) khẩu hiệu 2) (Ê-cốt) tiếng hô xung trận
+competitiveness#noun | Competitiveness is how well a business or economy can compete. | 1) tính cạnh tranh, tính đua tranh
+copper#noun | Copper is a metal that is a red-brown colour. Sometimes coins of small value are made from copper. The symbol for copper is Cu wit | 1) cảnh sát, mật thám, cớm 2) đồng (đỏ) 3) đồng xu đồng 4) thùng nấu quần áo bằng đồng; chảo nấu đồng 5) mồm, miệng, cổ họng
+poison#noun | Poison is any substance that makes people or animals sick or kills them if it gets into their body. | 1) chất độc, thuốc độc 2) thuyết độc hại, thuyết đầu độc
+outright#adjective | An outright lie, victory, rejection, etc. is a complete and total one. | 1) hoàn toàn, toàn bộ 2) thẳng, công khai; toạc móng heo 3) triệt để, dứt khoát
+fringe#adjective | Something that is a fringe, is outside what is commonly accepted or outside the mainstream | 
+bitter#adjective | The taste of black coffee and many medicines is bitter. This is the taste of a chemical base. | 1) đắng 2) cay đắng, chua xót, đau đớn; đau khổ, thảm thiết 3) chua cay, gay gắt; ác liệt, quyết liệt 4) rét buốt (thời tiết, gió…)
+hostility#noun | Hostility is a negative action or feeling against something or somebody. | 1) sự thù địch; thái độ thù địch; hành vi thù địch 2) tình trạng chiến tranh 3) hành động chiến tranh; chiến sự
+enlargement#noun | Enlargement is the act or instance of making something larger. | 1) sự mở rộng, sự tăng lên, sự khuếch trương 2) phần mở rộng, phần thêm vào 3) ảnh phóng to
+hub#noun | A hub is the middle part of a wheel. | 1) trục bánh xe, moayơ 2) trung tâm 3) hubby
+trim#verb | If you trim something, you make it into the required size or shape by cutting away the irregular or unwanted parts. | 1) sắp xếp, thu dọn, sắp đặt cho ngăn nắp thứ tự 2) sửa, gạt (bấc đèn); cời (tro để khêu ngọn lửa); cắt, hớt, tỉa (tóc, râu); xén, t 3) tô điểm, trang sức, trang điểm 4) cân bằng trọng tải (của tàu); xoay (buồm) theo hướng gió 5) mắng mỏ, sửa cho một trận 6) lựa chiều, nước đôi không đứng hẳn về phía bên nào; tìm cách chiếu lòng cả đôi b
+lesser#adjective | The lesser of two things is the one with the smaller size, importance, duration, etc. | 1) nhỏ hơn, bé hơn, ít hơn
+forthcoming#adjective | An event that is forthcoming is something that will happen soon. It's coming in a short time. | 1) sắp đến, sắp rời 2) sắp xuất bản (sách) 3) sãn sàng (khi cần)
+denounce#verb | If you denounce a person, you criticize them openly in a threatening manner. | 1) tố cáo, tố giác, vạch mặt 2) lên án; phản đối kịch liệt; lăng mạ 3) tuyên bố bãi ước 4) báo trước (tai họa); đe dọa, hăm dọa (trả thù) 5) công bố, tuyên bố
+protester#noun | A protester is a person who is protesting against something. A protester can either be one person or publicly as a group. | 1) người biểu tình 2) người phản đối, người phản kháng, người kháng nghị
+echo#noun | An echo is a reflected sound that is heard again by a person. | 1) tiếng dội, tiếng vang 2) sự bắt chước mù quáng 3) người bắt chước mù quáng; người ủng hộ mù quáng 4) thể thơ liên hoàn 5) ám hiệu (cho biết số lá bài mình có trong hoa đang đánh) cho đồng bọn 6) tiếng vang (nhân cách hoá)
+haul#verb | When you haul something heavy, you pull it up with big force, or drag with big force. | 1) kéo mạnh, lôi mạnh 2) đẩy (goòng than) 3) chuyên chở (hàng hoá… bằng xe vận tải) 4) đổi hướng đi (của tàu) 5) xoay hướng 6) đổi chiều (gió)
+financially#adverb | If you help someone out financially, you help them in terms of finance or money. | 1) về phương diện tài chính, về mặt tài chính
+bureaucrat#noun | A bureaucrat is an official who is part of a bureaucracy. | 1) quan lại, công chức 2) người quan liêu
+competency#noun | Competency is the ability to perform a task. | 
+dissolution#noun | The dissolution of an organization is the formal end of its existence. | 1) sự rã ra, sự tan rã, sự phân huỷ 2) sự hoà tan; sự tan ra (băng, tuyết…) 3) sự giải tán (nghị viện, quốc hội); sự giải thể (một công ty…) 4) sự huỷ bỏ (một giao kèo, cuộc hôn nhân…) 5) sự tan biến, sự biến mất 6) sự chết
+distortion#noun | A distortion is a change to the original (or normal) shape (or characteristic) of something. It can apply to objects, images, soun | 1) sự vặn vẹo, sự bóp méo, sự làm méo mó 2) sự bóp méo, sự xuyên tạc (sự thật…) 3) tình trạng không rõ và không chính xác (dây nói…)
+awkward#adjective | An awkward person or animal is clumsy, lacks agility, dexterity or grace. | 1) vụng về 2) lúng túng, ngượng nghịu 3) bất tiện; khó khăn, nguy hiểm 4) khó xử, rầy rà, rắc rối
+slack#adjective | If something is slack, it hangs loose and is not held tight. | 1) uể oải, chậm chạp 2) chùng, lỏng 3) mềm yếu, yếu ớt, nhu nhược, dễ bị ảnh hưởng, dễ bị lung lạc 4) hay bê trễ, hay sao lãng, phất phơ, chểnh mảng 5) ế ẩm 6) làm mệt mỏi, làm uể oải 7) đã tôi (vôi)
+drift#verb | An action when an object moves towards the earth slowly. | 1) trôi giạt, bị (gió, dòng nước…) cuốn đi 2) chất đống lê (tuyết, cát… do gió thổi) 3) buông trôi, để mặc cho trôi đi; có thái độ thụ động, phó mặc cho số phận; trôi đ 4) theo chiều hướng, hướng theo (đích nào, chiều hướng nào) 5) làm trôi giạt, cuốn đi (dòng nước) 6) thổi (tuyết, cát…) thành đống (gió) 7) phủ đầy (cánh đồng, mặt đường…) những đống cát, phủ đầy những đống tuyết 8) đục lỗ, đột lỗ, khoan rộng lỗ (miếng kim loại)
+vaccine#noun | A vaccine is a liquid substance that is given to a person so that they don't get a certain disease or illness, usually through an  | 1) vắc-xin
+interference#noun | Interference is something, especially an action, that makes it difficult to achieve a goal. | 1) sự gây trở ngại, sự quấy rầy; điều gây trở ngại 2) sự can thiệp, sự xen vào, sự dính vào 3) sự giao thoa 4) sự nhiễu 5) sự đá chân nọ vào chân kia (ngựa) 6) sự chặn trái phép; sự cản đối phương cho đồng đội dắt bóng lên; sự phạt việc chặ 7) sự chạm vào nhau, sự đụng vào nhau; sự đối lập với nhau
+geographical#adjective | If something is geographical, it is determined by the physical features of an area. | 1) địa lý
+encompass#verb | If A encompasses B, A forms a circle around B. | 1) vây quanh, bao quanh 2) bao gồm chứa đựng 3) hoàn thiện, hoàn thành
+proportional#adjective | If A is proportional with B, they are similar in size or amount. | 1) cân xứng, cân đối 2) tỷ lệ 3) số hạng của tỷ lệ thức
+uncover#verb | If you uncover something, you remove the cover from it. | 1) để hở, mở (vung, nắp); cởi (áo); bỏ (mũ) 2) mở ra để tấn công 3) nói ra, tiết lộ; khám phá ra 4) bỏ mũ (để tỏ ý kính trọng)
+petty#adjective | If something is petty it is small or not important. | 1) nhỏ mọn, lặt vặt, tầm thường 2) nhỏ nhen, vụn vặt, đê tiện (tính tình) 3) nhỏ, bậc dưới, tiểu, hạ
+worsen#verb | If A worsens B, A makes B worse. | 1) làm cho xấu hơn, làm cho tồi hơn, làm cho tệ hơn 2) thắng 3) trở nên xấu hơn, trở nên tồi hơn, trở nên tệ hơn
+reorganization#noun | Reorganization is the act or process of organizing things again. | 1) sự tổ chức lại, sự cải tổ lại
+mitigate#verb | If you mitigate a problem, you make it less serious. | 1) giảm nhẹ, giảm thiểu, làm dịu bớt, làm cho đỡ
+successive#adjective | Successive things follow in order, one after another. | 1) kế tiếp; liên tiếp, liên tục; lần lượt
+blend#noun | A blend is a mixture of two or more things. | 1) thứ (thuốc lá, chè…) pha trộn
+simplicity#noun | Simplicity is the state of being simple and not complicated. | 1) tính đơn giản 2) tính mộc mạc, tính xuềnh xoàng; tính hồn nhiên 3) tính dễ hiểu, tính dễ làm 4) tính ngu dại, tính ngốc nghếch, tính ngu xuẩn
+computerize#verb | If you computerize something, you convert a manual way of doing something into a computer system. | 1) trang bị máy điện toán 2) kiểm soát bằng máy điện toán; điều khiển bằng máy điện toán; thao tác bằng máy đ
+succession#noun | An act of following in sequence. | 1) sự kế tiếp; sự liên tiếp 2) sự nối ngôi, sự kế vị; quyền kế vị 3) sự thừa kế, sự ăn thừa tự 4) tràng, dãy, chuỗi
+royalty#noun | The rank, status, power or authority of a monarch. | 1) địa vị nhà vua; quyền hành nhà vua 2) hoàng gia 3) hoàng tộc; hoàng thân 4) đặc quyền đặc lợi của nhà vua 5) tiền thuê mỏ (trả cho chủ đất)
+spectacular#adjective | When something is spectacular, it is very amazing and fascinating, making people surprised and excited about it. | 1) đẹp mắt, ngoạn mục 2) làm cho công chúng để ý; thu hút sự chú ý của mọi người
+flourish#verb | If something flourishes, it thrives or grows well or successfully. | 1) hưng thịnh, thịnh vượng, phát đạt; thành công; phát triển, mọc sum sê (cây…) 2) viết hoa mỹ, nói hoa mỹ 3) khoa trương 4) dạo nhạc một cách bay bướm; thổi một hồi kèn 5) vung (vũ khí); khoa (chân), múa (tay)
+insurgent#noun | An insurgent is a person who fights against a government or any authority. | 1) người nổi dậy, người khởi nghĩa, người nổi loạn 2) đảng viên chống đối (chống lại phương pháp hoặc đường lối của một chính đảng)
+script#noun | Written characters (letters). | 1) một văn bản 2) phông chữ bắt chước chữ viết bằng tay 3) văn bản nguyên gốc 4) nét chữ 5) kịch bản chứa nội dung diễn xuất dành cho các diễn viên
+relevance#noun | Something's relevance is its connection to a topic in a meaningful way. | 1) sự thích đáng, sự thích hợp; sự xác đáng
+complement#verb | If x complements y, x makes y complete or whole. | 1) làm đầy, đủ, bù cho đầy đủ, bổ sung
+setup#noun | A setup is an equipment that is designed for a specific use. | 1) các thiết kế cho một mục đích nào đó 2) các dụng cụ cho một mục đích nào đó 3) một hành động lừa đảo 4) sự thiết lập các thành phần, tính năng cho phần mềm
+notable#adjective | A person or a thing is notable if the person or thing is famous, important, significant. It means that many people know about that | 1) có tiếng, trứ danh 2) đáng kể, đáng chú ý 3) tần tảo
+policymaker#noun | A policymaker is a member of a government department, legislature, or other organization who is responsible for making new laws or | 1) người hoạch định chính sách
+utilization#noun | The utilization of something is the act of using it. | 1) sự dùng, sự sử dụng
+tumble#verb | When you tumble, you fall down over and over again. | 1) ngã, sụp đổ, đổ nhào 2) xô (sóng) 3) trở mình, trăn trở 4) chạy lộn xộn; chạy vội vã 5) nhào lộn 6) vớ được, tình cờ bắt gặp, tình cờ tìm thấy 7) làm lộn xộn, làm rối tung, xáo trộn 8) xô ngã, làm đổ, làm té nhào, lật đổ 9) bắn rơi (chim), bắn ngã
+baseline#noun | A baseline is the basis used for calculation or comparison. | 1) đường gốc, đường không; đường quét
+template#noun | A template is a model or base which you can use as a starting point to make other objects. | 1) mẫu, dưỡng 2) bản mẫu, khuôn mẫu
+obituary#noun | An obituary is a death notice with information of someone who has died, usually published in a newspaper or in a booklet, given to | 1) lời cáo phó 2) sơ lược tiểu sử người chết
+originate#verb | If a person or thing originates from something, they come from or are created by that thing. | 1) bắt đầu, khởi đầu 2) phát minh tạo thành 3) bắt nguồn, gốc ở, do ở 4) hình thành
+bureaucratic#adjective | Being bureaucratic is being over regulated, abusing one's own power to make a point. | 1) quan lại, (thuộc) công chức 2) quan liêu
+kidnap#verb | If you kidnap someone, you take a person away that does not want to go with you, usually to demand for money as a ransom. | 1) bắt cóc (thường để tống tiền)
+prevention#noun | The act of preventing something or hindering it; when someone or something is stopped from getting close, getting inside, or doing | 1) sự ngăn cản, sự ngăn trở, sự ngăn ngừa, sự phòng ngừa
+redundancy#noun | Redundancy is being redundant: Redundancy is when you do something more times than you need to. | 1) sự thừa, sự thừa dư 2) sự rườm rà (văn) 3) sự giảm biên chế
+dictator#noun | A leader of a country who has total control over everything. | 1) kẻ độc tài; người có quyền hành tuyệt đối (ở một lĩnh vực nào) 2) người đọc cho (người khác) viết, người đọc chính tả
+dual#adjective | A dual role, purpose, identity, etc. is one that has two parts, functions, or aspects. | 1) hai, lưỡng, kép, đôi; hai mặt; gấp đôi; tay đôi 2) đôi 3) đối ngẫu
+brick#noun | A brick is a small, rectangular block used for building things. | 1) gạch 2) bánh, thỏi, cục (xà phòng, chè…) 3) người chính trực, người trung hậu 4) người rộng lượng, người hào hiệp
+internally#adverb | in a way that relates to the inside of something. | 1) bên trong, nội tại
+erode#verb | Wind or water erode something, when they slowly make part of it go away. | 1) xói mòn, ăn mòn
+empower#verb | If someone is empowered, they have the permission or authority to do something. | 1) cho quyền, trao quyền, cho phép 2) làm cho có thể, làm cho có khả năng
+oversight#noun | An oversight is something that someone does by mistake, without seeing that they are doing it. | 1) sự quên sót; điều lầm lỗi 2) sự bỏ đi 3) sự giám sát, sự giám thị
+transparent#adjective | Something that can be seen through is transparent. | 1) trong suốt 2) trong trẻo, trong sạch 3) trong sáng 4) minh bạch 5) rõ ràng, rõ rệt
+renewable#adjective | If something is renewable, it can be renewed. | 1) có thể hồi phục lại 2) có thể thay mới, có thể đổi mới
+bilateral#adjective | If something is bilateral, it has two sides. | 1) hai bên 2) tay đôi
+cotton#noun | Cotton is a plant that produces a soft fiber also called cotton. This fiber is used to make fabric. | 1) bông 2) cây bông 3) chỉ, sợi 4) vải bông 5) đồ mặc bằng vải bông
+routinely#adverb | If something is done routinely, it is done in a routine manner. | 1) thông thường; thường lệ; thường làm đều đặn
+displace#verb | If you displace something or someone, you move it out of its usual location. | 1) đổi chỗ, dời chỗ, chuyển chỗ 2) thải ra, cách chức (một công chức…) 3) chiếm chỗ, hất ra khỏi chỗ 4) thay thế
+reprint#noun | A reprint is a book that has been printed before but is being released again. | 1) sự in lại, sự tái bản 2) sách được tái bản
+bull#noun | An adult male cattle. | 1) bò đực 2) con đực (voi, cá voi…) 3) (thiên văn học) sao Kim Ngưu 4) người đầu cơ giá lên (thị trường chứng khoán) 5) cớm, mật thám; cảnh sát 6) sắc lệnh của giáo hoàng 7) lời nói ngớ ngẩn, lời nói ngây ngô, lời nói tự nó đã mâu thuẫn ((thường) Irish b 8) sai lầm (về ngôn ngữ) 9) lời nói láo, lời nói bậy bạ, lời nói khoác lác
+extremist#noun | An extremist is a person who holds extreme views on a political or religious subject. | 1) người cực đoan 2) người quá khích
+peg#noun | A peg is a short pin or bolt that is used for hanging things. | 1) cái chốt, cái ngạc 2) cái móc, cái mắc (áo, mũ) 3) cái cọc (căng dây lều) 4) miếng gỗ chèn (lỗ thùng…) 5) núm vặn, dây đàn 6) cái kẹp phơi quần áo ((cũng) clothes peg) 7) rượu cônhắc pha xô-đa 8) cớ, lý do, cơ hội; đề tài
+idle#adjective | If someone is idle, they are not active or working. | 1) ngồi rồi, không làm việc gì 2) không làm ăn gì cả, ăn không ngồi rồi, lười nhác 3) không có công ăn việc làm, thất nghiệp 4) để không, không chạy 5) vô ích, vô hiệu quả, không tác dụng, không đi đến đâu 6) không đâu, không căn cứ, vẩn vơ, vu vơ
+allegedly#adverb | In a alleged manner, supposed, so-called. | 
+turmoil#noun | If there is turmoil, there is confusion and disorder--people do not know what is going on. A group of people may be in turmoil, bu | 1) sự náo động, sự rối loạn
+reinforcement#noun | A reinforcement is something that makes something more strong. | 1) sự tăng cường, sự củng cố; sự tăng viện 2) (quân sự) quân tiếp viện
+wary#adjective | If you are wary of something or someone, you are cautious because you do not know much about them and you believe they may be dang | 1) thận trọng, cẩn thận, cảnh giác
+credible#adjective | If someone or something is credible, then it can be believed. | 1) đáng tin, tin được
+underestimate#verb | When you underestimate something, you think of it to be smaller or less important than it really is | 1) đánh giá thấp
+tolerate#verb | If you tolerate something, you put up with it, or allow it. | 1) tha thứ, khoan thứ 2) chịu đựng (sự đau đớn, nóng, lạnh…) 3) chịu (thuốc)

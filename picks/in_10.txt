@@ -1,0 +1,600 @@
+selection#noun | A person makes a selection when a person chooses a smaller number of things from a larger group of things. | 1) sự lựa chọn, sự chọn lọc, sự tuyển lựa 2) người (vật) được chọn lựa 3) sự chọn lọc
+selfish#adjective | When someone is selfish, that person regards himself/herself as the standard in making decisions. | 1) ích kỷ
+sequence#noun | A sequence is a set of things in a specific order. | 1) một dãy các thứ nối tiếp nhau 2) (Toán học). Dãy, bảng liệt kê một chiều, có thứ tự, của các phần tử toán học 3) (Sinh học). Trình tự, cấu trúc bậc một của các đa phân tử sinh học. Nó là trình 
+series#noun | A series of events, meetings, experiments, etc. is several of them that happen one after the other and are related. | 1) loạt, dãy, chuỗi, đợt 2) thống, hệ (địa tầng) 3) nhóm cùng gốc 4) cấp số; chuỗi 5) nhóm
+serious#adjective | A problem or situation is serious if it is not funny or comical, but important. | 1) đứng đắn, nghiêm trang, nghiêm nghị 2) hệ trọng, quan trọng, không thể coi thường được; nghiêm trọng, trầm trọng, nặng 3) đáng sợ, đáng gờm 4) thành thật, thật sự, không đùa 5) tôn giáo, (thuộc) đạo lý
+server#noun | A server is a type of computer that people can access through the Internet to visit a website. | 1) người hoặc máy móc phục vụ 2) máy chủ, server
+service#noun | An action or work by one person that can be consumed by another person. | 1) sự phục vụ, sự hầu hạ 2) ban, vụ, sở, cục, ngành phục vụ, ngành dịch vụ 3) sự giúp đỡ 4) sự có ích, sự giúp ích 5) sự chỉ dẫn bảo quản, sự giúp đỡ bảo quản 6) chỗ làm, việc làm, chức vụ 7) cây thanh lương trà 8) tàu xe phục vụ trên một tuyến đường 9) bộ (ấm chén)
+service#verb | If you service something, you serve them. | 1) bảo quản và sửa chữa (xe ô tô) 2) phục vụ
+session#noun | A session is the period of time of an activity. | 1) một khoảng thời gian dành cho công việc nào đó 2) một phiên họp của hội đồng, toà án, hay cơ quan pháp luật 3) trong máy tính 4) trong máy tính. Trong trình phục vụ hay giao thức nói chung. Phiên chạy cũng có 
+setting#noun | A setting is an option on a machine that can be changed and kept for a long time. | 1) phương cách hoặc các nơi mà các vật được đặt; thiết định 2) các mảnh kim loại để giữ và gắn kết các đá quý tạo đồ trang sức; bệ nhẫn, đài nh
+settle#verb | If you settle a fight, argument, case, etc., you find an answer that stops it. | 1) giải quyết, ổn định tư tưởng, dàn xếp, hoà giải 2) ngồi đậu 3) để, bố trí 4) làm ăn, sinh sống; ổn định cuộc sống, an cư lạc nghiệp, định cư 5) lắng xuống, đi vào nền nếp 6) chiếm làm thuộc địa 7) để lắng, làm lắng xuống, làm chìm xuống; lắng xuống, lún xuống, chìm xuống 8) kết thúc (công việc), thanh toán, trả dứt nợ 9) nguội dần, dịu dần
+settlement#noun | A settlement is a small, new colony; a new place for people to live. | 1) sự giải quyết, sự dàn xếp, sự hoà giải 2) sự thanh toán 3) sự đến ở, sự định cư, sự an cư lạc nghiệp; khu định cư, khu đất mới có người đến 4) sự chiếm làm thuộc địa; thuộc địa 5) sự chuyển gia tài 6) sự làm lắng xuống; sự lắng xuống, sự lún xuống (mặt nhà, tường, đất) 7) nhóm người chủ trương cải cách xã hội ba cùng với công nhân
+settler#noun | A settler is someone who settles in a new location. | 1) người giải quyết (vấn đề) 2) người thực dân, người đến lập nghiệp ở thuộc địa 3) đòn quyết định, lý lẽ quyết định, trận đánh ngã ngũ 4) bề lắng
+severe#adjective | Something that is severe is very bad. | 1) khắt khe, gay gắt (trong thái độ, cách cư xử) 2) rất xấu, rất mãnh liệt, rất gay go, khốc liệt, dữ dội 3) đòi hỏi kỹ năng, đòi hỏi khả năng rất cao, đòi hỏi tính kiên nhẫn 4) giản dị, mộc mạc; không trang điểm (về kiểu cách, dung nhan, cách trang phục)
+sex#noun | Sex is an act done by a male and a female (in this case there is sometimes an intent to make babies) or with just two men or women | 1) giới tính 2) giới đàn ông, giới phụ nữ 3) vấn đề sinh lý, vấn đề dục tính 4) sự giao cấu 5) thuộc giới tính; có tính chất giới tính
+shadow#verb | If you shadow someone, you follow them closely without their knowing it. | 1) che, che bóng 2) làm tối sầm, làm sa sầm 3) đánh bóng (bức tranh) 4) báo điểm trước, làm mờ hiện ra 5) theo dõi, dò
+shake#verb | To shake is to move from side to side many times quickly. | 1) rung, lắc, làm rung, lúc lắc, lung lay, lay động; giũ 2) rung; (nhạc) ngân 3) làm náo động; làm sửng sốt, làm bàng hoàng 4) làm lung lay, làm lay chuyển 5) làm mất bình tĩnh 6) (từ lóng) giũ sạch, tống khứ được (ai, cái gì)
+shame#noun | Someone feels shame when they know they did something wrong. | 1) sự thẹn, sự ngượng; sự hổ thẹn, sự tủi thẹn 2) điều xấu hổ, mối nhục
+shameful#adjective | If something is shameful, it causes shame or disgrace. | 1) làm hổ thẹn, làm ngượng ngùng, làm xấu hổ
+shape#verb | When you shape something, you change its shape. | 1) nặn, đẽo, gọt, tạo thành hình 2) uốn nắn 3) đặt ra, thảo ra (kế hoạch) 4) định đường, định hướng 5) hình thành, thành hình 6) có triển vọng
+sharp#adjective | Having a cutting edge; not dull. | 1) sắc, nhọn, bén 2) rõ ràng, rõ rệt, sắc nét 3) thình lình, đột ngột 4) tinh, thính, thông minh 5) láu lỉnh, ma mãnh, bất chính 6) nhanh, mạnh 7) điếc, không kêu 8) thăng 9) diện, bảnh, đẹp; đẹp trai
+shave#verb | When you shave hair, you remove all of it with a sharp object such as a razor. | 1) cạo (râu, mặt) 2) bào sơ qua (gỗ); cắt sát (cỏ) 3) đi lướt sát (không chạm) 4) hút, suýt 5) cạo râu, cạo mặt 6) (thông tục) khó mặc cả, khó chơi (trong chuyện làm ăn)
+sheer#adjective | Sheer is total, complete, without anything to hold it back. | 1) chỉ là; đúng là; hoàn toàn, tuyệt đối 2) dốc đứng, thẳng đứng 3) mỏng dính hay mỏng tang, trông thấy da (vải)
+sheet#noun | A sheet is a flat cloth that you cover a bed with. | 1) khăn trải giường 2) lá, tấm, phiến, tờ 3) tờ báo 4) dải 5) vỉa 6) dây lèo (để điều chỉnh buồm) 7) buồm
+shelter#noun | A shelter is a place which can protect someone from the rain and sun. | 1) chỗ che, chỗ nương tựa, chỗ ẩn, chỗ núp, hầm 2) lầu, chòi 3) phòng, cabin (người lái)
+sheriff#noun | A sheriff is a law enforcement officer who serves as the chief law enforcement official for his county. | 1) quận trưởng 2) chánh án toà án quận (ở Ê-cốt) 3) cảnh sát trưởng quận (được bầu ra)
+shift#verb | If something shifts, it moves. | 1) đổi chỗ, dời chỗ, di chuyển; thay 2) trút bỏ, trút lên 3) dùng mưu mẹo, dùng mưu kế, xoay xở; xoay xở để kiếm sống 4) nó quanh co, nói lập lờ, nói nước đôi 5) sang (số) (ô tô) 6) thay quần áo
+shiny#adjective | If something is shiny it reflects light, or a makes light. | 1) sáng, bóng
+ship#verb | To move or transport. | 1) xếp (hàng) xuống tàu, cho (hành khách, thuỷ thủ) xuống tàu 2) gửi bằng tàu thuỷ, chở bằng tàu thuỷ 3) gửi bằng xe lửa, chở bằng xe lửa; gửi bằng máy bay, chở bằng máy bay 4) thuê (người) làm trên tàu thuỷ 5) gắn vào tàu, lắp vào thuyền 6) (thông tục) đuổi đi, tống khứ, tung ra (thị trường) 7) đi tàu, xuống tàu 8) làm việc trên tàu (thuỷ thủ)
+shiver#verb | If a person shivers, they shake when they are cold or frightened. | 1) run, rùng mình 2) đập vỡ, đánh vỡ; vỡ
+shocked#adjective | If you are feeling shocked, you feel surprised, startled, or confused. | 
+shocking#adjective | If something is shocking, it causes someone to feel shocked or startled. | 1) chướng, khó coi 2) làm căm phẫn, làm kinh tởm; làm sửng sốt
+shop#verb | If you shop for something, you look for it in a store because you want to buy it. | 1) đi mua hàng, đi chợ; (từ Mỹ, nghĩa Mỹ) đi khảo giá 2) bỏ tù, bắt giam 3) khai báo cho (đồng loã) bị tù
+shout#verb | If you shout, you speak very loudly. | 1) la hét, hò hét, reo hò 2) quát tháo, thét 3) khao, thết
+sickness#noun | Sickness is being sick. | 1) sự đau yếu; bệnh hoạn 2) bệnh 3) sự buồn nôn; sự nôn mửa
+sigh#noun | A sigh is when someone sighs. | 1) tiếng thở dài
+sign#verb | When someone signs a piece of paper, they write their signature on it. | 1) đánh dấu; (tôn giáo) làm dấu 2) ký tên, viết ký hiệu, viết dấu hiệu 3) ra hiệu, làm hiệu
+signal#noun | A picture, or a light, or a movement of a hand, or other thing that tells people to do something. | 1) dấu hiệu, tín hiệu; hiệu lệnh
+significance#noun | The significance of something is how important or large its effect or influence is. | 1) ý nghĩa 2) sự quan trọng, sự đáng chú ý
+signpost#noun | A signpost is a post that holds a sign that gives information on directions. | 1) biển chỉ đường 2) một cái gì đó như là một cái hướng dẫn hay cái gợi ý cho một vấn đề không rõ ràn
+silent#adjective | If something is silent, there is no sound. It is unheard. | 1) không nói, ít nói, làm thinh 2) yên lặng, yên tĩnh, tĩnh mịch, thanh vắng 3) câm, không nói
+silk#noun | A strong soft material that cloth is made of. A certain type of silk worms make it. | 1) tơ, chỉ tơ 2) tơ nhện 3) lụa 4) quần áo lụa 5) luật sư hoàng gia (Anh) 6) nước ngọc (độ óng ánh của ngọc) 7) (bằng) tơ
+similarly#adverb | You use, similarly to show that two ideas are partly the same. | 1) cũng như thế, cũng như vậy, tương tự
+single#noun | A single is a song that is sold or put out by itself (or with one other song), not on an album. | 
+sink#verb | If something sinks, it goes down, usually into water. | 1) chìm 2) hạ thấp, xuống thấp, cụt, mất dần, lắng xuống, lún xuống 3) hõm vào, hoắm vào (má…) 4) xuyên vào, ăn sâu vào, ngập sâu vào; thấm vào 5) chìm, chìm đắm 6) làm chìm, đánh đắm 7) hạ xuống, làm thấp xuống 8) để ngả xuống, để rủ xuống 9) đào, khoan, khắc
+skate#verb | To skate is to travel using roller skates, ice skates, or a skate board. | 1) trượt băng
+skeleton#noun | A skeleton is the bones that support the body of an animal or person. | 1) bộ xương 2) bộ khung, bộ gọng 3) nhân, lõi, khung; nòng cốt 4) dàn bài, sườn (bài) 5) người gầy da bọc xương
+ski#verb | When you ski, you travel through snow on skis | 1) trượt tuyết; đi xki
+skin#noun | The outer layer of an animal or human. | 1) da, bì 2) vỏ 3) da thú 4) bầu bằng da thú (để đựng nước, rượu…) 5) vỏ tàu
+skyscraper#noun | A skyscraper is a very tall building. | 1) nhà chọc trời (toà nhà hiện đại rất cao ở thành thị)
+sleep#noun | Sleep is the activity or time of resting quietly with eyes shut, usually in bed for many hours at night. | 1) giấc ngủ; sự ngủ 2) sự nghỉ ngơi, sự tĩnh dưỡng 3) sự chết
+slight#noun | A slight is when you are not polite to someone. | 1) sự coi thường, sự coi nhẹ, sự xem khinh
+slightly#adverb | A little; to a very small degree. | 1) mỏng mảnh, yếu ớt 2) qua, sơ, hơi
+slip#noun | A slip is a small mistake. | 1) sự trượt chân 2) điều lầm lỗi; sự lỡ (lời…), sự sơ suất 3) áo gối, áo choàng; váy trong, coocxê; tạp dề 4) dây xích chó 5) bến tàu; chỗ đóng tàu, chỗ sửa chữa tàu 6) miếng giấy nhỏ, mảnh gỗ nhỏ, thanh gỗ dẹt 7) cành ghép, mầm ghép; cành giâm 8) nước áo (đất sét lỏng để tráng ngoài đồ sứ, đồ đất trước khi nung) 9) cá bơn con
+slip#verb | When something slides, or moves a small distance while touching what it's on, we say it slips. | 1) thả 2) đẻ non (súc vật) 3) đút nhanh, đút gọn, đút lén, giúi nhanh, nhét nhanh, nhét gọn 4) thoát, tuột ra khỏi 5) trượt, tuột 6) trôi qua, chạy qua 7) lẻn, lủi, lẩn, lỏn 8) lỡ lầm, mắc lỗi (vì vô ý)
+slope#noun | A slope is one side of a hill. | 1) dốc, đường dốc, chỗ dốc; độ dốc 2) tư thế vác súng 3) hệ số góc
+slow#verb | If you slow someone or something, he, she, or it does not move as quickly as he, she, or it did before; you lower the speed of som | 1) làm chậm lại, làm trì hoãn 2) đi chậm lại, chạy chậm lại
+smell#verb | If you smell something, you use the nose to sense it. | 1) có mùi, tỏa (ra), bốc (lên) mùi xấu, mùi hôi, mùi khó chịu 2) có khứu giác, (có thể) ngửi, hít, đánh hơi; có năng lực, khả năng nhận ra hay nh
+smile#verb | To put one's mouth in a form which shows that one is happy; to have the sides of one's mouth higher than the middle. | 1) mỉm cười, cười tủm tỉm; cười
+smoker#noun | A smoker is a person who smokes tobacco regularly. | 1) người hút thuốc, người nghiện thuốc 2) smoking-car 3) smoking-concert
+sneeze#noun | A sneeze, is a sudden blowing of air out of your nose and mouth because of a feeling in your nose. | 1) sự hắt hơi 2) cái hắt hơi
+snowstorm#noun | A snowstorm is a time when there is a lot of wind and snow in the air. | 1) bão tuyết
+soap opera#noun | A soap opera is a type of television show with a lot of drama. | 
+soil#verb | To make dirty or ruin. | 1) làm bẩn, làm dơ, vấy bẩn 2) dễ bẩn 3) cho (súc vật) ăn cỏ tươi
+solid#adjective | If something is solid, it is hard and keeps its shape. | 1) rắn, đặc 2) vững chắc, rắn chắc, chắc nịch 3) chắc chắn, có cơ sở, có thể tin cậy được, thật sự 4) thuần nhất, thống nhất 5) khối, có ba chiều, lập thể 6) (từ lóng) rất tốt, cừ, chiến
+somehow#adverb | You use somehow to show that you do not know how something works. | 1) vì lý do này khác, không biết làm sao 2) bằng cách này cách khác
+sometimes#adverb | Things that happen sometimes only happen at certain times, or on certain occasions, but not every time. | 1) đôi khi, đôi lúc, lắm lúc, lúc thì
+soothe#verb | If you soothe a person, you relieve or calm them. | 1) làm dịu, làm nguội (tình cảm…), làm đỡ (đau) 2) vuốt ve, xoa dịu, dỗ dành
+sophomore#noun | A student in his or her second year in a college or university, or the second year in a four-year high school. | 1) học sinh năm thứ hai đại học
+sorrow#noun | Sorrow is sadness or unhappiness. | 1) nỗi đau đớn; sự buồn rầu, sự buồn phiền 2) sự kêu than, sự than van
+sort#noun | A sort is a kind or type. | 1) thứ, loại, hạng 2) kiểu, cách 3) bộ chữ
+soul#noun | A part of you that cannot be seen or touched. Souls are prominent in some religions and myths. | 1) linh hồn 2) tâm hồn, tâm trí 3) linh hồn, cột trụ 4) vĩ nhân 5) hồn, sức sống, sức truyền cảm 6) người, dân
+sour#adjective | A sour taste is like the taste of an acid. | 1) chua 2) chua, bị chua, lên men (bánh sữa) 3) ẩm, ướt (đất); ấm là lạnh (thời tiết) 4) hay cáu bắn, khó tính 5) chanh chua 6) tồi, kém
+southeast#noun | Southeast is a direction between south and east. | 
+southern#adjective | A southern place, accent, person, etc. is in, from, or about the south. | 
+southwest#noun | The direction in between south and west; southwest can be shortened to SW. | 1) phía tây nam 2) miền tây nam
+souvenir#noun | A souvenir is something that you buy or take from a place you visit, to remember the place. | 1) vật kỷ niệm
+sparkle#noun | A sparkle is a small spark. | 1) sự lấp lánh, sự lóng lánh; ánh lấp lánh 2) sự sắc sảo, sự linh lợi
+specialist#noun | A specialist is a person who is highly skilled in one type of activity or study. | 1) chuyên gia, chuyên viên, nhà chuyên khoa
+specialize#verb | If you specialize in something, you are an expert of a particular subject, skill or field. | 1) làm thành đặc trưng 2) thay đổi; hạn chế (ý kiến…) 3) chuyên hoá 4) trở thành chuyên hoá 5) chuyên môn hoá về, trở thành chuyên về (một việc gì)
+specialise#verb | If you specialise in something, you are an expert of a particular subject, skill or field. | 1) làm thành đặc trưng 2) thay đổi; hạn chế (ý kiến…) 3) chuyên hoá 4) trở thành chuyên hoá 5) chuyên môn hoá về, trở thành chuyên về (một việc gì)
+speed#verb | When you speed, you move or do something very fast. | 1) làm cho đi mau, tăng tốc độ; xúc tiến, đẩy mạnh 2) điều chỉnh tốc độ; làm cho đi theo một tốc độ nhất định 3) bắn mạnh 4) giúp (ai) thành công 5) đi nhanh, chạy nhanh 6) đi quá tốc độ quy định 7) thành công, phát đạt
+spelling#noun | The way letters are used to write a word; the way a word is spelled. | 1) sự viết vần, sự đánh vần; sự viết theo chính tả; chính tả
+spice#noun | Spice is something you put on food to make it taste better. | 1) gia vị 2) (Nghĩa bóng) Hương vị, thi vị 3) cái làm thêm đậm đà (câu chuyện…) 4) hơi hướng, vẻ; một chút, một ít
+spicy#adjective | A spicy food feels hot in your mouth because of chilies or similar spices. | 1) có bỏ gia vị 2) hóm hỉnh, dí dỏm; tục 3) bảnh bao, hào nhoáng
+spider#noun | A spider is an arthropod with eight legs that makes webs to catch its food. | 1) con nhện 2) cái kiềng 3) cái chảo ba chân 4) xe ngựa hai bánh
+spinach#noun | Spinach is a green vegetable with soft leaves that people often eat raw in salads or cooked in many dishes. | 1) rau bina, rau bó xôi, rau chân vịt
+spirit#noun | A spirit is a being that has no physical body, and cannot usually be seen or touched. | 1) tinh thần 2) tinh linh 3) linh hồn, tâm hồn 4) thần linh, thần thánh, quỷ thần 5) tinh thần; lòng can đảm; sự hăng hái, nhiệt tình; nghị lực; khí thế 6) tinh thần, thái độ tinh thần, điều kiện tinh thần 7) ảnh hưởng tinh thần; xu hướng tinh thần 8) tinh thần, nghĩa đúng 9) linh hồn, trụ cột
+spiritual#adjective | If something or someone is spiritual, it is of or about God; they are sacred. | 1) tinh thần 2) linh hồn, (thuộc) tâm hồn 3) thần thánh 4) tôn giáo 5) có đức tính cao cả, có trí tuệ khác thường (người)
+split#noun | A split between two groups is a strong disagreement. | 
+spoil#verb | If something spoils it becomes no good. This is often due to rotting. | 1) cướp phá, tước đoạt, cướp đoạt 2) làm hư, làm hỏng, làm hại 3) làm hư (một đứa trẻ) 4) chặt chân tay (ai); giết, khử 5) thối, ươn, thiu (quả, cá…) 6) mất hay, mất thú (câu chuyện đùa) 7) hăm hở, hậm hực muốn
+sponge#noun | A sponge is a soft thing with many holes that can keep much water in it. (One that grows in water, or one that is made by people a | 1) bọt biển 2) cao su xốp (để tắm…) 3) vật xốp và hút nước (như bọt biển); gạc 4) người uống rượu như uống nước lã 5) người ăn bám, người ăn chực
+sponsor#noun | A sponsor is someone who gives money to an event or to somebody to do an event, usually in exchange for advertising. | 1) cha đỡ đầu, mẹ đỡ đầu 2) người bảo đảm, người bảo lãnh
+stable#adjective | If something is stable, it is unlikely to move or change. | 1) vững vàng; ổn định 2) kiên định, kiên quyết 3) ổn định, bền
+standard#noun | A standard is a quality that is the minimum or usual. | 1) tiêu chuẩn, chuẩn, mẫu 2) cờ hiệu, cờ (đen & bóng) 3) cánh cờ (của hoa đậu…) 4) trình độ, mức 5) chất lượng trung bình 6) lớp học (ở các trường cấp hai); hạng, thứ (ở trường cấp một) 7) bản vị (vàng, bạc trong hệ thống tiền tệ) 8) chân, cột (đèn) 9) cây mọc đứng
+star#verb | If you star in something, you are on of the main performers, usually in an entertainment program. | 1) dán sao, trang trí bằng hình ngôi sao 2) đánh dấu sao (vào một bản danh sách…) 3) có (diễn viên…) đóng vai chính 4) đóng vai chính 5) trội hẳn, xuất sắc
+stare#verb | When someone is looking at you for a very long time, he is staring at you. | 1) nhìn chòng chọc, nhìn chằm chằm 2) rõ ràng, rành rành, lồ lộ ra 3) dựng ngược, dựng đứng (tóc…)
+status#noun | Your status is your level, role, or situation in a group or society. | 1) địa vị, thân phận, thân thế 2) quân hệ pháp lý (giữa người này với những người khác) 3) tình trạng
+stay#noun | A stay is a period of time when someone does not move from a location. | 1) dây néo (cột buồm…) 2) sự trở lại, sự lưu lại 3) sự đình lại, sự hoãn lại 4) sự ngăn cản, sự trở ngại 5) sự chịu đựng; khả năng chịu đựng; sự bền bỉ, sự dẻo dai 6) chỗ nương tựa, cái chống đỡ
+steady#adjective | Smooth, not bumpy. | 1) vững, vững chắc, vững vàng 2) đều đặn, đều đều 3) kiên định, không thay đổi 4) vững vàng, bình tĩnh, điềm tĩnh 5) đứng đắn, chính chắn
+steel#noun | A very strong metal made of iron and other substances mixed together. | 1) thép 2) que thép (để mài dao) 3) gươm, kiếm 4) giá cổ phần trong ngành thép
+stem#verb | If you stem soemthing, you remove the stem from it. | 1) tước cọng (lá thuốc lá) 2) làm cuống cho (hoa giả…) 3) phát sinh, bắt nguồn 4) xuất phát từ 5) đắp đập ngăn (một dòng sông) 6) ngăn cản, ngăn trở, chặn 7) đi ngược (dòng nước) 8) đánh lui, đẩy lui
+stick#verb | To attach. | 1) đâm, thọc, chọc 2) cắm, cài, đặt, để, đội 3) dán, dính 4) cắm (cọc) để đỡ cho cây 5) ngó, ló; ưỡn (ngựa), chìa (cằm), phình (bụng)… 6) xếp (chữ) 7) (thông tục) làm bối rối, làm cuống, làm lúng túng 8) (từ lóng) lừa bịp 9) (từ lóng) chịu đựng
+sticky#adjective | Able to join to things; hard to wash off. When you touch a sticky thing, some of it goes on your finger. People are able to use a  | 1) dính; sánh; bầy nhầy, nhớp nháp 2) khó tính, khó khăn (tính nết) 3) hết sức khó chịu, rất đau đớn 4) nóng và ẩm nồm (thời tiết)
+stir#verb | If you stir something, you move it in a circular movement. | 1) khuấy, quấy 2) làm lay động, làm chuyển động 3) cời (củi) 4) kích thích, khích động, khêu gợi, xúi gục 5) gây ra 6) có thể khuấy được 7) động đậy, nhúc nhích, cựa quậy
+storage#noun | Storage is the space for storing goods. | 1) sự xếp vào kho 2) kho; khu vực kho 3) thuế kho 4) sự tích luỹ 5) ổ chứa
+stormy#adjective | If it is stormy out, it is rainy and windy. | 1) mãnh liệt như bão tố 2) ào ạt, sôi nổi 3) sóng gió 4) báo bão
+strain#noun | A tune, melody or song. | 1) sự căng, sự căng thẳng; trạng thái căng, trạng thái căng thẳng 2) sức căng 3) giọng, điệu nói 4) giai điệu, nhạc điệu; đoạn nhạc, khúc nhạc 5) hứng 6) khuynh hướng, chiều hướng 7) dòng dõi (người); giống (súc vật)
+strangely#adverb | If something is done strangely, it is done in a strange manner. | 1) lạ lùng 2) kỳ lạ, kỳ quặc
+straw#noun | Straw is dried grasses, such as wheat, without the seeds. Animals sleep on it, and people make hats and mats out of it. | 1) rơm 2) nón rơm, mũ rơm 3) cọng rơm, ống rơm (để hút nước chanh, nước cam…) 4) vật không đáng kể, vật vô giá trị
+strawberry#noun | A strawberry is a red, triangle-shaped fruit. | 1) quả dâu tây 2) cây dâu tây
+stream#noun | A stream is a very small river or creek. | 1) dòng suối, dòng sông nhỏ 2) dòng, luồng 3) chiều nước chảy, dòng
+stream#verb | If something streams, it comes in a flow, usually in order and often not stopping. | 1) chảy như suối, chảy ròng ròng; chảy ra, trào ra, tuôn ra 2) phấp phới, phất phơ (cờ, tóc) 3) làm chảy ra như suối, làm chảy ròng ròng; làm chảy ra, làm trào ra, làm tuôn ra
+strengthen#verb | If something is strengthened, then it is made stronger; strength is added to it. | 1) làm cho mạnh; làm cho vững, làm cho kiên cố, củng cố 2) trở nên mạnh; trở nên vững chắc
+stress#noun | Stress is emotional pressure that makes you worry because things are not going well. | 1) sự căng thẳng 2) sự nhấn mạnh 3) trọng âm; âm nhấn 4) sự cố gắng, sự đòi hỏi bỏ nhiều sức lực 5) sự bắt buộc 6) ứng suất
+stressed#adjective | If someone is stressed, they are worried and tired. | 
+stressful#adjective | If something is stressful, it is causing mental or emotional stress. | 1) gây ra căng thẳng
+stretch#verb | To pull; to move one end of something as far as possible from the other end. | 1) kéo ra, căng ra, giăng ra, duỗi ra; nong ra 2) lợi dụng, lạm dụng; nói phóng đại, nói ngoa 3) treo cổ (ai) 4) trải ra, chạy dài ra 5) giãn ra, rộng ra; co giãn 6) nằm sóng soài 7) (từ lóng) bị treo cổ
+strike#verb | When you hit something, you strike it. | 1) đánh, đập 2) đánh, điểm 3) đúc 4) giật (cá, khi câu) 5) dò đúng, đào đúng (mạch dầu, mạch mỏ…) 6) đánh, tấn công 7) đập vào 8) làm cho phải chú ý, gây ấn tượng 9) thình lình làm cho; gây (sợ hãi, kinh ngạc…) thình lình
+strip#noun | A strip is a narrow, long piece of something. | 1) mảnh, dải 2) cột truyện tranh, cột tranh vui (trong tờ báo) 3) đường băng
+struggle#noun | A struggle is a fight, often long and hard, or needing a lot of effort. | 1) sự đấu tranh; cuộc đấu tranh, cuộc chiến đấu
+stubborn#adjective | Refusing to move or to change one's opinion; obstinate. | 1) bướng bỉnh, ương bướng, ngoan cố 2) ngoan cường 3) không lay chuyển được; không gò theo được
+studio#noun | A studio is a place where an artist makes art | 1) xưởng vẽ, xưởng điêu khắc… 2) xưởng phim 3) xtuđiô
+stumble#verb | If you stumble, you trip or fall. | 1) vấp, sẩy chân, trượt chân 2) nói vấp váp, nói lỡ 3) ngần ngại, lưỡng lự (trước một việc gì) 4) tình cờ gặp 5) lầm lỡ, sai lầm 6) làm cho vấp, làm cho sẩy chân, làm cho trượt chân
+stun#verb | When you stun something, you shock or scare someone and they can't react. | 1) làm choáng váng, làm bất tỉnh nhân sự 2) làm sửng sốt, làm kinh ngạc 3) làm điếc tai
+stupid#adjective | If something or someone is stupid, it shows a lack of clear thought. | 1) ngu dại, ngu đần, đần độn, ngớ ngẩn 2) ngẩn người ra, ngây ra, mụ đi 3) chán, buồn
+stylish#adjective | If a person is stylish, they have elegance or taste in manners or dress. | 1) bảnh bao, diện; hợp thời trang 2) kiểu cách
+submarine#noun | A submarine is a boat that can go underwater. | 1) tàu ngầm 2) cây mọc dưới biển; động vật sống dưới biển
+substantial#adjective | If something is substantial, it is not small. | 1) thật, có thật 2) có thực chất, thực tế 3) quan trọng, trọng yếu, có giá trị thực sự, lớn lao 4) chắc chắn, chắc nịch, vạm vỡ 5) giàu có, có tài sản, trường vốn, vững về mặt tài chính 6) bổ, có chất (món ăn)
+substitute#noun | A substitute is a person on standby for a sport team or school teacher. | 1) người thay thế, vật thay thế
+suddenly#adverb | If something happens suddenly, it happens very quickly when you don't expect it to happen. | 1) thình lình, đột nhiên, đột ngột, bỗng, chợt
+suffer#verb | When you suffer, you have pain or sadness, or otherwise feel very bad. | 1) chịu, bị 2) cho phép; dung thứ, chịu đựng 3) đau, đau đớn, đau khổ 4) chịu thiệt hại, chịu tổn thất 5) bị xử tử
+sufficient#adjective | If something is sufficient, it means there is enough or that it is good enough. | 1) đủ 2) có khả năng; có thẩm quyền
+summarize#verb | If you summarize something, you prepare a brief list of the main points discussed. | 1) tóm tắt, tổng kết
+summarise#verb | If you summarise something, you prepare a brief list of the main points discussed. | 1) tóm tắt, tổng kết
+sunbathe#verb | If you sunbathe, you relax under the sun at the beach, by the swimming pool, in the garden, etc. | 1) tắm nắng
+sunrise#noun | It is the part of the day when the sun appears on the eastern horizon. | 1) lúc mặt trời mọc, bình minh
+sunset#noun | It is the part of the day when the sun disappears on the western horizon. | 1) lúc mặt trời lặn 2) lúc xế chiều (của cuộc đời)
+superstition#noun | Superstition is a person's belief(s) in something which is not based on human reason or scientific knowledge, that events may be i | 1) sự mê tín
+supply#noun | A supply is an amount of something that you can use when you need it. | 1) sự cung cấp, sự tiếp tế 2) nguồn dự trữ, kho cung cấp; đồ dự trữ; hàng cung cấp 3) quân nhu 4) tiền trợ cấp (cho ai để sống); khoản chi phí hành chính (nghị viện)
+support#verb | To keep something up; to be a base for something. | 1) chống, đỡ 2) truyền sức mạnh, khuyến khích 3) chịu đựng, dung thứ 4) nuôi nấng, cấp dưỡng 5) ủng hộ 6) chứng minh, xác minh 7) đóng giỏi (một vai)
+supporter#noun | A supporter is someone that supports a cause or a movement, usually because the person believes in it. | 1) vật chống đỡ 2) người ủng hộ 3) hình con vật đứng (ở mỗi bên huy hiệu)
+supportive#adjective | A supportive person is one who supports and encourages you. | 1) đem lại sự giúp đỡ, khuyến khích; thông cảm
+suppose#verb | When you suppose something, you guess that it is true. | 1) giả sử, giả thiết, giả định 2) đòi hỏi, cần có (lý thuyết, kết quả…) 3) cho rằng, tin, nghĩ rằng 4) đề nghị
+surely#adverb | You use surely to suggest that you strongly hope or believe that what you say is correct. | 1) chắc chắn 2) rõ ràng, không ngờ gì nữa 3) nhất định rồi (trong câu trả lời)
+surface#noun | The surface of an object is the outside of the thing. | 1) mặt, mặt ngoài bề mặt 2) bề ngoài 3) ở mặt biển 4) mặt
+surgery#noun | Surgery is a way of removing, repairing or replacing a part of a body that involves incisions. | 1) khoa phẫu thuật 2) việc mổ xẻ; sự mổ xẻ 3) phòng mổ 4) phòng khám bệnh; giờ khám bệnh
+surprise#verb | To do something that another person didn't think you were going to do. | 1) làm ngạc nhiên, làm kinh ngạc 2) đột kích, đánh úp; chộp thình lình, chộp bắt (ai); bắt quả tang (ai) 3) bất thình lình đẩy (ai) đến chỗ
+surprisingly#adverb | In a very surprising way or to a very surprising level. | 1) làm ngạc nhiên, làm kinh ngạc; đáng sửng sốt
+surround#verb | When you surround something, you confine that object on all sides of it. | 1) bao quanh, vây quanh 2) bao vây (quân địch)
+surrounding#adjective | The surrounding area is the area that surrounds something. | 1) bao quanh, vây quanh 2) phụ cận
+survival#noun | Survival is the state of continuing to live. | 1) sự sống sót 2) người còn lại; vật sót lại (của một thời kỳ đã qua); tàn dư, tan tích
+survivor#noun | A survivor is a person who is alive after a tragedy or major accident. | 1) người sống sót
+suspect#noun | A suspect is a person or thing who you believe committed a crime or caused something. | 1) người khả nghi; người bị tình nghi, nghi can, nghi phạm
+swarm#noun | A swarm is a group of many insects, especially flying insects like bees, wasps or flies. | 1) đàn, đám, bầy 2) đàn ong chia tổ
+swear#verb | When you swear, you say a swear word. | 1) thề, thề nguyền, tuyên thệ 2) bắt thề 3) chửi, nguyền rủa
+sweat#noun | A salty water that is produced naturally by the body. | 1) mồ hôi 2) giọt nước đọng trên cửa kính, trên tường… 3) sự ra mồ hôi; sự làm đổ mồ hôi 4) công việc vất vả, việc khó nhọc 5) sự tập luyện (cho ngựa trước cuộc thi…) 6) sự lo ngại, sự lo lắng
+sweatshirt#noun | A sweatshirt is a loose shirt that is usually made of cotton. It is worn when exercising or as a casual apparel. | 
+swimmer#noun | A swimmer is someone who swims or has the ability to swim. | 1) người bơi; con vật bơi
+switch#noun | A switch is what you use to turn lights or other machines and equipment on and off. | 1) cành cây mềm; gậy mềm 2) mớ tóc độn, lọc tóc độn 3) cái ghi 4) cái ngắt, cái ngắt điện, cái chuyển mạch; cái đổi
+switch#verb | If you switch something, you change it to something else. | 1) đánh bằng gậy, quật bằng gậy 2) ve vẩy 3) xoay nhanh, quay 4) bẻ ghi chuyển (xe lửa) sang đường khác 5) chuyển (câu chuyện, ý nghĩ…) 6) cho (ngựa) dự thi với một tên khác 7) chuyển sang xướng một hoa khác
+symptom#noun | A symptom is a sign or indication of something, usually an illness. | 1) triệu chứng
+take#noun | A person's take is his view of something. | 1) sự cầm, sự nắm, sự lấy 2) chầu, mẻ (số lượng săn được, câu được, bắt được) 3) tiền thu (trong buổi hòa nhạc, diễn kịch) 4) cảnh quay (vào phim)
+takeaway#noun | Takeaway food is food that is meant to be eaten off the premises from which it was bought. | 
+takeoff#noun | The takeoff is when an airplane moves from the ground into the air. | 
+tale#noun | A tale is a type of story. | 1) truyện, truyện ngắn 2) chuyện bịa đặt, chuyện nói xấu 3) số lượng
+talented#adjective | If a person is talented, he or she has one or more talents. | 1) có tài
+talk#noun | A talk is a lecture or a speech. | 1) lời nói 2) cuộc chuyện trò, cuộc mạn đàm 3) bài nói chuyện 4) tin đồn, lời xì xào bàn tán 5) (chính trị) cuộc đàm phán, cuộc thương lượng
+talkative#adjective | If you are talkative, you like talking or you talk a lot. | 1) thích nói, hay nói; lắm điều, ba hoa; bép xép
+tank#noun | A tank is a large, strong container for gas or liquid. | 1) thùng, két, bể (chứa nước, dầu…) 2) xe tăng
+tape#verb | If you tape music, a speaker, a TV program, etc., you record it on tape or film. | 1) viền 2) buộc 3) đo bằng thước dây 4) đánh dấu; tính ra chỗ (đặt cái gì…) 5) đo, tính, xét, nắm
+taste#noun | Taste is the sense linked to the tongue, usually when eating food. The taste is how people can enjoy their food. | 1) vị 2) vị giác 3) sự nếm; sự nếm mùi, sự thưởng thức, sự trải qua, sự hưởng 4) một chút (đồ ăn) 5) sở thích, thị hiếu 6) khiếu thẩm mỹ
+taste#verb | The way something tastes is the sense you get when you put it in your mouth. | 1) nếm 2) nếm mùi, thưởng thức, hưởng 3) ăn uống ít, ăn uống qua loa, nhấm nháp 4) có vị 5) nếm mùi, biết mùi, hưởng, trải qua
+tasteless#adjective | If something is tasteless, it does not have any flavor; it is bland. | 1) vô vị, nhạt 2) không phân biệt được mùi vị 3) bất nhã, khiếm nhã 4) nhạt nhẽo, thiếu mỹ thuật 5) không nhã, không trang nhã 6) không có óc thẩm mỹ
+tax#noun | Money taken by a government. | 1) thuế, cước 2) gánh nặng; sự thử thách, sự đòi hỏi lớn
+teaching#noun | Something taught by an important person in religion or philosophy. | 1) sự dạy, sự giảng dạy; sự dạy bảo 2) nghề dạy học 3) lời dạy, bài học, điều giảng dạy; lời giáo huấn
+teammate#noun | A teammate is a person who is on the same team. | 
+teamwork#noun | Teamwork is when people work together to get a result. | 
+tear#verb | If you tear something you make a hole in it, or make it into two pieces, by pulling it apart. It is making a tear. | 1) xé, làm rách 2) làm toạc ra, cắt sâu, làm đứt sâu 3) kéo mạnh, giật 4) rách, xé
+technique#noun | A technique is a specialized and skillful way of doing something. | 1) kỹ xảo 2) phương pháp kỹ thuật, kỹ thuật
+telegram#noun | A telegram is a message sent through a telegraph. | 1) bức điện, bức điện tín
+temper#noun | If you have a temper, you often get mad quickly. | 1) tính tình, tình khí, tâm tính, tính 2) tâm trạng 3) sự tức giận, sự cáu kỉnh; cơn giận, cơn thịnh nộ 4) sự bình tĩnh 5) tính cứng (của thép…) 6) sự nhào trộn (vữa…)
+temporary#adjective | Something is temporary if it's only for a short time. | 1) tạm thời, nhất thời, lâm thời
+tend#verb | To tend to do something means inclined or likely to do something. | 1) trông nom, săn sóc, chăm sóc, chăm nom, giữ gìn 2) theo, theo hầu, hầu hạ, phục vụ 3) quay về, xoay về, hướng về, đi về 4) hướng tới, nhắm tới 5) có khuynh hướng
+tendency#noun | A tendency is an inclination of something to behave in a particular way or to go in a particular direction. | 1) xu hướng, khuynh hướng
+tense#noun | Tense is a grammatical system of verb forms that usually shows past, present, or future time. | 1) thời (của động từ)
+tension#noun | Hidden anger or fear. | 1) sự căng 2) trạng thái căng (của dây…); (nghĩa bóng) tình hình căng thẳng, sự căng thẳng 3) sức ép, áp lực (của hơi…) 4) điện áp 5) huyết áp
+tent#noun | A tent is similar to a house or building that is made of cloth or skins. | 1) lều, rạp, tăng 2) nút gạc 3) rượu vang đỏ Tây ban nha
+term#noun | A term is a word or group of words, usually one with a special meaning in a particular field or area. | 1) hạn, giới hạn, định hạn 2) thời hạn, kì hạn 3) định kì 4) phiên (toà), kì học, quý, khoá 5) điều kiện, điều khoản 6) giá, điều kiện 7) quan hệ, sự giao thiệp, sự giao hảo, sự đi lại 8) thuật ngữ 9) lời lẽ, ngôn ngữ
+terrified#adjective | Being terrified means being very scared. | 1) cảm thấy khiếp sợ, rất kinh hãi
+terrorist#noun | A terrorist is a person who uses terror and violence to get political change. | 1) người khủng bố, người dùng chính sách khủng bố
+thankful#adjective | If you are thankful for or about something, you want to say "thank you" because of it. | 1) biết ơn, cám ơn
+theory#noun | A theory is an idea that tries to explain an observation. | 1) thuyết, học thuyết 2) thuyết riêng 3) lý thuyết, lý luận, nguyên lý
+threat#noun | A threat is something or someone that might be bad or dangerous, or cause a problem. | 1) sự đe doạ 2) lời đe doạ, lời hăm doạ
+threatening#adjective | Threatening means something is bad or has threat. | 1) đe dọa
+thriller#noun | A thriller is an exciting book, play, or film, often about solving a crime. | 1) câu chuyện cảm động 2) câu chuyện giật gân, câu chuyện ly kỳ; truyện trinh thám
+throughout#preposition | In every part or area. | 1) từ đầu đến cuối, khắp, suốt
+thump#verb | If you thump something, you hit it, often with your closed hand. | 1) đấm, thụi, thoi 2) đánh, đập mạnh
+thunder#noun | Thunder is the sound made by lightning. | 1) sấm, sét 2) tiếng ầm vang như sấm 3) sự chỉ trích; sự đe doạ
+thunderous#adjective | If something or someone is thunderous, it is very loud, like thunder. | 1) dông tố 2) âm ấm, vang như sấm
+thus#adverb | as a result | 1) vậy, như vậy, như thế 2) vì vậy, vì thế, vậy thì 3) đến đó, đến như thế
+tick#verb | If something ticks, it is making clicking noises. | 1) kêu tích tắc (đồng hồ) 2) mua chịu; bán chịu cho (ai); mua chịu (hàng); bán chịu (hàng)
+tie#verb | If you tie something, you attach it using string or rope. | 1) buộc, cột, trói 2) thắt 3) liên kết, nối 4) ràng buộc, trói buộc, cột; giữ lại 5) đặt dấu nối 6) ngang điểm, ngang phiếu, hoà nhau 7) cột, buộc, cài
+tightly#adverb | If something is wrapped tightly, it is wrapped in a tight manner. | 1) chặt chẽ, sít sao ((nghĩa đen) & (nghĩa bóng))
+tin#noun | The kind of metal that cans are frequently made with. It is the chemical element Sn. | 1) thiếc: nguyên tố hóa học trong bảng tuần hoàn nguyên tố có ký hiệu Sn và số hiệu 2) hộp, một thứ kim loại có thực phẩm trong đó
+tiny#adjective | Something that is tiny is very small. | 1) nhỏ xíu, tí hon, bé tí
+tire#verb | To become tired. | 1) làm mệt mỏi, làm mệt nhọc 2) làm chán 3) mệt, mệt mỏi 4) trang điểm, trang sức
+tissue#noun | A piece of tissue is a sheet of paper that can absorb very well. | 1) vải mỏng 2) mớ, tràng, dây (chuyện nói láo, chuyện vô lý…) 3) giấy lụa, khăn giấy; đồng nghĩa với tissue-paper 4) mô
+tongue#noun | The part of the body that tastes food. It is pink or red and is inside the mouth. | 1) cái lưỡi 2) cách ăn nói, miệng lưỡi 3) tiếng, ngôn ngữ 4) vật hình lưỡi; kim (của cái cân); ngọn (lửa); doi (đất); ghi (xe lửa); lưỡi gà (
+toothpaste#noun | Toothpaste is a paste that is used with a toothbrush to clean the teeth. | 1) thuốc đánh răng, kem đánh răng
+tornado#noun | A strong wind that moves in a circle with a cloud shaped like a funnel. | 1) vòi rồng, bão táp 2) cuộc biến loạn, cơn bão táp
+toss#verb | When you toss something, you throw the object to another person. | 1) quẳng lên, ném lên, tung 2) hất; làm tròng trành 3) chơi sấp ngửa 4) lúc lắc, tròng trành 5) lật đi lật lại; trở mình trằn trọc 6) vỗ bập bềnh (sóng) 7) tung bóng lên (quần vợt)
+total#adjective | If something is total, it is complete; it is finished. | 1) tổng cộng, toàn bộ 2) hoàn toàn
+total#noun | A total is the final amount of something. It is a term used in math. | 1) tổng số, toàn bộ
+totally#adverb | If something is totally true, it is 100% true. | 1) hoàn toàn
+touch#verb | If you touch something, you feel it with your hand. | 1) chạm, đụng, sờ, mó 2) đạt tới, đến 3) gần, kề, sát bên, liền 4) đả động đến, nói đến, đề cập đến, nói chạm đến 5) gõ nhẹ, đánh nhẹ chuông, gảy đàn; bấm phím đàn 6) đụng vào, dính vào, mó vào, vầy vào, vọc vào 7) có liên quan, có quan hệ với, dính dáng, dính líu 8) đụng đến, ăn, uống, dùng đến 9) làm cảm động, làm mủi lòng, gợi mối thương tâm, làm xúc động
+tour#verb | If you tour a place, you go around it to look at it, often with a guide. | 1) đi, đi du lịch
+tourism#noun | Tourism is the commercial organization and operation of visits to tourist destinations. | 1) sự du lịch 2) thú du lịch
+tournament#noun | A tournament is a series of games until a winner is decided. | 1) cuộc đấu 2) cuộc đấu thương trên ngựa ((như) tourney)
+trace#noun | A trace of something is a very small amount, almost too small to find. | 1) dây kéo (buộc vào ngựa để kéo xe) 2) dấu, vết, vết tích 3) một chút, chút ít
+tracksuit#noun | A tracksuit is something that people wear. It has two parts: trousers and a jacket usually with front zipper. It was originally in | 
+tragedy#noun | A tragedy is a disaster that usually involves someone getting injured or dying and can affect the lives of many others. | 1) bi kịch 2) tấn bi kịch, tấn thảm kịch
+tragic#adjective | When an event is tragic, it is causing a lot of pain and suffering for those involved in that event. We would call such event a tr | 1) bi kịch 2) bi thảm, thảm thương
+trail#noun | A trail is a way to get to a place, usually made of dirt and used by hikers or horse riders. | 1) vạch, vệt dài 2) vết, dấu vết 3) đường, đường mòn 4) đuôi, vệt 5) vết chân, đường đi
+transfer#verb | If you transfer (something), you move (it) to a different place. | 1) dời, chuyển, dọn 2) nhượng, nhường, chuyển cho 3) đồ lại, in lại 4) thuyên chuyển (nhân viên…) 5) chuyển xe, đổi xe (để tiếp tục đi trên tuyến đường khác)
+transform#verb | When you transform something, you change it into a different thing totally. | 1) thay đổi, biến đổi 2) làm biến chất, làm biến tính
+translate#verb | If you translate something from one language to another, you change the words and sentences into the other language. | 1) dịch, phiên dịch 2) chuyển sang, biến thành 3) giải thích, coi là 4) thuyên chuyển (một vị giám mục) sang địa phận khác 5) truyền lại, truyền đạt lại (bức điện) 6) (kỹ thuật) cho tịnh tiến
+transport#noun | Transport refers to how things are moved, or a system of transportation. | 1) sự chuyên chở, sự vận tải 2) phương tiện giao thông, phương tiện đi lại, phương tiện vận chuyển 3) tàu chở quân 4) sự cảm kích mạnh mẽ; mối xúc cảm mãnh liệt 5) người bị đày, người bị tội phát vãng
+transportation#noun | Transportation is the system or vehicles used to move people or things from one place to another. | 1) sự chuyên chở, sự vận tải 2) phương tiện giao thông 3) sự đưa đi đày, sự đày ải; tội đày 4) phiếu vận tải, vé (tàu, xe)
+treat#noun | A treat is something nice that you don't get often. | 1) sự đãi, sự thết đãi 2) tiệc, buổi chiêu đãi 3) điều vui thích, điều thú vị, điều khoan khoái 4) cuộc vui ngoài trời (cho thiếu nhi ở trường học)
+treatment#noun | A treatment is an action, usually by a doctor, to make somebody healthy. | 1) sự đối xử, sự đối đãi, sự cư xử (với người nào) 2) sự điều trị; phép trị bệnh 3) sự xử lý 4) sự luận bàn, sự nghiên cứu; sự giải quyết (một vấn đề)
+tremble#verb | To tremble is to vibrate a little bit. | 1) run 2) rung 3) rung sợ, lo sợ
+trend#noun | A trend is a general movement or change in one direction. | 1) phương hướng 2) khuynh hướng, xu hướng, chiều hướng
+trigger#noun | A trigger is the part of a gun that you push with one finger when you want to make the gun shoot. | 1) cò súng 2) nút bấm (máy ảnh…)
+trim#noun | Trims are additional decorations that are usually placed along edges of something. | 1) sự ngăn nắp, sự gọn gàng 2) trạng thái sẵn sàng 3) y phục, cách ăn mặc 4) sự xoay (buồm) theo đúng hướng gió
+trouble#verb | To bother or annoy. | 1) làm đục 2) làm phiền, quấy rầy 3) làm cho lo lắng, làm phiền muộn, làm băn khoăn 4) làm cho khổ sở, làm cho đau đớn 5) lo nghĩ, lo lắng, băn khoăn, bận tâm
+trumpet#noun | A trumpet is a metal instrument that makes noise when you blow into it. The person playing the trumpet can press different buttons | 1) kèn trompet 2) tiếng kèn trompet 3) người thổi trompet (ở ban nhạc) 4) ear-trumpet
+trustworthy#adjective | If a person is trustworthy, they can be trusted. | 1) đáng tin cậy
+turbulence#noun | Turbulence is a violent or unsteady movement of gases and liquids. | 1) sự hỗn loạn; sự bất an, sự náo động 2) sự nhiễu loạn, sự chuyển động dữ dội, sự chuyển động không đều (của không khí, n
+turtle#noun | A turtle is an aquatic reptile. A turtle has horny toothless jaws, and a bony shell. | 1) turtle-dove 2) rùa ((thường) chỉ rùa biển) 3) thịt rùa
+twin#noun | Twins are two people who were born at the same time from the same mother. | 1) trẻ sinh đôi
+twist#verb | If you twist something, you turn one part of it in one direction and another part in the other direction at the same time. | 1) xoắn, vặn, xe, bện, kết 2) nhăn, làm méo 3) làm trẹo, làm cho sái 4) đánh xoáy (nghĩa bóng) 5) bóp méo, làm sai đi, xuyên tạc 6) lách, len lỏi, đi vòng vèo 7) xoắn lại, cuộn lại 8) quằn quại, oằn oại, vặn vẹo mình 9) trật, sái
+type#verb | If you type something, you write it using a keyboard. | 1) đánh máy
+typical#adjective | If something is typical, it is normal, and not special. It's what you would expect. | 1) tiêu biểu, điển hình ((cũng) typic) 2) đặc thù, đặc trưng
+typically#adverb | If something typically happens, it happens in a common or expected manner. | 1) điển hình, tiêu biểu 2) đặc thù, đặc trưng
+unable#adjective | When sosmeone or something is unable to do something, it cannot be done; it is not able to do it. | 1) không có năng lực, không có khả năng, bất tài 2) không có thẩm quyền
+unafraid#adjective | If you are unafraid of something, then you do not fear or are not afraid of it. | 1) không sợ hãi
+unbelievable#adjective | If something is unbelievable, it cannot be believed; it is not believable. | 1) không thể tin được, khó tin (sự việc)
+uncertainty#noun | Uncertainty is a state where there is a lack of certainty. | 1) sự không chắc chắn 2) điều không chắc chắn; điều không rõ; điều không xác thực 3) tính dễ đổi, tính dễ biến 4) sự bất định
+unclear#adjective | If something is unclear, then it is not clear or isn't easy to understand. | 1) không trong, đục 2) không rõ, không sáng 3) không rõ ràng, không minh bạch, không phân minh
+uncontrollable#adjective | If something is uncontrollable, it cannot be controlled or contained. | 1) không kiểm soát được, không kiểm tra được 2) không ngăn được, không nén được 3) khó dạy, bất trị (trẻ con)
+undergo#verb | If you undergo something, it happens to you; often it is not nice. | 1) chịu, bị, trải qua
+underneath#preposition | If x is underneath y, x is right under, below, or covered by y. | 
+underpants#noun | Underpants are clothes which you wear under your trousers or skirt. | 1) quần đùi, quần lót (quần ngắn của đàn ông, con trai)
+undo#verb | If you undo an action, you reverse it. | 1) làm ngược lại hiệu ứng của một hành động 2) cởi trói, mở
+undress#verb | If you undress, you remove your clothing. | 1) cởi quần áo 2) bỏ băng, tháo băng
+unemployment#noun | Unemployment is the state of having no job. | 1) sự thất nghiệp; nạn thấp nghiệp 2) khối lượng công việc chưa làm
+unfairly#adverb | If something is done unfairly, it is done in a way that is not fair. | 1) không đúng, không công bằng, bất công 2) gian lận, không ngay thẳng; không theo các luật lệ bình thường, không theo các n
+unfit#adjective | If someone or something is unfit for a role or purpose, they do not have the correct requirements for it. | 1) không dùng được; làm cho không thích hợp; không đủ năng lực, thiếu khả năng, thi 2) (quân sự) không đủ sức khoẻ
+unfold#verb | If you unfold something, you make it flat. | 1) mở ra, trải ra 2) bày tỏ, để lộ, bộc lộ 3) lộ ra, bày ra; mở ra (nụ hoa)
+unfortunate#adjective | When something (usually an event) is unfortunate, it is not good and is a misfortune. It is considered to be unlucky that such a t | 1) không may, rủi ro, bất hạnh 2) đáng buồn, đáng tiếc, bất như ý; tai hại
+unfriendly#adjective | When someone is unfriendly, the person is not friendly and is mean. | 1) không thân mật, không thân thiện 2) cừu địch 3) bất lợi, không thuận lợi
+unheard#adjective | If something that someone said is unheard, it is not heard. | 1) không nghe thấy, không ai nghe 2) không nghe phát biểu ý kiến
+uninteresting#adjective | The opposite of interesting. | 1) không hay, không thú vị; không đáng chú ý
+union#noun | A union is when many things are joined together. | 1) sự hợp nhất, sự kết hợp, sự liên kết; liên minh, liên hiệp 2) sự nhất trí, sự cộng đồng, sự đoàn kết, sự hoà hợp 3) hiệp hội, liên hiệp; đồng minh; liên bang 4) hợp 5) phép hợp 6) sự kết hôn, hôn nhân 7) nhà tế bần 8) câu lạc bộ và hội tranh luận (ở một vài trường đại học); trụ sở của hội tranh lu 9) thùng (để) lắng bia
+unique#adjective | If something is unique, it is one of a kind; it is unmatched. | 1) độc nhất 2) chỉ có một, duy nhất, đơn nhất, vô song 3) kỳ cục, lạ đời, dị thường
+unite#verb | If two or more things unite, they come together to form a bigger group. | 1) nối, hợp làm một, hợp nhất, kết lại 2) liên kết, liên hiệp, đoàn kết 3) kết thân, kết hôn 4) hoà hợp
+universe#noun | The universe is the whole space we live in and everything it contains: our Milky Way and billions of other galaxies that are not a | 1) vũ trụ, vạn vật; thế giới, thiên hạ, thế gian
+unlikely#adjective | If something is unlikely, then it probably will not happen. | 1) không chắc, không chắc có thực 2) không nghĩ đến 3) không có hứa hẹn
+unlucky#adjective | An unlucky person is someone who has bad luck. | 1) không may, xúi, rủi, đen đủi 2) khổ sở, khốn khổ 3) không tốt, không hay, gở 4) không đúng lúc
+unpack#verb | To unpack something means to remove items from a package or container, usually referring to a bag or a luggage. | 1) mở (gói, va li…) tháo (kiện hàng)
+untidy#adjective | If a place is untidy, it is not organized properly. | 
+unwanted#adjective | If something is unwanted, it is not wanted | 1) không ai cần đến, không ai mong muốn 2) thừa, vô ích
+update#verb | If you update something, you add changes to make it newer times or new ideas. | 1) làm cho cập nhật, hiện đại hoá 2) cho ai thông tin mới nhất (về cái gì)
+upload#verb | If you upload something, you transfer it from the computer you are using to a remote computer with an internet connection. | 1) tải lên
+upper#adjective | The upper thing is the one that is in a higher position. | 1) trên, cao, thượng 2) muộn 3) mặc ngoài, khoác ngoài (áo)
+urge#noun | An urge is a want to do something. | 1) sự thúc đẩy, sự thôi thúc 2) sự thèm
+useless#adjective | If something is useless, it has no use. | 1) vô ích, vô dụng; không dùng được 2) không khoẻ; không phấn khởi; vứt đi
+vain#adjective | If you are vain you think about yourself a lot, specially how you look. | 1) vô hiệu, không có kết quả, vô ích 2) hão, hão huyền 3) rỗng, rỗng tuếch 4) phù phiếm 5) tự phụ, tự đắc
+valuable#adjective | If something is valuable it has great value. That is, it would cost a large amount of money. | 1) có giá trị lớn, quý giá 2) có thể đánh giá được, có thể định giá được
+van#noun | A van is a long vehicle (like a car) with four wheels and an engine (or motor). | 1) tiền đội, quân tiên phong 2) những người đi tiên phong, những người lãnh đạo (một phong trào); địa vị hàng đầ 3) xe hành lý, xe tải 4) toa hành lý, toa hàng ((cũng) luggage van) 5) máy quạt thóc 6) (thơ ca) cánh chim
+variety#noun | A variety of things is a group of things that are not all the same. | 1) trạng thái khác nhau, trạng thái muôn màu muôn vẻ; tính chất bất đồng 2) nhiều thứ, mớ, vài 3) thứ 4) variety_show
+various#adjective | Various ways, types, kinds, etc. are many different ones. | 1) khác nhau; nhiều thứ khác nhau
+vary#verb | If something varies, it is not always the same. | 1) làm cho khác nhau, thay đổi, biến đổi 2) thay đổi, biến đổi, đổi khác 3) khác nhau với, khác với 4) bất đồng 5) (vật lý) biến thiên 6) biến tấu
+vast#adjective | If something is vast, it is very, very big. | 1) rộng lớn, mênh mông, bao la; to lớn ((nghĩa đen) & (nghĩa bóng))
+vegetarian#adjective | Something that is vegetarian relates to having no meat or has no meat in it. | 1) ăn chay; chay
+vehicle#noun | A vehicle is something that moves people or things from one place to another, for example: cars, planes, boats, etc. | 1) xe, xe cộ 2) phương tiện giao thông và vận tải (nói chung) 3) vật truyền, phương tiện truyền bá 4) tá dược lỏng
+vessel#noun | A vessel is a pot or container. | 1) bình, chậu, lọ, thùng 2) thuyền lớn, tàu thuỷ 3) (thực vật học) ống, mạch
+vet#noun | A veterinarian. | 1) (viết tắt) của veteran 2) thầy thuốc thú y
+via#preposition | You use via to mean the path that something takes when it goes somewhere (the places it goes through before it gets there). | 1) qua, theo đường
+victim#noun | A victim is the person hurt in a crime. | 1) vật bị hy sinh, người bị chết vì, nạn nhân 2) người bị lừa 3) vật tế
+victory#noun | A victory is the act or result of winning. | 1) sự chiến thắng, sự thắng cuộc; thắng lợi 2) sự khắc phục được, sự chế ngự được
+view#verb | To think of in a certain way; consider. | 1) thấy, nhìn, xem, quan sát 2) nhìn, xét, nghĩ về
+viewpoint#noun | Your viewpoint is your idea of what the world is like. | 1) chỗ đứng nhìn tốt, chỗ dễ nhìn 2) quan điểm, điểm nhìn
+violence#noun | Violence is an action done to hurt somebody or something. | 1) sự dữ dội, sự mãnh liệt; tính hung dữ 2) tính chất quá khích 3) bạo lực, sự cưỡng bức
+violently#adverb | If something happens violently, it happens in a very strong or vigorous manner. | 1) mãnh liệt, dữ, kịch liệt
+virus#noun | A virus is a very small thing that can make people sick by getting into a living cell to copy itself. | 1) virut 2) mối độc hại, mầm độc 3) ác ý; tính độc địa
+visible#adjective | If something is visible, it can be seen. | 1) thấy được, có thể trông thấy được 2) rõ ràng, rõ rệt 3) sẵn sàng tiếp khách
+vision#noun | Vision is being able to see with your eyes. | 1) sự nhìn; sức nhìn, tầm nhìn 2) điều mơ thấy, cảnh mộng 3) sự hiện hình yêu ma; bóng ma 4) ảo tưởng, ảo ảnh, ảo cảnh, ảo mộng 5) sức tưởng tượng; sự sắc bén khôn ngoan về chính trị 6) nguyện cảnh, hình ảnh muốn thấy trong tương lai
+visual#adjective | Visual things are those related to sight and seeing. | 1) (Thuộc) sự nhìn, (thuộc) thị giác 2) trực quan
+vivid#adjective | When something is vivid, it is very bright or deep in color. | 1) chói lọi, sặc sỡ (màu sắc, ánh sáng) 2) đầy sức sống (người) 3) sinh động, mạnh mẽ, sâu sắc
+volcano#noun | A volcano is a mountain that has a magma chamber inside of it that erupts from time to time with lava and other gases. | 1) núi lửa
+volume#noun | The volume of sound or music is how loud it is. | 1) quyển, tập 2) khối 3) dung tích, thể tích 4) âm lượng 5) làn, đám, cuộn (khói, mây…)
+volunteer#verb | To do something voluntarily--to do it without being offered something in exchange | 1) tình nguyện, tự nguyện xung phong (nhận làm việc gì) 2) xung phong tòng quân, tình nguyện tòng quân 3) xung phong làm; tự động đưa ra
+vote#verb | If you vote, you show your support for choosing a person or idea by raising your hand, marking a piece of paper, etc. | 1) bỏ phiếu, bầu cử 2) bỏ phiếu thông qua 3) đồng thanh tuyên bố 4) đề nghị
+voyage#noun | A voyage is a trip involving significant travel; a long trip. | 1) cuộc du lịch xa bằng đường biển
+wagon#noun | A wagon is a cart with four wheels. | 1) xe ngựa, xe bò (chở hàng) 2) toa trần (chở hàng) 3) xe goòng 4) xe trẻ con 5) (từ lóng) máy bay
+wake#verb | If you wake up, you stop sleeping. | 1) thức giấc, thức dậy, tỉnh dậy 2) đánh thức 3) làm hồi tỉnh lại, làm sống lại 4) làm náo động (nơi nào); phá (sự yên tĩnh) 5) làm dội lại (tiếng vang) 6) khêu gợi, gợi lại (một kỷ niệm) 7) thức canh (người chết)
+wardrobe#noun | A wardrobe is a cabinet that is used to keep clothes. | 1) tủ quần áo 2) quần áo
+warm#verb | If you warm something, you increase the temperature. | 
+warmly#adverb | If you do something warmly you do it in a kindhearted way. | 1) một cách ấm áp
+warmth#noun | If something has warmth, then it is warm or has heat. | 1) hơi nóng (lửa, mặt trời), nhiệt; sự ấm áp 2) nhiệt tình, tính sôi nổi 3) sự niềm nở, sự nồng hậu 4) tính nóng nảy
+warn#verb | If you warn someone about something, is to make them aware of a danger approaching. | 1) báo cho biết 2) cảnh cáo, răn
+warning#noun | Something that tells someone that there is danger. | 1) sự báo trước; lời báo trước; dấu hiệu báo trước 2) lời cảnh cáo, lời răn 3) sự báo cho thôi việc; sự báo nghỉ việc
+warrior#noun | A person whose job is to fight and kill enemies of their people or country. Often this is used for someone from a long time ago, o | 1) quân nhân, chiến sĩ; (thơ ca) chính phủ
+washbowl#noun | A washbowl is a large bowl fixed to a wall used for washing your hands and face. | 
+waste#noun | Things that are not useful; things that people want to take out of their house. | 1) sa mạc; vùng hoang vu, đất hoang 2) rác rưởi; thức ăn thừa 3) vật thải ra, vật vô giá trị không dùng nữa 4) sự phung phí, sự lãng phí; sự hao phí
+waste#verb | To use something for no reason, or for bad reasons or only little reasons, and after it is used no one can use it again. | 1) lãng phí 2) bỏ qua, để lỡ 3) bỏ hoang (đất đai) 4) tàn phá 5) làm hao mòn dần 6) làm hư hỏng, làm mất phẩm chất (của vật gì) 7) lãng phí, uổng phí 8) hao mòn 9) trôi qua (ngày, tháng…)
+wasteful#adjective | Something that is wasteful is something that is a waste of good resources, time, or opportunities. | 1) lãng phí, hoang phí, tốn phí
+waterfall#noun | A waterfall is a part of a river where water falls down. | 1) thác nước
+wave#verb | To move from side to side again and again. | 1) gợn sóng, quăn thành làn sóng 2) phấp phới, phấp phới bay 3) vẫy tay ra hiệu 4) phất, vung 5) uốn (tóc) thành làn sóng
+wax#noun | Wax is a solid material made of animal fat. | 1) sáp ong ((cũng) beeswax) 2) chất sáp 3) (thông tục) đĩa hát 4) cơn giận
+wax#verb | If you wax something, you put wax on it, for example, a car. | 1) đánh sáp, đánh bóng bằng sáp, bôi sáp, vuốt sáp 2) tròn dần (trăng) 3) trở nên
+weakness#noun | Weakness is the condition of being weak. | 1) tính chất yếu, tính yếu đuối, tính yếu ớt; sự ốm yếu 2) tính nhu nhược, tính mềm yếu (tính tình) 3) tính chất non kém (trí nhớ, trình độ) 4) điểm yếu, nhược điểm 5) tính ưa chuộng, tính thích, tính nghiện
+weapon#noun | A weapon is a tool that you use in a fight, such as a knife, a gun, or a bomb. | 1) vũ khí ((nghĩa đen) & (nghĩa bóng))
+weird#adjective | Very strange or unusual. Very different from others of its kind or what is expected. Something that is weird is not at all normal. | 1) số phận, (thuộc) số mệnh 2) siêu tự nhiên, phi thường 3) kỳ quặc, kỳ dị, khó hiểu
+welcome#adjective | When someone is welcome, their arrival makes people happy. | 1) được tiếp đi ân cần, được hoan nghênh 2) hay, dễ chịu, thú vị
+wetland#noun | A wetland is a lowland area that is covered mostly with water. | 1) đất ngập nước 2) khu vực đầm lầy
+whatever#pronoun | You use whatever when it doesn't matter which thing. | 
+whether#conjunction | Whether is used to report questions and things that are unknown. | 1) có… không, có… chăng, không biết có… không
+while#noun | A while is a short time. | 1) lúc, chốc, lát
+whisper#noun | A whisper is an act of talking to someone very quietly. | 1) tiếng nói thầm, tiếng xì xào (của lá…); tiếng vi vu xào xạc (của gió…) 2) tin đồn kín, tiếng đồn kín; lời xì xào bàn tán nhỏ to 3) lời nhận xét rỉ tai 4) lời gợi ý bí mật
+whistle#noun | A whistle is a sound like music. A person makes a whistling sound by blowing air when the person's mouth is in a little circle. | 1) sự huýt sáo; sự huýt còi; sự thổi còi; tiếng huýt gió; tiếng còi 2) tiếng hót (chim); tiếng rít (gió); tiếng réo (đạn) 3) tiếng còi hiệu 4) cái còi 5) cổ, cuống họng
+whole#noun | The whole of something means the entire part of it. | 1) toàn bộ, tất cả, toàn thể 2) tổng
+wildly#adverb | If something is wildly popular, different, optimistic, etc, it is extremely so. | 1) cực kỳ, dã man, kinh khủng (chỉ một mức độ rất lớn)
+wing#noun | A wing is the long flat part of a bird, insect or other flying thing. It is used to fly. | 1) cánh (chim, sâu bọ; quả, hạt) 2) sự bay, sự cất cánh; sự bay bổng 3) cánh, chái (nhà) 4) cánh (máy bay, quạt) 5) mạn (tàu) 6) cánh gà 7) cánh 8) phi đội (không quân Anh); phù hiệu phi công 9) biên
+wire#noun | A wire is a long, thin metal thing, mostly for the purpose of making a connection from electric power to a machine. | 1) dây (kim loại) 2) bức điện báo
+witness#verb | If you witness something, you see it. | 1) chứng kiến 2) chứng tỏ, để lộ ra, nói lên 3) làm chứng cho 4) ký chứng nhận 5) làm chứng 6) chứng thực
+wonder#noun | A wonder is something that makes a person think. | 1) vật kỳ diệu, kỳ quan, vật phi thường; điều kỳ lạ, điều kỳ diệu; kỳ công 2) người kỳ diệu, thần đồng 3) sự ngạc nhiên, sự kinh ngạc
+workout#noun | Any time when a person is exercising. | 1) (thể dục, thể thao) buổi luyện tập
+worth#adjective | If x is worth y, x has the value of y, usually in money. | 1) giá, đáng giá 2) đáng, bõ công 3) có
+wound#noun | A wound is a cut in skin with pain and blood, a burn, or other similar mark on someone's body. | 1) vết thương, thương tích, thương tật (trên cơ thể) 2) vết băm, vết chém (trên cây) 3) điều làm tổn thương, điều xúc phạm; nỗi đau thương, vết thương lòng, sự tổn thươ 4) mối hận tình
+wrap#noun | A piece of clothing that you can wrap around your body to keep warm. | 1) khăn choàng; áo choàng 2) mền, chăn
+wrap#verb | If you wrap something you cover it with something like paper or cloth. This might be done by winding the paper or cloth over it. | 1) bao, bao bọc, bao phủ, gói, quấn 2) bao trùm, bảo phủ 3) bọc trong, nằm trong, quấn trong, gói trong 4) chồng lên nhau, đè lên nhau
+wrist#noun | Someone's wrist is a part of their body where the arm joins the hand. | 1) cổ tay 2) cổ tay áo 3) cú đánh bằng cổ tay
+written#adjective | If something is written it is in writing. | 
+yell#noun | A yell is a loud noise or a shout made by someone. | 1) sự kêu la, sự la hét 2) tiếng la hét, tiếng thét lác; (từ Mỹ, nghĩa Mỹ) tiếng la hò động viên (trong nhữ
+yet#conjunction | Used to join words, phrases, and clauses that contrast. | 1) nhưng mà, song, ấy vậy mà, tuy thế, tuy nhiên
+abnormally#adverb | When something is done abnormally, it is done in a way that is not normal; it is done in an abnormal way. | 1) dị thường, khác thường
+aboriginal#adjective | Aboriginal means belonging or relating to the Australian Aborigines. | 1) thổ dân; (thuộc) thổ sản, (thuộc) đặc sản 2) ban sơ, nguyên thuỷ, cổ sơ
+abruptly#adverb | If something happens abruptly, it happens without a warning. It is unexpected. | 1) bất ngờ, đột ngột 2) lấc cấc, xấc xược
+absentee#noun | An absentee is someone that is not present in one function. Usually used in absence from school. | 1) người vắng mặt, người đi vắng, người nghỉ 2) địa chủ không ở thường xuyên tại nơi có ruộng đất
+absurd#adjective | Something absurd is ridiculous and stupid. | 1) vô lý 2) ngu xuẩn, ngớ ngẩn; buồn cười, lố bịch
+abuse#noun | Abuse is touching or acting towards someone in a way that will likely hurt them. | 1) sự lạm dụng, sự lộng hành 2) thói xấu, hủ tục 3) sự lăng mạ, sự sỉ nhục, sự chửi rủa, sự xỉ vả 4) sự nói xấu, sự gièm pha 5) sự ngược đãi, sự hành hạ
+access#verb | If you access something, you get information from it, usually using a computer. | 1) (ngoại động từ) Truy cập
+accessibility#noun | Accessibility is the property of being accessible. | 1) tính có thể tới được, tính có thể đến gần được 2) sự dễ bị ảnh hưởng 3) trợ năng; tính thân thiện, dễ dùng với người khuyết tật
+accommodation#noun | (usually accommodations in American English) Accommodation is a place to stay or live. | 1) sự điều tiết, sự thích nghi, sự làm cho phù hợp 2) sự điều tiết (sức nhìn của mắt) 3) sự hoà giải, sự dàn xếp 4) tiện nghi, sự tiện lợi, sự thuận tiện 5) chỗ trọ, chỗ ăn chỗ ở 6) món tiền cho vay
+ache#verb | If part of your body aches, it hurts a little for a long time. | 1) đau, nhức, nhức nhối 2) đau đớn
+achievable#adjective | When something is achievable, it is possible to do it; it can be achieved. | 1) có thể đạt được, có thể thực hiện được
+acquisition#noun | Acquisition is the act of getting something, often by buying it. | 1) sự được, sự giành được, sự thu được, sự đạt được, sự kiếm được 2) cái giành được, cái thu nhận được
+actual#adjective | An actual thing is one that exists; it is real. | 1) thật sự, thật, thực tế, có thật
+adaptable#adjective | If someone or something is adaptable, it can be adapted. | 1) có thể tra vào, có thể lắp vào 2) có thể phỏng theo, có thể sửa lại cho hợp 3) có thể thích nghi, có thể thích ứng
+addict#noun | An addict is someone who is addicted to something, most often to a harmful drug. | 1) người nghiện
+addicted#adjective | If a person is addicted to something that is harmful, they are unable to stop taking it. | 1) say mê, nghiện
+addiction#noun | An addiction is when someone is addicted to something, usually drugs. | 1) thói nghiện 2) sự ham mê, sự say mê
+adequate#adjective | If something is adequate, it is good enough. | 1) đủ, đầy đủ 2) tương xứng, xứng đáng; thích hợp, thích đáng, thoả đáng
+adjustment#noun | The act of changing. | 1) sự sửa lại cho đúng, sự điều chỉnh, sự chỉnh lý 2) sự hoà giải, sự dàn xếp (mối bất hoà, cuộc phân tranh)
+admirable#adjective | If you are admirable, people will like you, or what you do. | 1) đáng phục, đáng khâm phục, đáng ca tụng; đáng hâm mộ, đáng ngưỡng mộ 2) tuyệt diệu, tuyệt vời
+admiringly#adverb | If you do something to someone or something admiringly, you do it because you think they are very good; you admire them. | 1) khâm phục, thán phục, ngưỡng mộ
+admittedly#adverb | Admittedly means is acknowledged to be true; by general admission; confessedly. | 1) phải nhận, phải thừa nhận, phải thú nhận
+adore#verb | If you adore someone, you love them very much. | 1) kính yêu, quý mến 2) mê, thích, hết sức yêu chuộng, yêu thiết tha 3) tôn sùng, sùng bái, tôn thờ
+adorn#verb | If you adorn something, you make it more beautiful and attractive. | 1) tô điểm, trang điểm; trang trí, trang hoàng
+advance#noun | If something is in advance of something else, it is before it. | 1) sự tiến lên, sự tiến tới, sự tiến bộ 2) sự đề bạt, sự thăng, chức 3) sự tăng giá 4) tiền đặt trước, tiền trả trước 5) tiền cho vay 6) sự theo đuổi, sự làm thân 7) sự sớm pha
+advent#noun | An advent is the arrival of a notable person or event. | 1) sự đến, sự tới, sự xuất hiện (của một sự việc gì quan trọng) 2) sự giáng sinh của Chúa Giêxu 3) mùa Vọng, Kỳ trông đợi (bốn tuần lễ trước ngày giáng sinh của Chúa)
+adventurous#adjective | An adventurous person is willing to take risks or to try out new methods. | 1) thích phiêu lưu, thích mạo hiểm, phiêu lưu, mạo hiểm 2) liều lĩnh
+affectionate#adjective | A person who is affectionate likes to touch other people in a friendly way, usually due to love or affection. | 1) thương yêu, yêu mến, âu yếm; trìu mến
+ageless#adjective | If something is ageless, it does not get old or go out of style. | 1) trẻ mãi không già 2) mãi mãi, đời đời, vĩnh viễn
+aggressively#adverb | If something is done aggressively, it is done in an aggressive way. | 1) xông xáo, tháo vát
+agonize#verb | If you agonize over/about a difficult decision or choice, you find making it very difficult, almost painful. | 1) chịu đau đớn, chịu khổ sở; quằn quại đau đớn 2) lo âu, khắc khoải 3) hấp hối 4) vật lộn (nghĩa đen) & (nghĩa bóng) 5) cố gắng, tuyệt vọng
+agonise#verb | If you agonise over/about a difficult decision or choice, you find making it very difficult, almost painful. | 1) chịu đau đớn, chịu khổ sở; quằn quại đau đớn 2) lo âu, khắc khoải 3) hấp hối 4) vật lộn (nghĩa đen) & (nghĩa bóng) 5) cố gắng, tuyệt vọng
+agony#noun | Agony is extremely bad suffering with strong pain. | 1) sự đau đớn, sự khổ cực, sự thống khổ; sự quằn quại; sự đau đớn cực độ (về thể xá 2) sự lo âu khắc khoải 3) cơn hấp hối 4) sự vật lộn 5) sự vui thích đến cực độ
+aim#verb | If you aim at doing something, you plan or try to do it. | 1) nhắm, chĩa 2) giáng, nện, ném 3) hướng vào, tập trung vào, xoáy vào 4) nhắm 5) nhắm mục đích, có ý định, ngấp nghé, mong mỏi 6) định, cố gắng
+aircraft#noun | An aircraft is a flying vehicle, usually an airplane. | 1) máy bay, tàu bay 2) khí cầu
+aircrew#noun | An aircrew is the group of people that operates an aircraft. | 1) toàn thể người lái và nhân viên trên máy bay; phi hành đoàn
+alcoholic#noun | An alcoholic is a person who drinks too much alcohol and cannot keep from drinking alcohol; someone who is addicted to alcohol. | 1) người nghiện rượu
+alcoholism#noun | If you suffer from alcoholism you drink too much alcohol and it causes you problems. | 1) tác hại của rượu (đối với cơ thể) 2) chứng nghiện rượu
+alert#verb | To alert is to bring notice to; warn. | 
+ally#noun | Two countries are allies if they support, help, and defend each other. | 1) hòn bi (bằng đá thạch cao) 2) nước đồng minh, nước liên minh; bạn đồng minh
+alongside#preposition | You use alongside to talk about something being beside something else. | 
+alphabetical#adjective | In the order of the letters of the alphabet or related to the alphabet. | 
+altar#noun | A table used for religious ceremonies. | 1) bàn thờ, bệ thờ, án thờ
+alter#verb | If you alter something, you change it, usually in a small way. | 1) thay đổi, biến đổi, đổi 2) thay đổi; sửa đổi, sửa lại 3) thiến, hoạn (súc vật)
+aluminium#noun | Aluminium is another way of spelling aluminum. | 1) nhôm
+amaze#verb | If you amaze somebody, you make them feel very surprised. | 1) làm kinh ngạc, làm sửng sốt, làm hết sức ngạc nhiên
+amazement#noun | Amazement is the feeling you have when something surprises you very much. | 1) sự kinh ngạc, sự sửng sốt, sự hết sức ngạc nhiên
+ambiguity#noun | An ambiguity means words or statements that are open to more than one interpretation or meaning. | 1) sự tối nghĩa, sự không rõ nghĩa 2) sự không rõ ràng, sự mơ hồ, sự nhập nhằng
+ambiguous#adjective | If something is ambiguous, it has more than one possible meaning, state, or explanation. | 1) tối nghĩa 2) không rõ ràng, mơ hồ; nước đôi, nhập nhằng
+ammonia#noun | Cleaning substance, toxin found in urine, chemical formula:NH₃ | 1) (hóa học vô cơ) Amoniac
+amplifier#noun | An amplifier is an electronic device that increases the strength of a sound or signal. | 1) máy khuếch đại, bộ khuếch đại
+amplify#verb | To amplify something is to make more of it: larger, louder, or more in number. | 1) mở rộng 2) phóng đại, thổi phồng 3) bàn rộng, tán rộng 4) rađiô khuếch đại
+analyst#noun | An analyst is a person who researches or studies a topic. | 1) người phân tích 2) nhà giải tích
+anchor#noun | An anchor is a large heavy weight, attached to a boat by a rope and dropped to the bottom of the water, to hold the boat in place. | 1) cái neo, mỏ neo 2) neo sắt, mấu neo 3) nguồn tin cậy, nơi nương tựa
+anchorage#noun | A harbor, river, or other area that can hold a ship while it is anchored. | 1) sự thả neo, sự bỏ neo, sự đạu 2) chỗ đậu tàu, chỗ thả neo 3) thuế đậu tàu, thuế thả neo 4) vật có thể cột vào, vật có thể dựa vào, nguồn tin cậy, nơi nương tựa
+anguish#noun | Anguish refers to the emotional pain and despair someone can experience. | 1) nỗi đau đớn, nỗi thống khổ, nỗi khổ não (thể xác và tinh thần)
+animate#verb | If you make something animated, you make it move. | 1) làm cho sống, làm cho có sinh khí 2) làm nhộn nhịp, làm náo nhiệt, làm sinh động, làm sôi nổi 3) cổ vũ, làm phấn khởi
+anonymous#adjective | If a message is anonymous, it is not signed. | 1) giấu tên; vô danh; nặc danh
+anticipate#verb | If you anticipate something, you think or do something about it before it happens. | 1) dùng trước, hưởng trước 2) (ngoại động từ) Thấy trước, biết trước, đoán trước; dè trước, chặn trước, liệu t 3) làm trước; nói trước 4) làm cho nhanh, làm cho chóng, thúc đẩy 5) thảo luận trước, xem xét trước 6) mong đợi, chờ đợi
+anticipation#noun | Anticipation is looking forward to or expecting something, expectancy, the eagerness associated with waiting for something to occu | 1) sự dùng trước, sự hưởng trước 2) sự thấy trước, sự biết trước, sự đoán trước; sự dè trước, sự chặn trước, sự liệu 3) sự làm trước; sự nói trước 4) sự thúc đẩy 5) sự mong đợi, sự hy vọng, sự chờ đợi 6) sự xảy ra trước lúc, sự xảy ra trước kỳ hạn bình thường 7) âm sớm
+antique#adjective | If something is antique, it is older than most things similar to it. | 1) cổ, cổ xưa; theo lối cổ, theo kiểu cổ 2) lỗi thời, không hợp thời
+antivirus#noun | A program for a computer that keep computer viruses out the computer. Usually, this program will take viruses out of the computer  | 1) chống virus (một trình tiện ích được biên soạn để kiểm tra và khử bỏ các virus m
+apostrophe#noun | An apostrophe is a punctuation mark which is used to show that part of a word is missing, to show that something belongs to someon | 1) hô ngữ 2) dấu lược
+appeal#verb | If you appeal for something, you ask for it, often strongly or officially. | 1) kêu gọi 2) thỉnh cầu, cầu khẩn, cầu, kêu gọi 3) chống án 4) làm cảm động 5) xin trọng tài giải quyết một vận động viên bị out hay không (crikê)
+appreciative#adjective | If you are appreciative of a person, you show appreciation or gratitude towards them. | 1) biết đánh giá, biết thưởng thức 2) khen ngợi, đánh giá cao, tán thưởng
+approach#verb | If you approach something, you move closer to it. | 1) đến gần, lại gần, tới gần 2) gần như 3) thăm dò ý kiến; tiếp xúc để đặt vấn đề 4) bắt đầu giải quyết (một vấn đề) 5) gạ gẫm (đàn bà)
+arch#noun | A semi-circle shape, like an inverted "U". | 1) khung tò vò, cửa tò vò 2) hình cung 3) vòm; nhịp cuốn (cầu…)
+archaeologist#noun | An archaeologist is a person who studies people and societies by looking at the things they have left behind. | 1) nhà khảo cổ
+arena#noun | An arena is a place where sports, entertainments, and other public events take place. It has seats around it where people sit and  | 1) trường đấu (ở La mã) 2) trường đấu tranh, vũ đài, phạm vi hoạt động
+aristocracy#noun | An aristocracy is the highest class of people in certain societies, typically comprising people of noble birth holding hereditary  | 1) tầng lớp quý tộc 2) chế độ quý tộc; nước do tầng lớp quý tộc thống trị; chính phủ của tầng lớp quý t 3) chế độ chọn người ưu tú 4) những người tiêu biểu, ưu tú nhất
+armful#noun | A quantity of items that a person can hold in his arm or arms is called an armful. | 1) ôm (đầy)
+arouse#verb | If something arouses a feeling or emotion, it causes that feeling or emotion. | 1) đánh thức 2) khuấy động, gợi 3) thức tỉnh
+arrogant#adjective | If Dan is arrogant, he thinks he is better or more important than other people. | 1) kiêu ngạo, kiêu căng; ngạo mạn
+artery#noun | The artery is a blood vessel from the heart that transports blood away from the heart. | 1) động mạch 2) đường giao thông chính
+articulate#verb | To articlulate is to make clear. | 1) nối bằng khớp; khớp lại với nhau 2) đọc rõ ràng; phát âm rõ ràng, nói rõ ràng
+artificially#adverb | If you do something artificially, you do it in a way that is not sincere. | 1) giả tạo, không tự nhiên, gượng gạo
+ash#noun | Ashes are what is left of something after it has burned (been destroyed by fire). | 1) tro 2) tàn (thuốc lá) 3) tro hỏa táng 4) cây tần bì
+aspire#verb | If you aspire to be someone else, you have a strong hope in becoming them. | 1) thiết tha, mong mỏi, khao khát 2) lên, dâng lên, bay lên
+assess#verb | If you assess a person, idea, skill, process, etc., you judge or measure them. | 1) định giá (tài sản, hoa lợi…) để đánh thuế; đánh giá; ước định 2) định mức (tiền thuế, tiền phạt) 3) đánh thuế, phạt
+assessment#noun | An assessment of a person, idea, skill, process, etc. is a judgement or measurement of them. | 1) sự định giá (một vật) để đánh thuế; sự đánh giá; sự ước định 2) sự đánh thuế 3) mức định giá đánh thuế; thuế
+assumption#noun | An assumption is a guess or belief about something without having enough information to know if it is true. In maths or science: s | 1) sự mặc định (là đúng), sự cho rằng (là đúng), sự thừa nhận 2) giả thuyết 3) sự làm ra vẻ, sự giả bộ 4) sự nắm lấy, sự chiếm lấy 5) sự đảm đương, sự gánh vác, sự nhận vào mình 6) tính kiêu căng, tính kiêu ngạo, tính ngạo mạn 7) lễ thăng thiên của Đức Mẹ đồng trinh
+assure#verb | If you assure somebody about something, you tell them not to worry because the thing you say is true. | 1) làm cho vững tâm, làm cho tin chắc 2) quả quyết, cam đoan 3) đảm bảo 4) bảo hiểm
+astonish#verb | If something or someone astonishes you, they surprise you deeply. | 1) làm ngạc nhiên
+astonished#adjective | If you are astonished, you are surprised or amazed. | 1) ngạc nhiên, kinh ngạc
+astonishment#noun | Astonishment is the state or feeling of being deeply surprised. | 1) sự ngạc nhiên
+astronomy#noun | The study of space and everything related to it, like stars, black holes, meteors, etc. | 1) thiên văn học
+athletics#noun | Athletics is a group of sport events that involves either running, walking, throwing or jumping on a running track or the field in | 1) điền kinh; thể thao
+attached#adjective | To be attached to someone or something means to like someone or something very much. | 1) gắn bó
+attainable#adjective | If something is attainable, it can be accomplished, achieved, or obtained. | 1) có thể đạt tới được
+attendance#noun | If you are attending something, you are in attendance for that event. | 1) sự dự, sự có mặt 2) số người dự, số người có mặt 3) sự chăm sóc, sự phục vụ, sự phục dịch; sự theo hầu
+attentive#adjective | If a person or animal is attentive, it is trying hard to notice things. | 1) chăm chú 2) chú ý, lưu tâm 3) ân cần, chu đáo
+attentively#adverb | If you listen to a person attentively, you listen in an attentive way. | 1) chăm chú
+attractiveness#noun | Attractiveness is how attractive something or someone is. | 1) sự hút 2) sự thu hút, sự hấp dẫn, sự lôi cuốn, sự quyến rũ, sự duyên dáng
+attribute#noun | An attribute is a part, feature, or characteristic. | 1) thuộc tính 2) vật tượng trưng 3) thuộc ngữ
+attribute#verb | If you attribute x to y, you say that x is the creation or result of y. | 1) cho là do, quy cho
+atypical#adjective | Something that is atypical is not typical; it is strange and unusual. | 1) không đúng kiểu, không điển hình
+aubergine#noun | An aubergine is the purple egg-shaped fruit of the Asian plant, Solanum melongena, which is cultivated and eaten as a vegetable. | 1) cà tím
+authoritative#adjective | If someone is authoritative, they seem to have power and are likely obeyed. | 1) có căn cứ đích xác, có am hiểu tường tận, có thể tin được; có thẩm quyền 2) hống hách, hách dịch; mệnh lệnh, quyết đoán 3) có uy quyền, có quyền lực
+authorise#verb | To authorise someone is to give them power or permission. | 1) cho quyền, uỷ quyền, cho phép 2) là căn cứ, là cái cớ chính đáng
+awe#noun | Awe is a feeling of fear and reverence. | 1) ván cánh bánh xe nước 2) sự sợ hãi, nỗi kinh sợ
+ax#noun | Ax is another way of spelling axe. | 1) dạng chính tả tiêu chuẩn Mỹ của axe
+axe#noun | An axe is a tool made from a short blade on a long handle. Axes are often used to cut wood. | 1) cái rìu
+backup#noun | A reserve or substitute. | 1) dự phòng; ủng hộ
+backyard#noun | A backyard is an area that is located behind a house. | 1) sân sau
+bad-tempered#adjective | If a person is bad-tempered, they can easily be annoyed and get angry. | 1) xấu tính hay cáu, dễ nổi nóng
+balance#verb | If you balance something, you make it have equal amounts all around. | 1) làm cho thăng bằng; làm cho cân bằng 2) làm cho cân xứng 3) cân nhắc (một vấn đề, một giải pháp) 4) quyết toán 5) do dự, lưỡng lự 6) cân nhau, cân xứng 7) cân bằng
+balanced#adjective | Even or fair; the same amount on all sides. | 
+ballad#noun | A ballad is a slow, romantic song. | 1) khúc balat, bài ca balat 2) bài hát hoặc bài thơ để kể một câu chuyện 3) bài nhạc trữ tình
+ballet#noun | Ballet is a type of dancing from France. | 1) ba lê, kịch múa
+ban#noun | A ban is a rule that stops something from happening; a prohibition from something. | 
+ban#verb | If you ban someone, you disallow or block someone from doing something. | 1) cấm, cấm chỉ 2) nguyền rủa
+bankrupt#verb | If you bankrupt someone, you make them bankrupt. | 1) làm vỡ nợ, làm phá sản
+bare#verb | To bare is to uncover or show. | 1) làm trụi, lột, bóc trần, để lộ 2) thổ lộ, bóc lột 3) tuốt (gươm) ra khỏi vỏ
+bargain#verb | To bargain is to make a deal. | 1) mặc cả, thương lượng, mua bán
+bark#verb | When an animal barks it makes a loud, sharp sound. | 1) sủa 2) quát tháo 3) ho 4) lột vỏ, bóc vỏ (cây) 5) làm sầy da, làm tuột da 6) thuộc (da) bằng vỏ cây 7) phủ một lớp vỏ cứng
+barley#noun | Barley is a kind of grain. | 1) lúa mạch
+barn#noun | A barn is a building found on a farm where animals live (such as cows and chickens). | 1) kho thóc 2) ngôi nhà thô sơ 3) chuồng trâu bò, chuồng ngựa 4) nơi để xe điện
+barometer#noun | A barometer is an instrument that is used to measure the pressure of the atmosphere. | 1) phong vũ biểu, cái đo khí áp, áp kế
+barren#adjective | If a woman is barren, she is unable to bear children. | 1) cằn cỗi (đất) 2) không có quả (cây); hiếm hoi, không sinh đẻ (đàn bà) 3) không đem lại kết quả 4) khô khan (văn)
+barrier#noun | A barrier is something that stops passage; it does not allow anything to get through it. | 
+bartender#noun | A bartender is a person who serves drinks at a bar. | 1) người phục vụ ở quầy rượu
+beagle#noun | A beagle is a small dog with floppy ears. | 1) chó săn thỏ 2) mật thám; gián điệp
+beak#noun | A beak is a bird's mouth. | 1) mỏ (chim) 2) vật hình mỏ 3) mũi khoằm 4) mũi đe (đầu nhọn của cái đe) 5) vòi ấm 6) thẩm phán, quan toà 7) giáo viên; hiệu trưởng
+beat#noun | Beat is the rhythm of music. | 1) sự đập; tiếng đập 2) khu vực đi tuần (của cảnh sát); sự đi tuần 3) cái trội hơn hẳn, cái vượt hơn hẳn 4) nhịp, nhịp đánh, phách (của người chỉ huy dàn nhạc) 5) phách 6) khu vực săn đuổi, cuộc săn đuổi 7) tin đăng đầu tiên (trước các báo cáo) 8) người thất nghiệp 9) người sống lang thang đầu đường xó chợ
+beautify#verb | If you beautify something, you make it more beautiful. | 1) làm đẹp, tô điểm
+bellow#verb | If you bellow, then you shout or yell. | 
+belongings#noun | Your belongings are the things that belong to you, especially those you carry with you. | 1) của cải; đồ dùng; đồ đạc, hành lý (của ai) 2) bà con họ hàng (của ai) 3) những cái đó liên quan (tới một vấn đề gì)
+bend#noun | A curve. | 1) chỗ uốn, chỗ cong; chỗ rẽ 2) khuỷ (tay, chân) 3) chỗ nối (hai đầu dây); chỗ thắt nút 4) the bends (thông tục) bệnh khí ép, bệnh thợ lặn
+benefit#verb | If you benefit from something, you get something good from it. | 1) giúp ích cho, làm lợi cho 2) được lợi, lợi dụng
+benevolence#noun | Benevolence is the desire to do good, especially to give things away as charity—for free. If someone has benevolence, they are ben | 1) lòng nhân từ, lòng nhân đức, lòng từ thiện 2) tính rộng lượng
+benevolent#adjective | If something is benevolent, it wants to do good. | 1) nhân từ, nhân đức, từ thiện, thương người 2) rộng lượng
+berry#noun | A small, round fruit that grows on some plants and trees. | 1) quả mọng 2) hột (cà phê…) 3) trứng cá, trứng tôm 4) (từ lóng) đồng đô la
+bestow#verb | If you bestow someone, you present an honour, right, or gift to them. | 1) để, đặt 2) cho trọ; tìm chỗ ở cho
+bestseller#noun | A bestseller is a book or any other product that has sold in large numbers. | 
+betray#verb | If you betray someone, you cause great harm to someone who considered you a friend or ally. | 1) bội phản đem nộp cho, bội phản đem giao cho 2) phản bội; phụ bạc 3) tiết lộ, để lộ ra 4) lừa dối; phụ (lòng tin) 5) dẫn vào (con đường lầm lạc, đến chỗ nguy hiểm…)
+bewilder#verb | If you bewilder a person, you confuse or disorientate them with many choices. | 1) làm bối rối, làm hoang mang, làm lúng túng; làm ngơ ngác
+bid#verb | If you bid for something, you offer to enter into a contract to buy it or to do it. | 1) đặt giá 2) thầu 3) mời chào 4) công bố 5) xướng bài (bài brit) 6) (thơ ca); (từ cổ, nghĩa cổ) bảo, ra lệnh, truyền lệnh
+bikini#noun | A bikini is clothing that women wear. There are two separate pieces to it, the top (covering the breasts) and the bottom (covering | 1) áo tắm hai mảnh
+billion#noun | The number 1,000,000,000 (or 1,000,000,000,000 in old British usage). | 1) tỉ 2) nghìn tỉ
+bind#verb | If you bind something put rope or string around it, often many times. | 1) trói, buộc, bó lại 2) ký hợp đồng học nghề 3) ràng buộc 4) chấp nhận, thừa nhận (một giao kèo, giá cả mua bán…) 5) làm táo bón (đồ ăn) 6) băng bó (vết thương); đánh đai nẹp (thùng…); đóng (sách); tết quanh 7) kết lại với nhau, kết thành khối rắn 8) kẹt (cán bộ phân trong máy) 9) táo bón
+biological#adjective | If something is biological, it is related to biology or life. | 1) sinh vật học
+birdcage#noun | A birdcage is a cage for a pet bird (or birds) usually portable and found in the home. | 
+birthplace#noun | The birthplace of someone is the location where they were born. | 1) nơi sinh; sinh quán
+bitterly#adverb | If someone does something bitterly, they do it with strong negative emotions, such as anger or sadness. | 1) bitter
+blade#noun | A blade is something with a long, sharp edge. Things like knives, swords and razors have blades. | 1) lưỡi (dao, kiếm) 2) lá (cỏ, lúa) 3) mái (chèo); cánh (chong chóng…) 4) thanh kiếm 5) xương dẹt ((cũng) blade bone) 6) phiến (lá) 7) gã, anh chàng, thằng
+blast#verb | To blast is to make a loud noise. | 1) làm tàn, làm khô héo, làm thui chột 2) làm nổ tung, phá (bằng mìn) 3) phá hoại, làm tan vỡ (hạnh phúc, kế hoạch…); làm mất danh dự 4) gây hoạ; nguyền rủa
+blaze#noun | A blaze is a fire that makes a lot of flames and light. | 1) ngọn lửa 2) ánh sáng chói; màu sắc rực rỡ 3) sự rực rỡ, sự lừng lẫy ((nghĩa đen) & (nghĩa bóng)) 4) sự bột phát; cơn bột phát 5) (từ lóng) địa ngục
+blaze#verb | To be on fire or making a lot of flames and light. | 
+blindly#adverb | If something is done blindly, it is done in a blind manner. | 1) mù, mù quáng 2) mò mẫm
+blindness#noun | Blindness is the condition of being unable to see. | 1) sự đui mù 2) sự mù quáng
+blink#verb | If you blink, you close your eyes for a very short time. | 1) nhấp nháy, nháy mắt, chớp mắt
+bloody#adjective | If a thing or person is bloody, it is covered in or characterized by blood. | 1) vấy máu, đẫm máu, dính máu; chảy máu, có đổ máu 2) tàn bạo, khát máu, thích đổ máu, thích giết người ((cũng) bloody minded) 3) đỏ như máu
+blossom#noun | A blossom is a flower of a plant that will become a fruit. | 1) hoa (của cây ăn quả) 2) sự hứa hẹn, niềm hy vọng
+blur#verb | If you blur something, you make it unclear by mixing it. | 1) làm mờ đi, che mờ
+blush#verb | If you blush, your face becomes red, especially when you are shy, excited, or embarrassed. | 1) đỏ mặt (vì thẹn) 2) thẹn 3) ửng đỏ, ửng hồng
+bolt#noun | A kind of thick screw that is used with a nut and sometimes a washer. | 1) cái sàng, máy sàng; cái rây 2) mũi tên 3) cái then, cái chốt cửa 4) bó (mây, song); súc (giấy, vải…) 5) chớp; tiếng sét 6) bu-lông 7) sự chạy trốn 8) sự chạy lao đi 9) cuộn [vải, giấy]
+bolt#verb | If you bolt, you run away suddenly. | 1) sàng; rây 2) điều tra; xem xét 3) đóng cửa bằng then, cài chốt 4) ngốn, nuốt chửng, ăn vội 5) chạy trốn 6) chạy lao đi; lồng lên (ngựa) 7) (chính trị) ly khai (đảng); không ủng hộ đường lối của đảng
+bombing#noun | A bombing is the act of throwing bombs from air. | 1) việc ném bom
+bony#adjective | If something is bony, it resembles or have the appearance of a bone. | 1) nhiều xương 2) to xương (người) 3) giống xương; rắn như xương
+bookish#adjective | If someone is bookish, then they are like to read a lot, especially serious books. | 1) ham đọc sách 2) sách vở
+bookmark#noun | A bookmark is a long piece of leather or paper that is used to mark a place in a book. | 1) trong trình duyệt. Liên kết thường dùng
+bookmark#verb | If you bookmark something, you place a bookmark there. | 1) trong trình duyệt. Động tác lưu các liên kết thường dùng vào sổ lưu liên kết
+boost#noun | A boost is a push from behind | 1) sự quảng cáo rùm beng (cho ai) 2) sự tăng giá 3) sự nổi tiếng 4) sự tăng thế 5) sự tăng áp
+boost#verb | To boost is to lift or push from behind. | 1) nâng lên, đưa lên 2) quảng cáo rùm beng (cho ai) 3) tăng giá 4) làm cho nổi tiếng 5) tăng thế
+bossy#adjective | A bossy person often tells others what to do. | 1) có bướu lồi ra
+botany#noun | Botany is the science of learning about plants. | 1) thực vật học
+bottle#verb | If you bottle your feelings up, you keep them inside and don't let them show. | 1) đóng chai 2) bắt được quả tang 3) bó (rơm, rạ…) thành bó
+bounce#noun | A bounce is a change of direction of motion, often after hitting an object. | 1) sự nảy lên, sự bật lên 2) sự khoe khoang khoác lác 3) (từ lóng) sự đuổi ra, sự tống cổ ra, sự thải hồi
+bow#verb | To play music on (a stringed instrument) using a bow. | 1) kéo vĩ (viôlông) 2) cúi (đầu, mình); khòm, khom (lưng); quỳ (gối) 3) cúi đầu, cúi chào, lócúi mình, khòm lưng quỳ gối 4) nhượng bộ, đầu hàng, chịu khuất phục, luồn cúi
+boxer#noun | A boxer is a person who boxes (fights for sport by hitting with fists). | 1) võ sĩ quyền Anh 2) nghĩa hoà đoàn (Trung quốc, 1900 1901) 3) chó bôcxơ (một loại chó khoẻ, lông mượt)
+brake#verb | To make an object slow down using brakes. | 1) đập (lanh, gai dầu) 2) hãm lại, phanh lại; hãm phanh
+bravery#noun | Bravery is actions, or feelings that show you are not afraid. | 1) tính gan dạ, tính can đảm, sự dũng cảm, sự bản lĩnh 2) sự lộng lẫy, sự ăn mặc sang trọng; vẻ hào hoa phong nhã
+breakable#adjective | If something is breakable, it can be broken. | 1) dễ vỡ, dễ gãy; có thể bẻ gãy, có thể đập vỡ
+breakup#noun | A breakup is the ending of a friendship or a romantic relationship. | 1) vỡ (d)
+breathtaking#adjective | A place that is breathtaking is very beautiful. | 1) hấp dẫn, ngoạn mục
+breed#noun | A breed can be a type of animal or plant; a species or race. | 1) nòi, giống 2) dòng dõi
+breezy#adjective | A breezy environment is a place with a breeze blowing. | 1) có gió hiu hiu 2) mát, thoáng gió (chỗ) 3) vui vẻ, hồ hởi, phơi phới 4) hoạt bát, nhanh nhẩu
+brewery#noun | A brewery is a building where beer is produced. | 1) nhà máy bia; nơi ủ rượu bia
+brilliantly#adverb | If something is done brilliantly, it is performed with brilliance. | 1) vẻ vang, sáng chói, rực rỡ
+broadcast#verb | If you broadcast something, you make it widely known. | 1) tung ra khắp nơi; gieo rắc (hạt giống…) 2) truyền đi rộng rãi (tin tức…); phát thanh
+broadcaster#noun | A broadcaster is an organization that does broadcasting. | 1) người nói chuyện trên đài phát thanh, người hát trên đài phát thanh
+brother-in-law#noun | A person's brother-in-law is their spouse's brother. | 
+bruise#noun | A bruise is a purplish mark on the skin due to the blood leaking from blood vessels under the surface of the skin, usually due to  | 1) vết thâm tím (trên người), vết thâm (trên hoa quả)
+bud#noun | A bud is a small part of a plant which opens up and becomes a leaf or a flower. | 1) chồi, nụ, lộc 2) bông hoa mới hé 3) cô gái mới dậy thì 4) chồi
+bully#verb | If you bully someone, you are mean or nasty and you act aggressively towards them. | 1) bắt nạt, trêu chọc; áp bức, khủng bố
+bumper#noun | A bumper is a bar at the front or back of a vehicle to reduce damage in a crash. | 1) người va mạnh 2) cốc rượu đầy tràn 3) vụ mùa bội thu ((cũng) bumper crop, bumper harvest) 4) rạp hát đóng kín 5) cái hãm xung, cái đỡ va (ô tô…)
+bun#noun | A bun is a small bread roll. | 1) bánh bao nhân nho; bánh sữa nhỏ 2) búi tóc nhỏ 3) chú thỏ; chú sóc (nhân cách hoá trong truyện của thiếu nhi)
+burden#verb | To weigh down. | 1) chất nặng lên; đè nặng lên ((nghĩa đen) & (nghĩa bóng))
+burdensome#adjective | Something that is burdensome is a burden; it is something that literally or figuratively weighs you down. | 1) đè nặng, nặng nề; là gánh nặng cho 2) làm khó chịu, làm bực mình; làm mệt mỏi
+burglary#noun | Burglary is the illegal entry into a property, such as a vehicle or house, with the intention to steal. | 1) ăn trộm đêm; ăn trộm bẻ khoá, ăn trộm đào ngạch
+burgle#verb | If you burgle a home, you enter it and steal things from it. | 1) ăn trộm bẻ khoá, ăn trộm đào ngạch
+burial#noun | A burial is the act of burying a dead human. | 1) việc chôn cất, việc mai táng
+bustle#verb | If you bustle, you move in an energetic way. | 1) hối hả, rối rít, bận rộn, vội vàng, lăng xăng 2) giục, thúc, giục giã
+bustling#adjective | If a place is bustling, it is very busy and has a lot of activity. | 
+butcher#verb | If you butcher an animal, you kill it and cut it up into meat. | 1) giết, mổ (lợn, bò…) 2) giết chóc tàn sát 3) làm sai lạc, làm hỏng (một đoạn văn, một bản nhạc khi đọc, khi in, khi trình diễ 4) mạt sát
+buzz#noun | A buzz is the sound of buzzing. | 1) tiếng vo vo (sâu bọ); tiếng vù vù (máy bay); tiếng rì rầm; tiếng ồn ào 2) tin đồn 3) cưa tròn
+buzz#verb | If something buzzes, it makes a sound like a bee flying. | 1) kêu vo vo; kêu vù vù; rì rầm 2) tranh nhau nói ồn ào 3) lan truyền (tin đồn) 4) bay sát máy bay khác (máy bay) 5) ném mạnh, liệng mạnh (hòn đá) 6) uống cạn, uống hết sạch (chai rượu)
+cable#noun | A cable is a strong wire or rope that is often made out of metal. | 1) dây cáp 2) cáp xuyên đại dương 3) cablegram 4) dây neo 5) tầm (1 qoành 0 hải lý tức 183m, (từ Mỹ, nghĩa Mỹ) 219m) ((cũng) cable length) 6) đường viền xoắn (quanh cột); đường chạm xoắn (vòng vàng)
+calmly#adverb | If something is done calmly, it is done in a calm manner. | 1) yên lặng, êm ả, êm đềm 2) bình tĩnh, điềm tĩnh
+campaign#noun | A campaign is a group of activities working towards a particular goal, often to elect a political candidate or in a war. | 1) chiến dịch 2) cuộc vận động
+candidate#noun | A candidate is one person or thing that may be chosen, especially in an election. | 1) người ứng cử 2) người dự thi; thí sinh 3) người dự tuyển (vào một chức gì)
+cane#noun | A cane is a long thin stick, often bamboo. | 1) cây trúc, cây mía ((cũng) sugar cane); cây lau 2) cây mây, sợi mây (để đan mặt ghế…) 3) can, ba toong, gậy 4) roi (để đánh) 5) thỏi (sáp…)
+capability#noun | We say that someone has a capability when they are capable of doing something; that means they are able to do it. | 1) khả năng, năng lực 2) năng lực tiềm tàng
+caption#noun | A caption is a title or description of an image or illustration. | 1) đầu đề (một chương mục, một bài báo…) 2) đoạn thuyết minh, lời chú thích (trên màn ảnh, dưới hình vẽ) 3) sự bắt bớ, sự giam giữ 4) bản chỉ dẫn kèm theo hồ sơ
+captive#noun | A captive is a prisoner, usually in a war. | 1) tù nhân, người bị bắt giữ
+caravan#noun | A caravan is a group of travelers passing through harsh territory. | 1) đoàn bộ hành, đoàn người đi buôn (tập họp nhau để vượt xa mạc hoặc các vùng nguy 2) xe lớn, xe moóc (dùng làm nơi ở), nhà lưu động 3) xe tải lớn có mui
+carbon#noun | The chemical element (symbol C) with an atomic number of 6. | 1) cacbon 2) giấy than; bản sao bằng giấy than 3) thỏi than (làm đèn cung lửa) 4) kim cương đen (để khoan đá)
+carbon dioxide#noun | Carbon dioxide is a colorless, odorless gas formed during respiration and combustion and consumed by plants during photosynthesis. | 
+cardboard#noun | Cardboard is a material like paper, but thicker and stiffer. | 1) bìa cứng, giấy bồi, các-tông
+carefree#adjective | If you are carefree, you are not worried about anything. | 1) vô tư lự, thảnh thơi
+caring#adjective | A caring person is a compassionate, kind, and thoughtful person. | 1) chu đáo
+carnival#noun | A carnival is a festive occasion that has parades, special food and other entertainment. | 1) ngày hội (trước trai giới) 2) cuộc hội hè ăn uống linh đình; cuộc vui trá hình 3) sự quá xá, sự lạm dụng, sự bừa bãi
+carpool#noun | Carpool is an arrangement where people share a car with other passengers to save the cost of operating the car. | 
+carve#verb | If you carve wood or stone, you cut it into a designed shape. | 1) khắc, tạc, chạm, đục 2) tạo, tạo thành 3) cắt, lạng (thịt ra từng miếng) 4) cắt (vải…) thành (hình cái gì); trang trí (vải…) bằng hình cắt khoét
+cascade#noun | A cascade is a series of waterfalls over small rocks. Or simply, a waterfall (a fall of water). | 1) thác nước 2) tầng, đợt 3) màn ren treo rủ
+cast#noun | The cast of a play, movie, or show are all the people who act in it. | 1) sự quăng, sự ném (lưới…); sự thả (neo…); sự gieo (súc sắc…) 2) sự thử làm, sự cầu may 3) khoảng ném; tầm xa (của mũi tên) 4) mồi và lưỡi câu; chỗ câu (câu cá) 5) đồ ăn không tiêu mửa ra (chim ưng, cá…); cứt giun; vỏ lột, da lột (rắn…); xác (v 6) sự đúc, khuôn đúc; vật đúc; mẫu đúc; bản in đúc 7) sự cộng lại (các con số); sự tính 8) sự phân phối các vai; bảng phân phối các vai; các vai; các diễn viên 9) bố cục, cách bố trí, cách sắp đặt một câu
+cast#verb | If x casts light or shadow on y, x causes y to be lit or in shadow. | 1) quăng, ném, liệng, thả 2) lột, tuột, mất, bỏ, thay 3) đẻ non; rụng 4) đúc, nấu chảy, đổ khuôn (để đúc) 5) cộng lại, gộp lại, tính 6) phân đóng vai (một vở kịch) 7) thải, loại ra 8) đưa (mắt nhìn) 9) đánh gục, đánh ngã (trong cuộc đấu vật); thắng được (kiện)
+casually#adverb | If something is done casually, it is done in a casual way. | 1) tình cờ, ngẫu nhiên 2) thất thường
+catalog#noun | A catalog is a list of items. | 
+catalogue#noun | A catalogue is a list of items. | 1) bản liệt kê mục lục
+catalyst#noun | A substance that makes a chemical reaction happen faster. The catalyst is not changed by the process and can be used again. | 1) vật xúc tác, chất xúc tác
+catastrophic#adjective | If something is catastrophic, it involves or causes a sudden great damage to something. | 1) thảm hoạ, thê thảm
+catchy#adjective | Something that is catchy, such as a song, immediately catches attention and is very memorable. | 1) hấp dẫn, lôi cuốn, quyến rũ 2) dễ nhớ, dễ thuộc (bài hát…) 3) đánh lừa, cho vào bẫy, quỷ quyệt 4) từng hồi, từng cơn (gió)
+categorization#noun | Categorization is the action of placing things into groups or categories. | 
+categorisation#noun | Categorisation is the action of placing things into groups or categories. | 
+catering#noun | A catering is the business of providing food and related services at an event. | 
+cathedral#noun | A church where a bishop is based. | 1) nhà thờ chính tòa; nhà thờ lớn
+cause#noun | A cause is what leads to something happening. | 1) nguyên nhân, nguyên do, căn nguyên 2) lẽ, cớ, lý do, động cơ 3) việc kiện, việc tố tụng 4) mục tiêu, mục đích 5) sự nghiệp, đại nghĩa, chính nghĩa
+cellar#noun | A cellar is a room to store things. | 1) hầm chứa (thức ăn, rượu…) 2) hầm rượu ((cũng) wine cellar) kho rượu cất dưới hầm
+cellist#noun | A cellist is someone who plays the cello. | 1) người chơi viôlôngxen, người chơi xelô
+cello#noun | A cello is a stringed instrument in the violin family, larger than a viola but smaller than a double bass. | 1) đàn viôlôngxen, xelô
+cemetery#noun | A place where dead people are buried; a place for graves. | 1) nghĩa trang, nghĩa địa
+challenge#verb | If you challenge somebody, you give them something very difficult to do. | 1) hô "đứng lại (lính đứng gác) 2) thách, thách thức 3) không thừa nhận 4) khước từ 5) đòi hỏi, yêu cầu
+chaotic#adjective | Someone or something that is chaotic is unpredictable. | 1) hỗn độn, hỗn loạn, lộn xộn
+characteristic#adjective | A thing has a characteristic trait if it is typical for its group. | 1) riêng, riêng biệt, đặc thù, đặc trưng
+charming#adjective | If a person is charming, they are very pleasant or charismatic | 1) đẹp, duyên dáng, yêu kiều; có sức quyến rũ, làm say mê, làm mê mẩn
+chase#verb | If you chase something, you go after it quickly. | 1) săn, săn đuổi 2) đuổi, xua đuổi 3) chạm, trổ, khắc (kim loại) 4) gắn, đính 5) tiện, ren (răng, đinh ốc)
+checkpoint#noun | A checkpoint is a place along a road where travellers are stopped for inspection. | 1) trạm kiểm soát 2) điểm kiểm tra, điểm đánh dấu
+cheeky#adjective | If a person is cheeky, they show a lack of respect in a way that is considered amusing. | 1) táo tợn, cả gan, mặt dạn mày dày, trơ tráo, không biết xấu hổ 2) vô lễ, hỗn xược
+cheerfully#adverb | If someone is doing something cheerfully, they are doing it in a cheerful way. | 1) vui vẻ, phấn khởi
+cheerfulness#noun | The cheerfulness of a person is how cheerful they are. | 1) sự hoan hỉ, sự hân hoan, sự vui mừng, sự phấn khởi 2) sự vui mắt, sự vui vẻ 3) sự vui lòng, sự sẵn lòng, sự không miễn cưỡng
+cherished#adjective | If something is cherished, it is considered to be important. | 
+cherry#noun | A cherry is a roundish small piece of fruit with a core inside. Its color varies from pale yellow to red or purple and even nearly | 1) quả anh đào 2) cây anh đào 3) gỗ anh đào 4) màu đỏ anh đào 5) chữ trinh
+chew#verb | If you chew something, you cut it up with your teeth. | 1) nhai 2) ngẫm nghĩ, nghiền ngẫm nghĩ tới nghĩ lui
+chief#noun | A leader or respected elder in a tribe. | 1) thủ lĩnh, lãnh tụ 2) người đứng đầu; trưởng 3) ông sếp, ông chủ
+childish#adjective | If you are childish, you act like a small child. | 1) của trẻ con; như trẻ con, hợp với trẻ con 2) ngây ngô, trẻ con
+chimney#noun | A chimney is a column that is built into a fireplace and onto a house to let off the pollution and smoke made by a fire in the fir | 1) ống khói 2) lò sưởi 3) thông phong đèn, bóng đèn 4) miệng (núi lửa) 5) khe núi, hẽm (núi)
+chip#noun | A small piece that is broken off of a larger object. | 1) vỏ bào, vỏ tiện, mạt giũa 2) chỗ sức, chỗ mẻ 3) mảnh vỡ 4) khoanh mỏng, lát mỏng (quả, khoai tây…) 5) (thông tục) khoai tây rán 6) tiền 7) thẻ (để đánh bạc) 8) nan (để đan rổ, đan mũ) 9) miếng khoèo, miếng ngáng chân (đấu vật)
+chop#verb | If you chop something, you cut it using quick downward movements. | 1) chặt, đốn, bổ, chẻ 2) nói đứt đoạn, nói nhát gừng 3) chặt nhỏ, băm nhỏ 4) bổ, chặt 5) thay đổi luôn luôn, dao động, không kiến định 6) đổi chiều thình lình, trở thình lình (gió) 7) vỗ bập bềnh (sóng biển)
+circumstance#noun | The circumstances surrounding an action or event includes all the information that helps you understand the action or event. | 1) hoàn cảnh, trường hợp, tình huống 2) sự kiện, sự việc, chi tiết 3) nghi thức, nghi lễ
+clam#noun | A clam is a type of shellfish with a hard shell and a small opening that allows the flow of nutrients in and out of it. | 1) con trai (Bắc-Mỹ) 2) (thông tục) người kín đáo 3) người khó gần, người không thích giao thiệp, người sống cô độc 4) một đô-la
+clap#verb | To clap is to make a noise by hitting the palms of your hands together. | 1) vỗ 2) vỗ tay (hoan hô ai) 3) đặt mạnh, ấn mạnh; đặt nhanh, ấn nhanh; đánh 4) vỗ tay 5) vỗ (cánh) 6) đóng sập vào
