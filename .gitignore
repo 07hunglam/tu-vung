@@ -1,5 +1,5 @@
 # Tiến độ học riêng trên máy
-progress.json*
+progress.*
 # Sinh ra từ build_web.py
 dist/
 # Khóa và liên kết Vercel
