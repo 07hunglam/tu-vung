@@ -30,6 +30,6 @@ node test_account.js
 
 Xem trang "Nguồn và giấy phép" trong app.
 
-## Còn dở
+## Ẩn bộ từ
 
-Hai bộ NAWL và BSL đang ẩn trên bản web vì nghĩa còn sai lẻ tẻ. Rà xong thì bỏ khỏi `HIDDEN` và thêm tên vào `LICENSE` trong `build_web.py`.
+Muốn ẩn một bộ từ trên bản web thì thêm id của nó vào `HIDDEN` trong `build_web.py`. NAWL và BSL đã được rà hết nghĩa ngày 23/12/2026 và đang hiện.

@@ -5370,3 +5370,815 @@ scramble n sự tranh giành, chen lấn; sự vội vã, hối hả
 organizational a thuộc tổ chức, về mặt tổ chức
 axiomatic a hiển nhiên; thuộc tiên đề
 acrobatic a thuộc nhào lộn, uốn dẻo
+collective a tập thể, chung // Done or shared by all the members of a group.
+computation n sự tính toán // The act or process of calculating something.
+goodness n lòng tốt; sự tốt lành
+historically adverb về mặt lịch sử; trong lịch sử
+importantly adverb điều quan trọng là; một cách quan trọng
+interestingly adverb điều thú vị là; một cách thú vị
+machinery n máy móc (nói chung)
+marker n vật đánh dấu, dấu hiệu nhận biết; bút lông // Something that shows where something is, or a sign that something exists.
+meaningful a có ý nghĩa, đáng kể // Having a clear or important meaning.
+namely adverb cụ thể là, đó là
+neat a gọn gàng, ngăn nắp
+outer a bên ngoài, phía ngoài
+partially adverb một phần, không hoàn toàn
+photographic a thuộc nhiếp ảnh, bằng ảnh chụp // Related to photography, or made by it.
+planner n người lập kế hoạch; sổ kế hoạch
+problematic a có vấn đề, gây rắc rối
+realism n tính chân thực, chủ nghĩa hiện thực; óc thực tế
+ruler n thước kẻ; người cai trị // A flat tool for measuring and drawing straight lines; also, a person who leads a country.
+sexuality n tính dục; xu hướng tính dục
+sometime a trước đây (từng giữ chức) // Used to describe a job or position that a person had in the past.
+backward adverb về phía sau; theo chiều ngược
+bang n tiếng nổ, tiếng đập mạnh
+clever a thông minh, khéo léo
+clip n cái kẹp, cái ghim; đoạn phim ngắn
+commentary n bài bình luận, lời bình luận
+comparable a tương đương, có thể so sánh được
+complication n sự phức tạp, rắc rối; biến chứng
+connector n đầu nối; từ nối // Something that joins two things together.
+container n đồ chứa, hộp đựng; container
+correction n sự sửa lỗi, sự hiệu chỉnh
+correctly adverb đúng, chính xác
+detection n sự phát hiện
+developmental a thuộc sự phát triển
+economically adverb về mặt kinh tế; một cách tiết kiệm
+flip n cú lật, cú hất nhanh; cú lộn nhào
+individually adverb riêng lẻ, từng cái một
+inequality n sự bất bình đẳng
+influential a có ảnh hưởng lớn
+instability n sự bất ổn, tính không ổn định
+intensity n cường độ, độ mạnh
+lump n cục, tảng; khối u, chỗ sưng
+nest n tổ (chim, côn trùng)
+occurrence n sự xảy ra; việc xảy ra
+physically adverb về thể chất; về mặt vật lý
+presume v cho là, giả định
+processor n bộ xử lý; máy chế biến
+progression n sự tiến triển
+progressive a tiến bộ; tăng dần
+pronounce v phát âm; tuyên bố
+purely adverb hoàn toàn, chỉ là
+reactive a dễ phản ứng; mang tính phản ứng, bị động
+reliability n độ tin cậy
+resistant a kháng lại, chống lại; có sức chịu
+rope n dây thừng
+selective a có chọn lọc; kén chọn // Careful in choosing only certain people or things.
+unstable a không ổn định, dễ thay đổi
+variability n tính biến thiên, mức độ biến đổi
+variance n phương sai; sự khác biệt, chênh lệch
+variant n biến thể // Something that is slightly different from other things of the same type.
+wisdom n sự khôn ngoan, trí tuệ
+accelerate v tăng tốc; đẩy nhanh
+accumulation n sự tích lũy, sự tích tụ // An amount of something that has built up over time.
+accuracy n độ chính xác
+adolescent n thanh thiếu niên (tuổi dậy thì)
+affirm v khẳng định, xác nhận // To say firmly that something is true.
+alien n người nước ngoài; người ngoài hành tinh // A person who is not a citizen of the country they are in; also, a creature from another world.
+allocation n sự phân bổ; phần được phân bổ
+approximation n giá trị gần đúng, sự xấp xỉ // A number or amount that is almost correct, but not exact.
+atom n nguyên tử
+bacterial a thuộc vi khuẩn, do vi khuẩn
+colony n thuộc địa; đàn, khuẩn lạc // A country controlled by another country; also, a group of the same animals or bacteria living together.
+composer n nhà soạn nhạc
+compensate v bù đắp, bồi thường
+conceptual a thuộc khái niệm
+conduction n sự dẫn (nhiệt, điện)
+constrain v hạn chế, gò bó // To limit what someone or something can do.
+continent n châu lục, lục địa // One of the large areas of land on Earth, such as Asia, Africa or Europe.
+correspondence n thư từ, sự trao đổi thư từ; sự tương ứng // Letters or emails that people send to each other; also, a close match between two things.
+crystal n tinh thể; pha lê // A solid whose atoms are arranged in a regular pattern, such as salt or ice.
+demonstrator n người biểu tình; người trình diễn sản phẩm // A person who takes part in a public protest, or who shows how something works.
+derivative a bắt chước, thiếu độc đáo; phái sinh
+dictate v đọc cho viết; ra lệnh, áp đặt
+dimensional a thuộc chiều, thuộc kích thước
+discharge v thải ra, phóng ra; cho ra viện, cho xuất ngũ
+dose n liều, liều lượng
+drift n sự trôi dạt; xu hướng thay đổi dần // A slow movement or a gradual change from one place or state to another.
+elevation n độ cao (so với mực nước biển)
+elimination n sự loại bỏ, sự loại trừ
+emit v phát ra, thải ra
+enforcement n sự thực thi, sự cưỡng chế (luật)
+evolutionary a thuộc sự tiến hóa
+explicit a rõ ràng, tường minh
+explicitly adverb một cách rõ ràng, tường minh
+fertility n khả năng sinh sản; độ màu mỡ
+fiber n sợi; chất xơ
+flexibility n sự linh hoạt; tính dẻo // The ability to change easily to suit new conditions, or to bend without breaking.
+formulation n sự xây dựng, cách trình bày (ý tưởng); công thức pha chế
+grasp v nắm chặt; hiểu rõ
+gravity n trọng lực, lực hấp dẫn; tính nghiêm trọng
+hip n hông
+immune a miễn dịch; được miễn
+inevitably adverb không thể tránh khỏi, tất yếu // In a way that cannot be avoided.
+initiate v khởi xướng, bắt đầu
+initiation n sự khởi đầu; lễ kết nạp
+intervene v can thiệp // To get involved in a situation in order to change or stop it.
+justification n lý do chính đáng, sự biện minh
+liable a chịu trách nhiệm pháp lý; dễ bị
+migrate v di cư; di chuyển
+morality n đạo đức, luân lý
+mortality n tỷ lệ tử vong; sự hữu tử (ai cũng phải chết) // The number of deaths in a group or period; also, the fact that everyone must die.
+occupation n nghề nghiệp; sự chiếm đóng
+oral a bằng lời nói; thuộc miệng
+powder n bột
+prediction n sự dự đoán, lời dự đoán
+publish v xuất bản, công bố // To make a book, article or other work available to the public.
+puzzle n câu đố, trò chơi giải đố; điều khó hiểu
+quantitative a định lượng
+randomly adverb một cách ngẫu nhiên
+rationality n tính hợp lý, lý tính
+reconstruct v tái dựng, xây dựng lại
+reproduction n sự sinh sản; sự sao chép
+republic n nước cộng hòa // A country whose leaders are elected by the people and which has no king or queen.
+rhythm n nhịp điệu // A regular, repeated pattern of sounds or movements.
+sensitivity n độ nhạy; sự nhạy cảm
+sin n tội lỗi
+statistical a thuộc thống kê
+statistically adverb về mặt thống kê
+statistics n số liệu thống kê; môn thống kê
+substitution n sự thay thế
+theorist n nhà lý thuyết
+transmission n sự truyền, sự lây truyền
+transmit v truyền, phát; lây truyền
+treaty n hiệp ước
+validity n tính hợp lệ, giá trị; tính đúng đắn // How correct, reasonable or legally acceptable something is.
+weave v dệt, đan
+adjacent a liền kề, sát bên // Next to something, with nothing in between.
+ancestor n tổ tiên
+arrow n mũi tên
+auction n cuộc đấu giá
+autonomy n quyền tự chủ, sự tự trị
+biologist n nhà sinh vật học
+bubble n bong bóng, bọt
+bundle n bó, gói
+censor n người kiểm duyệt // A person who checks books, films or letters and removes parts that are not allowed.
+clay n đất sét
+compact a nhỏ gọn; đặc, chắc
+comparative a mang tính so sánh; tương đối
+contrary a trái ngược
+critique n bài phê bình, bài phản biện // A careful judgment of the good and bad points of a work or idea.
+deficiency n sự thiếu hụt
+dependence n sự phụ thuộc
+diagnosis n sự chẩn đoán, kết quả chẩn đoán
+diagram n sơ đồ, biểu đồ
+diary n nhật ký
+differentiate v phân biệt // To see or show how two things are different.
+differentiation n sự phân biệt; sự biệt hóa; phép lấy đạo hàm // The act of showing how things are different; in maths, the process of finding a derivative.
+dioxide n đioxit
+disadvantage n sự bất lợi, điểm bất lợi
+displacement n sự dịch chuyển; sự di dời
+domain n lĩnh vực, phạm vi; tên miền
+donor n người hiến tặng, nhà tài trợ
+emperor n hoàng đế
+empirical a thực nghiệm, dựa trên quan sát
+entity n thực thể
+ethics n đạo đức; đạo đức học
+forum n diễn đàn
+fracture n chỗ gãy, vết nứt
+fringe n tua rua; rìa; tóc mái // A decorative border of hanging threads; also, the outer edge of something.
+gauge n đồng hồ đo, thước đo
+gut n ruột; bụng
+harvest n vụ thu hoạch, sự thu hoạch
+hierarchy n hệ thống cấp bậc, thứ bậc // A system in which people or things are arranged from the highest level to the lowest.
+hormone n hoóc-môn, nội tiết tố
+hydrogen n hydro
+implicit a ngầm, ẩn ý
+incidence n tỷ lệ mắc, tần suất xảy ra
+incline n dốc, mặt nghiêng
+indifference n sự thờ ơ, dửng dưng
+interface n giao diện
+inhibition n sự ức chế; sự e dè // The act of slowing or stopping a process; also, a feeling that makes you too shy to do something.
+insect n côn trùng
+invade v xâm lược, xâm chiếm // To enter a place with an army in order to take control of it.
+leaf n lá cây
+lever n đòn bẩy; cần gạt // A bar resting on a fixed point, used to lift or move something; also, a handle that controls a machine.
+linguistic a thuộc ngôn ngữ
+magnitude n độ lớn, tầm quan trọng
+manuscript n bản thảo; bản viết tay
+metaphor n phép ẩn dụ
+minimal a tối thiểu, rất ít
+momentum n đà; động lượng
+monetary a thuộc tiền tệ
+norm n chuẩn mực; điều bình thường
+overhead a trên đầu, trên cao; (chi phí) chung, gián tiếp // Above your head; also, used of the regular costs of running a business.
+overlap v chồng lên nhau, trùng nhau
+peripheral a ngoại vi; thứ yếu
+plural a số nhiều
+polar a thuộc cực, vùng cực; phân cực
+poster n áp phích
+predator n động vật ăn thịt, kẻ săn mồi
+prevalence n sự phổ biến; tỷ lệ hiện mắc // How common something is in a place or group at a certain time.
+prey n con mồi
+primitive a nguyên thủy, thô sơ
+protocol n giao thức; quy trình chuẩn; nghi thức
+realm n lĩnh vực; vương quốc // An area of activity, interest or knowledge; also, a kingdom.
+regression n sự thoái lui; hồi quy (thống kê)
+rehabilitation n sự phục hồi chức năng; sự cải tạo
+robot n rô-bốt // A machine that can do tasks automatically, often controlled by a computer.
+rotation n sự quay; sự luân phiên
+shallow a nông, cạn; hời hợt
+simulate v mô phỏng; giả vờ
+span n khoảng (thời gian, cách); nhịp (cầu) // The length of something from one end to the other, or the time it lasts.
+spectrum n quang phổ; phạm vi, dải // A complete range of colours, ideas or other things.
+stance n lập trường, quan điểm; tư thế đứng // An attitude or opinion that someone states publicly; also, the way someone stands.
+stimulus n tác nhân kích thích; sự kích thích
+surgeon n bác sĩ phẫu thuật
+threshold n ngưỡng; ngưỡng cửa // The level at which something starts to happen; also, the floor of a doorway.
+transcription n sự phiên âm; bản chép lại; sự phiên mã
+undermine v làm suy yếu, phá hoại ngầm
+upward adverb hướng lên, lên trên
+utilize v sử dụng, tận dụng
+utterance n lời nói, phát ngôn
+vertical a thẳng đứng, dọc
+viable a khả thi; có thể sống được
+abdominal a thuộc bụng // Relating to the abdomen, the part of the body below the chest.
+aggregate n tổng số, tổng thể
+antibiotic a kháng sinh
+antibody n kháng thể
+arbitrary a tùy tiện, tùy ý
+composite a tổng hợp, ghép nhiều phần // Made of several different parts or materials.
+converge v hội tụ, tụ lại
+convergence n sự hội tụ
+cue n tín hiệu, sự ra hiệu
+cylinder n hình trụ; xi lanh
+delta n châu thổ; chữ delta // An area of low land where a river splits into smaller rivers before the sea; also, the fourth letter of the Greek alphabet.
+deviation n độ lệch; sự chệch hướng
+differential a khác biệt, chênh lệch; vi phân
+diffusion n sự khuếch tán; sự lan truyền
+dilute v pha loãng; làm yếu đi
+dominance n sự thống trị, ưu thế
+enzyme n enzym // A protein that speeds up a chemical reaction in living things.
+hawk n diều hâu
+inferior a kém hơn, thấp kém
+lateral a ở bên, phía bên // Relating to the side of something.
+motif n họa tiết; mô-típ
+multinational a đa quốc gia
+mutation n đột biến // A change in the genes of a living thing.
+node n nút, điểm nút
+nucleus n hạt nhân; nhân tế bào
+onset n sự khởi phát, lúc bắt đầu (thường là điều xấu)
+optimal a tối ưu
+overview n cái nhìn tổng quan
+par n mức ngang bằng, mức chuẩn
+paradigm n mô hình tư duy, hệ hình
+pest n loài gây hại // An insect or animal that damages crops or annoys people.
+pesticide n thuốc trừ sâu
+plantation n đồn điền
+precipitate v làm xảy ra đột ngột, thúc đẩy nhanh; kết tủa
+precipitation n lượng mưa, giáng thủy; sự kết tủa
+quantum n lượng tử
+replicate v lặp lại, tái tạo; nhân bản
+replication n sự lặp lại, sự nhân bản
+reservoir n hồ chứa nước; nguồn dự trữ
+scripture n kinh sách, thánh thư (của một tôn giáo); Kinh Thánh
+sediment n trầm tích, cặn lắng
+semantic a thuộc ngữ nghĩa
+surgical a thuộc phẫu thuật
+susceptible a dễ bị ảnh hưởng, dễ mắc // Easily affected or harmed by something.
+temporal a thuộc thời gian
+thermal a thuộc nhiệt
+tolerance n sự khoan dung; sức chịu đựng, khả năng dung nạp
+turbulent a hỗn loạn, biến động // Full of sudden change, confusion or disorder.
+urine n nước tiểu // The liquid waste that leaves your body when you go to the toilet.
+whereby adverb mà theo đó, nhờ đó
+binary a nhị phân; gồm hai phần
+chromosome n nhiễm sắc thể
+contour n đường nét, đường viền; đường đồng mức
+deflection n sự lệch hướng, độ lệch
+dialect n phương ngữ
+epidemiology n dịch tễ học
+facet n khía cạnh, mặt
+finite a hữu hạn, có hạn
+flux n sự thay đổi liên tục; thông lượng; chất trợ hàn // Continuous change; in physics, the rate at which something flows through an area.
+friction n ma sát; sự xích mích
+invert v đảo ngược, lật ngược
+irrigation n sự tưới tiêu // The supply of water to land so that crops can grow.
+locus n vị trí, địa điểm; quỹ tích; locus gen
+mole n chuột chũi; nốt ruồi; mol (hóa học) // A small animal that digs underground; a small dark mark on the skin; in chemistry, a unit for the amount of a substance.
+notation n hệ ký hiệu // A system of signs or symbols used in maths, music or science.
+novice n người mới học, người chưa có kinh nghiệm
+partition n vách ngăn; sự phân chia
+radius n bán kính
+receptor n thụ thể // A protein on or inside a cell that detects a signal and makes the cell respond.
+secrete v tiết ra
+sensory a thuộc giác quan
+terminology n hệ thống thuật ngữ
+transcribe v chép lại, phiên âm
+vector n vectơ; vật trung gian truyền bệnh // A quantity with both size and direction; in biology, an animal that carries a disease.
+yeast n men (làm bánh, rượu) // A type of fungus used in making bread, beer and wine.
+confound v làm bối rối; gây nhiễu (kết quả)
+dissertation n luận văn, luận án // A long piece of writing on a subject, done as part of a university degree.
+entrant n người tham gia, thí sinh; người mới vào
+fetal a thuộc bào thai
+gradient n độ dốc; gradien
+grammatical a thuộc ngữ pháp; đúng ngữ pháp
+infinity n vô cực, sự vô tận // A number or space that has no end or limit.
+longitudinal a theo chiều dọc; (nghiên cứu) dài hạn
+morphological a thuộc hình thái học
+neural a thuộc thần kinh
+null a vô hiệu; bằng không, rỗng
+primer n sách nhập môn; sơn lót; đoạn mồi (ADN) // A book that teaches the basics of a subject; also, a first coat of paint.
+trajectory n quỹ đạo; chiều hướng phát triển
+transparency n tính minh bạch; độ trong suốt
+watershed n bước ngoặt; đường phân thủy, lưu vực
+algebra n đại số
+amplitude n biên độ // The size of a vibration or wave, measured from its middle point.
+cortex n vỏ não; lớp vỏ
+inversion n sự đảo ngược
+lexical a thuộc từ vựng
+postgraduate n học viên sau đại học
+aerosol n bình xịt; sol khí
+calculus n giải tích, vi tích phân
+capillary n mao mạch // One of the smallest tubes that carry blood in the body.
+congruent a bằng nhau (hình học); phù hợp, tương thích
+denominator n mẫu số
+equivalence n sự tương đương
+helix n đường xoắn ốc
+splice n chỗ nối, mối ghép
+descriptor n từ mô tả, mục mô tả
+volition n ý chí, sự tự nguyện
+mid a ở giữa
+airplane n máy bay
+artwork n tác phẩm nghệ thuật; phần hình minh họa
+halfway adverb ở giữa chừng, nửa đường
+homework n bài tập về nhà
+layout n bố cục, cách bố trí
+pathway n lối đi; con đường, lộ trình
+uplift n sự nâng lên; sự khích lệ // The act of raising something; also, a feeling of more hope or happiness.
+widespread a phổ biến rộng rãi, lan rộng
+neo n mới, tân (tiền tố)
+sub n tàu ngầm; người thay thế, cầu thủ dự bị // Short for submarine or substitute.
+identical a giống hệt // Exactly the same.
+lease v thuê, cho thuê (theo hợp đồng) // To rent property or equipment under a contract, or to let someone rent it.
+maturity n sự trưởng thành; kỳ đáo hạn // The state of being fully grown; in finance, the date when a loan or bond must be paid.
+depreciation n sự mất giá; khấu hao
+euro n đồng euro // The money used in many countries of the European Union.
+valuation n sự định giá, giá trị ước tính
+payable a phải trả, đến hạn trả // Needing to be paid, or able to be paid.
+volatility n sự biến động mạnh, tính bất ổn // How quickly and suddenly something changes, such as prices.
+retailer n nhà bán lẻ
+creditor n chủ nợ // A person or organization that is owed money.
+surplus n thặng dư, số dư thừa
+disclosure n sự tiết lộ, sự công bố thông tin
+leverage n đòn bẩy (tài chính); sức ảnh hưởng // The power to influence people or situations; in finance, the use of borrowed money to try to increase profit.
+broker n người môi giới
+internet n mạng Internet // The worldwide computer network that people use to find and share information.
+beta n chữ beta; bản thử nghiệm // The second letter of the Greek alphabet; also, a test version of software.
+liquidity n tính thanh khoản // How easily something can be turned into cash.
+regulator n cơ quan quản lý; bộ điều chỉnh // A person or organization that makes sure an industry follows the rules; also, a device that controls something.
+trader n thương nhân; người giao dịch (chứng khoán)
+monopoly n sự độc quyền; công ty độc quyền
+borrower n người vay
+coefficient n hệ số
+receipt n biên lai, hóa đơn; sự nhận được
+infrastructure n cơ sở hạ tầng
+disclose v tiết lộ, công bố
+stakeholder n bên liên quan // A person or group that is affected by, or has an interest in, a business or project.
+debtor n con nợ, người mắc nợ
+governance n sự quản trị
+benchmark n chuẩn so sánh, điểm chuẩn
+restructure v tái cơ cấu
+arbitrage n kinh doanh chênh lệch giá // Buying something in one market and selling it in another at the same time to profit from the price difference.
+acceptance n sự chấp nhận
+airport n sân bay
+defendant n bị cáo, bị đơn
+commerce n thương mại // The activity of buying and selling goods and services.
+founder n người sáng lập
+warrant n lệnh, trát (của tòa); giấy bảo đảm // An official document that allows someone to do something, such as the police to search a house.
+tenant n người thuê nhà
+diversify v đa dạng hóa
+businessman n doanh nhân
+taxation n sự đánh thuế, thuế khóa
+plaintiff n nguyên đơn
+tariff n thuế quan; biểu giá
+operational a thuộc vận hành; đang hoạt động
+consolidate v hợp nhất; củng cố
+taxable a phải chịu thuế
+completion n sự hoàn thành
+subordinate a cấp dưới; thứ yếu, phụ
+pledge n lời cam kết
+ministry n bộ (của chính phủ)
+guidance n sự hướng dẫn, sự chỉ dẫn
+violation n sự vi phạm
+quarterly a hàng quý
+payroll n bảng lương; quỹ lương
+warehouse n nhà kho
+sole a duy nhất
+notably adverb đặc biệt là, đáng chú ý là
+goodwill n thiện chí; lợi thế thương mại // A friendly and helpful attitude; in business, the extra value a company has because of its good name.
+insider n người trong cuộc, người nội bộ
+accordance n sự phù hợp (in accordance with: theo đúng) // Used in "in accordance with", which means following a rule or someone's wishes.
+parliamentary a thuộc nghị viện
+charter n hiến chương, điều lệ; sự thuê bao (tàu, máy bay) // An official document that states the rights or aims of an organization; also, the hiring of a ship or plane.
+vulnerable a dễ bị tổn thương, dễ bị tấn công
+lessee n bên thuê, người thuê
+bust n tượng bán thân; giai đoạn suy sụp, vỡ nợ // A statue of a person's head and shoulders; also, a period when the economy suddenly fails.
+successor n người kế nhiệm
+exempt a được miễn
+deduct v khấu trừ, trừ đi
+electoral a thuộc bầu cử
+counterpart n người (vật) tương ứng, người đồng cấp // A person or thing that has the same job or purpose as another in a different place.
+repayment n sự trả nợ, khoản hoàn trả // The act of paying back money, or the amount that is paid back.
+marketplace n thị trường; khu chợ // The world of buying and selling; also, an open area where a market is held.
+ongoing a đang diễn ra
+hostile a thù địch
+efficiently adverb một cách hiệu quả
+mandate n sự ủy quyền, sự ủy nhiệm; mệnh lệnh // The authority that voters or an organization give someone to do something; also, an official order.
+merchant n thương gia, nhà buôn
+developer n nhà phát triển (phần mềm); nhà đầu tư bất động sản
+gamble v đánh bạc; liều lĩnh, đánh cược
+amend v sửa đổi, bổ sung (luật, văn bản)
+expiration n sự hết hạn
+exit v thoát ra, rời khỏi
+fare n tiền vé (xe, tàu, máy bay)
+scrap n mẩu vụn; phế liệu
+uncertain a không chắc chắn
+terror n nỗi kinh hoàng; sự khủng bố
+quota n hạn ngạch, chỉ tiêu
+trustee n người được ủy thác quản lý tài sản; ủy viên quản trị // A person who is given legal control of money or property for someone else.
+frontier n biên giới; giới hạn (hiểu biết)
+ambitious a tham vọng, có hoài bão // Having a strong wish to be successful; also, needing a lot of effort to do.
+solely adverb chỉ, duy nhất
+lessor n bên cho thuê
+affiliate n công ty liên kết, chi nhánh
+statutory a theo luật định // Fixed or required by law.
+excessive a quá mức
+exporter n nhà xuất khẩu
+prosecutor n công tố viên
+slump v sụt giảm mạnh; ngồi sụp xuống // To fall suddenly in price, value or number; also, to sit down heavily.
+lag n độ trễ, sự chậm trễ // A delay between two events.
+volatile a dễ biến động, bất ổn; dễ bay hơi // Likely to change suddenly and without warning.
+sack n bao tải; (the sack) sự sa thải
+capitalist a tư bản chủ nghĩa
+unfair a không công bằng, bất công
+inter v chôn cất, mai táng
+elite a ưu tú, tinh hoa
+exemption n sự miễn trừ, sự được miễn
+deploy v triển khai // To move soldiers or equipment into position; also, to put a system into use.
+contingent n nhóm đại diện; đội quân đóng góp // A group of people who represent a place or organization, or a group of soldiers that is part of a larger force.
+nonetheless adverb tuy nhiên, dù vậy
+fax n bản fax; máy fax
+ballot n lá phiếu; sự bỏ phiếu kín
+treasury n ngân khố; bộ tài chính
+militant a hiếu chiến, đấu tranh quyết liệt
+curb n lề đường; sự kiềm chế // The raised edge between a sidewalk and a road; also, a limit on something.
+verify v xác minh, kiểm chứng
+devise v nghĩ ra, sáng chế
+inspector n thanh tra viên // An official whose job is to check that things are done correctly.
+incremental a tăng dần từng bước
+fighter n võ sĩ, chiến binh; máy bay chiến đấu
+timely a kịp thời, đúng lúc // Happening at the right moment.
+wholesale n sự bán sỉ, bán buôn
+tangible a hữu hình; rõ ràng, cụ thể
+contingency n tình huống bất ngờ, sự dự phòng
+recipient n người nhận
+judicial a thuộc tư pháp, thuộc tòa án
+certainty n sự chắc chắn
+administrator n quản trị viên, người quản lý
+integrity n tính chính trực; tính toàn vẹn
+handful n một nắm; một số ít
+bidder n người trả giá, bên dự thầu
+respective a tương ứng, riêng của từng cái
+odds n khả năng xảy ra; tỷ lệ cược // How likely it is that something will happen.
+redemption n sự chuộc lỗi; sự mua lại, sự hoàn trả (trái phiếu) // The act of being saved from evil; in finance, the act of paying back a bond or exchanging something for money.
+depreciate v mất giá, giảm giá trị; khấu hao (tài sản)
+digit n chữ số
+convenient a tiện lợi, thuận tiện
+jet n máy bay phản lực; tia (nước, khí) // A fast plane with powerful engines; also, a thin stream of liquid or gas forced through a small hole.
+invention n phát minh, sự sáng chế
+calendar n lịch // A set of pages or a chart that shows the days, weeks and months of a year.
+distress v làm đau khổ, làm lo buồn // To make someone feel very upset or worried.
+withhold v giữ lại, từ chối cung cấp
+thrive v phát triển mạnh
+equip v trang bị
+unveil v công bố, ra mắt // To show or announce something new to the public for the first time.
+diplomatic a thuộc ngoại giao; khéo léo, tế nhị
+battery n pin, ắc quy
+customize v tùy chỉnh
+formerly adverb trước đây
+halt v dừng lại, làm dừng lại
+commissioner n ủy viên; người đứng đầu cơ quan
+steer v lái; định hướng // To control the direction in which a vehicle, person or project goes.
+liquidation n sự thanh lý, sự phát mãi (tài sản)
+migrant n người di cư
+prescribe v kê đơn; quy định
+feasible a khả thi
+continuously adverb liên tục
+junk n đồ bỏ đi, đồ linh tinh
+leak n chỗ rò rỉ; sự rò rỉ // A hole that lets liquid or gas escape, or the act of secret information being made public.
+tier n tầng, bậc
+prosecute v truy tố, khởi tố
+clash v đụng độ, xung đột; không hợp nhau
+deter v ngăn cản, làm nản lòng
+prosecution n sự truy tố; bên công tố // The process of accusing someone of a crime in court; also, the lawyers who try to prove it.
+operative a có hiệu lực, đang hoạt động
+privatize v tư nhân hóa // To sell a company owned by the government to private owners.
+endure v chịu đựng; kéo dài
+doctrine n học thuyết, giáo lý
+distort v bóp méo, xuyên tạc
+triple a gấp ba; gồm ba phần // Three times as much, or having three parts.
+textile n vải dệt, hàng dệt // A type of cloth made by weaving or knitting.
+dislike v không thích
+alpha n chữ alpha // The first letter of the Greek alphabet.
+refine v tinh chế; cải tiến, trau chuốt // To make a substance pure, or to improve something by making small changes.
+deflation n sự giảm phát
+riot n cuộc bạo loạn
+drill n máy khoan; bài luyện tập, cuộc diễn tập // A tool for making holes; also, an exercise that you repeat to practise something.
+unusually adverb khác thường // In a way that is not usual, or more than is usual.
+veto n quyền phủ quyết
+instant n khoảnh khắc
+vest n áo gi-lê; áo ba lỗ
+beef n thịt bò
+combat n trận chiến, sự chiến đấu
+notify v thông báo
+centralize v tập trung hóa (quyền lực)
+basket n giỏ, rổ
+repeatedly adverb nhiều lần, lặp đi lặp lại
+creativity n sự sáng tạo
+controller n người kiểm soát; kiểm soát viên tài chính; tay cầm điều khiển
+bankrupt a phá sản
+discretion n quyền tự quyết; sự thận trọng, kín đáo
+endowment n khoản hiến tặng, quỹ hiến tặng // Money given to a school, hospital or other organization to provide it with an income.
+suburb n vùng ngoại ô
+logistics n hậu cần, logistics
+scarce a khan hiếm
+restraint n sự kiềm chế; sự hạn chế
+torture n sự tra tấn // The act of causing someone great pain, often to make them give information.
+crunch v nhai rau ráu; nghiền; xử lý (số liệu)
+receiver n ống nghe điện thoại; máy thu; người nhận // The part of a phone you hold to your ear; a device that picks up radio signals; also, a person who receives something.
+aversion n sự ác cảm, sự không thích // A strong dislike of something.
+mandatory a bắt buộc
+appetite n sự thèm ăn; sự ham muốn
+ceiling n trần nhà; mức trần
+skeptical a hoài nghi
+negligence n sự cẩu thả, sơ suất
+redeem v chuộc lại; đổi (phiếu, điểm); hoàn trả
+icon n biểu tượng
+loom n khung cửi
+uranium n uranium
+deductible a được khấu trừ
+postpone v hoãn lại // To move something to a later time.
+forge n lò rèn
+rig n giàn khoan; thiết bị chuyên dụng // Large equipment used for a special purpose, such as getting oil from the ground.
+accountable a chịu trách nhiệm (giải trình)
+analytical a có tính phân tích, có óc phân tích
+spy n gián điệp
+populist n người theo chủ nghĩa dân túy // A politician who claims to speak for ordinary people against the elite.
+unnecessary a không cần thiết
+contemplate v suy ngẫm, cân nhắc
+raid n cuộc đột kích
+diplomacy n ngoại giao; sự khéo léo trong giao tiếp
+liquidate v thanh lý (tài sản), giải thể
+collar n cổ áo; vòng cổ (chó, mèo)
+outperform v làm tốt hơn, vượt trội hơn
+promotional a mang tính quảng bá, khuyến mãi
+traveler n du khách, lữ khách
+entail v đòi hỏi, kéo theo
+compile v biên soạn, tổng hợp; biên dịch (mã nguồn)
+petition n đơn kiến nghị
+discretionary a tùy ý, tự quyết
+directive a mang tính chỉ đạo
+refusal n sự từ chối
+consortium n tập đoàn, liên danh (nhiều công ty)
+exploration n sự khám phá, sự thăm dò
+loser n người thua cuộc
+builder n thợ xây, nhà thầu xây dựng
+mainland n đất liền, đại lục
+peaceful a yên bình; hòa bình
+consistency n tính nhất quán
+unprecedented a chưa từng có
+declaration n lời tuyên bố, bản tuyên ngôn; tờ khai
+harsh a khắc nghiệt, gay gắt
+contend v cho rằng, khẳng định; cạnh tranh
+jointly adverb cùng nhau, chung
+spur v thúc đẩy, khích lệ
+anniversary n lễ kỷ niệm, ngày kỷ niệm
+packet n gói nhỏ; gói tin (mạng)
+omit v bỏ sót, lược bỏ
+prospectus n bản cáo bạch; tài liệu giới thiệu (trường, công ty)
+telecommunication n viễn thông
+exaggerate v phóng đại, cường điệu
+likewise adverb tương tự, cũng vậy
+rationale n cơ sở lý luận, lý do
+delegation n phái đoàn; sự ủy quyền // A group of people who represent an organization or country; also, the act of giving someone part of your work.
+arguably adverb có thể cho rằng // Used to say that something is probably true, although some people may disagree.
+casualty n thương vong, nạn nhân
+dot n dấu chấm, chấm nhỏ
+distinctive a đặc trưng, dễ nhận ra
+tort n hành vi trái luật (dân sự), sai phạm dân sự
+dip n chỗ trũng; sự giảm nhẹ; nước chấm // A low place; a small fall in amount; also, a sauce you put food into.
+competitiveness n năng lực cạnh tranh, tính cạnh tranh
+poison n chất độc
+outright a hoàn toàn, thẳng thừng
+bitter a đắng; cay đắng, gay gắt // Having a sharp taste like black coffee; also, angry and upset about something.
+enlargement n sự mở rộng
+hub n trung tâm, đầu mối // The central or most active part of something; also, the middle part of a wheel.
+trim v cắt tỉa; cắt giảm
+lesser a ít hơn, nhỏ hơn
+protester n người biểu tình // A person who takes part in a public protest.
+haul v kéo, lôi; chuyên chở
+bureaucrat n quan chức, công chức quan liêu
+dissolution n sự giải thể, sự giải tán
+subscribe v đăng ký (theo dõi, mua dài hạn)
+awkward a lúng túng, vụng về; khó xử // Not moving or speaking in a relaxed way; also, embarrassing or difficult to deal with.
+drift v trôi dạt // To move slowly on water or in the air, without control.
+insufficient a không đủ
+interference n sự can thiệp; sự nhiễu
+reorganization n sự tổ chức lại, sự cải tổ
+mitigate v giảm nhẹ, giảm thiểu
+spectacular a ngoạn mục
+insurgent n quân nổi dậy
+relevance n sự liên quan
+complement v bổ sung, bổ trợ cho
+setup n sự thiết lập, cách bố trí // The way that something is arranged or organized.
+baseline n mốc cơ sở, mức nền
+countryside n vùng nông thôn
+periodically adverb định kỳ, thỉnh thoảng
+kidnap v bắt cóc // To take someone away by force, often to demand money.
+dual a kép, đôi
+internally adverb bên trong, nội bộ
+empower v trao quyền
+oversight n sự sơ suất; sự giám sát // A mistake made because you did not notice something; also, the job of checking that work is done properly.
+renewable a tái tạo được; có thể gia hạn
+bilateral a song phương
+disagreement n sự bất đồng
+routinely adverb thường xuyên, theo lệ thường
+reprint n bản in lại
+fragile a dễ vỡ, mong manh
+crush v nghiền nát, đè bẹp
+breakthrough n bước đột phá // An important discovery or development.
+pan n chảo
+sensor n cảm biến
+hurdle n trở ngại; rào (điền kinh)
+insurgency n cuộc nổi dậy
+enlarge v mở rộng, phóng to
+dependency n sự phụ thuộc
+confidential a bảo mật, bí mật // Meant to be kept secret or private.
+perpetual a vĩnh viễn, không ngừng
+inability n sự không có khả năng
+pet n thú cưng
+analytic a có tính phân tích
+highway n đường cao tốc, quốc lộ
+inefficiency n sự kém hiệu quả
+greenhouse n nhà kính
+oust v lật đổ, hất cẳng
+thorough a kỹ lưỡng, triệt để
+outlay n khoản chi, chi phí ban đầu
+precious a quý giá
+restrictive a mang tính hạn chế
+horror n nỗi kinh hoàng
+asylum n sự tị nạn
+arbitration n sự phân xử bằng trọng tài
+furnish v trang bị đồ đạc; cung cấp
+consecutive a liên tiếp
+prototype n nguyên mẫu
+defensive a phòng thủ, phòng vệ
+unpaid a chưa trả tiền; không lương // Not yet paid; also, done without being paid.
+diligence n sự siêng năng; sự cẩn trọng
+composite n vật liệu tổng hợp, hợp phần // Something made of several different parts or materials.
+congressman n nghị sĩ quốc hội (Mỹ)
+meantime n khoảng thời gian chờ (in the meantime: trong lúc đó)
+ratify v phê chuẩn
+eventual a cuối cùng, rốt cuộc
+imbalance n sự mất cân bằng
+constructive a mang tính xây dựng
+smuggle v buôn lậu
+proclaim v tuyên bố, công bố
+audio n âm thanh
+commence v bắt đầu
+skeptic n người hoài nghi
+cheaply adverb với giá rẻ
+enrich v làm giàu, làm phong phú
+depositor n người gửi tiền
+cargo n hàng hóa (chở bằng tàu, máy bay)
+clout n tầm ảnh hưởng, quyền lực
+collectively adverb tập thể, gộp chung // Together, as a group.
+enhancement n sự nâng cao, sự cải tiến
+spill v làm đổ, tràn ra // To accidentally let liquid flow out of its container.
+census n cuộc điều tra dân số
+vow n lời thề
+cooperative a có tính hợp tác
+rigid a cứng; cứng nhắc
+milestone n cột mốc quan trọng
+optimum n mức tối ưu // The best or most suitable level or condition.
+expectancy n sự kỳ vọng (life expectancy: tuổi thọ trung bình) // The feeling that something is going to happen; "life expectancy" is how long people usually live.
+syndicate n tổ hợp công ty, nhóm hợp vốn
+sheer v ngoặt đột ngột, chệch hướng
+electorate n toàn bộ cử tri
+dissent n sự bất đồng quan điểm
+intrigue n mưu đồ, âm mưu
+brave a dũng cảm
+mar v làm hỏng, làm xấu đi
+restrain v kiềm chế, ngăn lại
+reportedly adverb theo như đưa tin, được cho là
+broaden v mở rộng
+negotiator n người đàm phán // A person who discusses something with others in order to reach an agreement.
+rape n tội hiếp dâm, sự cưỡng hiếp // The crime of forcing someone to have sex when they do not want to.
+rape v cưỡng hiếp // To force someone to have sex when they do not want to.
+deployment n sự triển khai
+intelligent a thông minh
+slim a mảnh mai, thon thả; mong manh (cơ hội)
+incomplete a chưa hoàn chỉnh, chưa đầy đủ
+dictatorship n chế độ độc tài
+fraudulent a gian lận, lừa đảo
+constituent a cấu thành // Forming a part of a whole.
+killer n kẻ giết người // A person or thing that kills.
+grave a nghiêm trọng
+contributor n người đóng góp; cộng tác viên (báo) // A person who gives money, help or ideas, or who writes for a newspaper or magazine.
+negotiable a có thể thương lượng
+reconstruction n sự tái thiết, sự xây dựng lại
+sadly adverb đáng buồn là; một cách buồn bã
+incorrect a không đúng, sai
+dismantle v tháo dỡ; dẹp bỏ dần
+reformist n người theo chủ trương cải cách
+imminent a sắp xảy ra
+editorial n bài xã luận
+unrelated a không liên quan
+clarity n sự rõ ràng
+rigorous a nghiêm ngặt, chặt chẽ
+specialization n sự chuyên môn hóa, chuyên ngành
+hungry a đói
+cleric n giáo sĩ
+archive n kho lưu trữ
+enthusiastic a nhiệt tình, hăng hái
+dismissal n sự sa thải; sự bác bỏ
+nationalize v quốc hữu hóa
+swiftly adverb nhanh chóng
+void a vô hiệu; trống rỗng
+confirmation n sự xác nhận // A statement or proof that something is true or definite.
+enforceable a có thể thi hành, có hiệu lực thi hành
+unsecured a không có tài sản bảo đảm; không được bảo mật // Used of a loan given without property as a guarantee; also, not made safe.
+seeker n người tìm kiếm
+impair v làm suy giảm
+prod v chọc, thúc; thúc giục
+liberalize v tự do hóa, nới lỏng // To make laws or rules less strict.
+bully n kẻ bắt nạt // A person who hurts or frightens weaker people.
+cancellation n sự hủy bỏ
+genocide n tội ác diệt chủng
+inconsistent a không nhất quán
+captain n đội trưởng; thuyền trưởng, cơ trưởng; đại úy // The leader of a team, or the person in charge of a ship or plane; also, an army officer.
+equate v đánh đồng, coi như nhau
+programmer n lập trình viên
+timber n gỗ xây dựng // Wood that is used for building.
+underpin v làm nền tảng cho, củng cố
+heir n người thừa kế
+brutal a tàn bạo, dã man
+outgoing a cởi mở, hướng ngoại; sắp mãn nhiệm
+intercept v chặn, đánh chặn
+dent n vết lõm
+confrontation n sự đối đầu
+reversal n sự đảo ngược
+bug n con bọ; lỗi phần mềm // A small insect; also, a mistake in a computer program.
+intensify v tăng cường, làm mạnh thêm
+reluctance n sự miễn cưỡng
+aviation n ngành hàng không
+confer v bàn bạc; trao tặng (bằng, danh hiệu)
+decimal n số thập phân // A number written with a point, such as 0.5 or 3.14.
+amongst p giữa, ở giữa // In the middle of, or included in, a group of people or things.
+industrialization n sự công nghiệp hoá // The process of developing industries in a country or area.
+politically adverb về mặt chính trị // In a way that relates to politics.
+contradiction n sự mâu thuẫn, sự trái ngược // A difference between two statements or facts that means they cannot both be true.
+correlation n sự tương quan // A relationship between two things that tend to change together.
+cyclic a tuần hoàn, theo chu kỳ // Happening again and again in the same order.
+economist n nhà kinh tế học // An expert who studies the economy.
+formally adverb chính thức // In an official or formal way.
+diagnose v chẩn đoán (bệnh) // To find out what illness or problem someone or something has.
+classification n sự phân loại // The act of putting things into groups based on what they have in common.
+horizontal a ngang, nằm ngang // Flat or level, going from side to side rather than up and down.
+infinite a vô hạn // Having no end or limit.
+missile n tên lửa // A weapon that flies through the air and explodes when it hits its target.
+media n phương tiện truyền thông // Television, newspapers, the internet and other ways of giving news and information to the public.
+nonlinear a phi tuyến // Not following a straight line; not changing at a constant rate.
+paradox n nghịch lý // A statement or situation that seems impossible because it contains two opposite facts.
+pragmatic a thực dụng // Dealing with problems in a practical way rather than by following ideas or theories.
+scholarship n học bổng // Money given to a student to help pay for their studies.
+subjective a chủ quan // Based on personal opinions and feelings rather than facts.
+synthesis n sự tổng hợp // The combination of different parts or ideas to form something new.
+liter n lít // A unit for measuring liquid, equal to 1,000 millilitres.
+metabolism n sự trao đổi chất // The chemical processes in living things that keep them alive.
+molecule n phân tử // The smallest unit of a substance that keeps its properties, made of two or more atoms.
+morphology n hình thái học // The study of the form and structure of words or living things.
+phosphate n photphat // A salt or ester of phosphoric acid, often used in fertilizers.
+phonological a (thuộc) âm vị học // Relating to the sound system of a language.
+potassium n kali // A soft, silvery metal with the symbol K, also needed by the body in small amounts.
+rainfall n lượng mưa // The amount of rain that falls in a place during a certain time.
+referendum n cuộc trưng cầu dân ý // A vote in which the people of a country decide on one important question.
+outsource v thuê ngoài // To pay another company to do work that was done inside your own company.
+privatization n sự tư nhân hoá, sự tư hữu hoá // The sale of a company owned by the government to private owners.
+supervisor n người giám sát // A person who is in charge of other workers and checks their work.
+sovereign a có chủ quyền // Independent and able to govern itself.
+caution n sự thận trọng, sự cẩn thận // Great care taken to avoid danger or mistakes.
+indirectly adverb gián tiếp // In a way that is not direct.
+slogan n khẩu hiệu // A short phrase that is easy to remember, used in advertising or politics.
+beverage n đồ uống // A drink, such as tea, juice or coffee.
+tunnel n đường hầm // A long passage under the ground or through a mountain.
+steam n hơi nước // The hot gas that water turns into when it boils.
+enthusiasm n sự hăng hái, sự nhiệt tình // A strong feeling of interest and enjoyment.
+statute n đạo luật // A law that has been formally passed and written down.
+communism n chủ nghĩa cộng sản // A political system in which property is owned by the community and everyone is meant to be equal.
+franc n đồng frăng (tiền Pháp, Bỉ, Thuỵ sĩ) // The unit of money in Switzerland, and in France and Belgium before the euro.
+fever n cơn sốt; bệnh sốt // A body temperature that is higher than normal because of illness.
+goat n con dê // An animal with horns and a beard, kept for its milk or meat.
+policymaker n người hoạch định chính sách // A person who helps decide the policies of a government or organization.

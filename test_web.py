@@ -15,8 +15,8 @@ fonts = re.findall(r"url\(([^)]+)\)", text["fonts/playpen.css"])
 assert fonts and all((D / "fonts" / f).is_file() for f in fonts), fonts
 d = json.loads((D / "data.json").read_text(encoding="utf-8"))
 ids = {i for s in d["sets"] for i in s["ids"]}
-assert not {"nawl", "bsl"} & {s["id"] for s in d["sets"]} and ids == d["words"].keys()
-assert {"b1", "toeic", "it"} <= {s["id"] for s in d["sets"]}
+assert not build_web.HIDDEN & {s["id"] for s in d["sets"]} and ids == d["words"].keys()
+assert {"b1", "toeic", "it", "nawl", "bsl"} <= {s["id"] for s in d["sets"]}
 v = json.loads((build_web.ROOT / "vercel.json").read_text(encoding="utf-8"))
 assert v["outputDirectory"] == "dist" and "default-src 'self'" in json.dumps(v)
 api = {p.name for p in (build_web.ROOT / "api").iterdir()}

@@ -4,11 +4,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SRC, WEB, OUT = ROOT / "static", ROOT / "web", ROOT / "dist"
-HIDDEN = {"nawl", "bsl"}  # nghĩa còn sai lẻ tẻ; rà xong thì để rỗng: set()
+HIDDEN = set()  # id các bộ từ không đưa lên bản web
 LICENSE = ("CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/. Đã gộp, lọc, rút gọn và viết lại một phần bằng AI từ: "
            "The CEFR-J Wordlist Version 1.5, compiled by Yukio Tono, Tokyo University of Foreign Studies (http://www.cefr-j.org/download.html), bản quyền Tono Laboratory, TUFS, dùng miễn phí nếu trích dẫn; "
            "Octanove Vocabulary Profile C1/C2 1.0, Octanove Labs (https://github.com/openlanguageprofiles/olp-en-cefrj); "
            "TOEIC Service List 1.2, Browne & Culligan (https://www.newgeneralservicelist.com/toeic-service-list); "
+           "New Academic Word List 1.2, Browne, Culligan & Phillips (https://www.newgeneralservicelist.com/new-academic-word-list); "
+           "Business Service List 1.2, Browne & Culligan (https://www.newgeneralservicelist.com/business-service-list); "
            "Simple English Wiktionary (https://simple.wiktionary.org); Wiktionary tiếng Việt (https://vi.wiktionary.org), trích qua https://kaikki.org")
 PEN = '"Playpen Sans", "Segoe UI", system-ui, sans-serif'
 ICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect x="8" y="4" width="48" height="56" rx="7" fill="#2748b8"/><rect x="18" y="14" width="30" height="20" rx="3" fill="#fff"/><path d="M23 21h20M23 27h13" stroke="#c4233c" stroke-width="3" stroke-linecap="round"/></svg>"""
