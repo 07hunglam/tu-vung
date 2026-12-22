@@ -29,3 +29,7 @@ node test_account.js
 ## Nguồn dữ liệu
 
 Xem trang "Nguồn và giấy phép" trong app.
+
+## Còn dở
+
+Hai bộ NAWL và BSL đang ẩn trên bản web vì nghĩa còn sai lẻ tẻ. Rà xong thì bỏ khỏi `HIDDEN` và thêm tên vào `LICENSE` trong `build_web.py`.
