@@ -18,7 +18,14 @@ function h(tag, props, ...kids) {
   e.append(...kids.flat(9).filter((x) => x !== null && x !== undefined && x !== false));
   return e;
 }
-const show = (...kids) => { app.replaceChildren(...kids.flat(9).filter(Boolean)); };
+const SITE = document.title;
+// Tên trang theo tiêu đề đang mở, để phân biệt các tab và các bước trong lịch sử trình duyệt
+const show = (...kids) => {
+  app.replaceChildren(...kids.flat(9).filter(Boolean));
+  const t = app.querySelector("h1");
+  document.title = t ? `${t.textContent} | ${SITE}` : SITE;
+};
+document.getElementById("skip").onclick = () => app.focus();
 let toastTimer;
 function toast(msg) { toastEl.textContent = msg; clearTimeout(toastTimer); toastTimer = setTimeout(() => (toastEl.textContent = ""), 3500); }
 const fold = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase();
@@ -168,6 +175,7 @@ function home() {
     h("section", null, h("div", { class: "row between" }, h("h2", null, "Kho từ của bạn"), h("a", { href: "#/explore" }, "Khám phá bộ từ")), mySets().length ? h("div", { class: "grid" }, mySets().map(setCard)) : h("div", { class: "row" }, art("sleep", "small"), h("p", null, "Kho đang trống. Vào Khám phá bộ từ để thêm."))),
     Backend.notice && !(Sync && Sync.code) && h("p", { class: "dim" }, (Sync && Sync.error || Backend.notice) + " ", h("a", { href: Sync ? "#/account" : "#/settings" }, Sync ? "Đăng nhập để học trên nhiều máy" : "Sao lưu")),
     Account && h("p", { class: "dim" }, h("a", { href: "#/sources" }, "Nguồn và giấy phép")));
+  document.title = SITE;
 }
 function explore() {
   const box = h("div"), q = h("input", { type: "search", placeholder: "Tìm bộ từ, ví dụ: TOEIC, B2, du lịch", "aria-label": "Tìm bộ từ" });
@@ -244,7 +252,7 @@ function learn(params) {
   function step() {
     commit();
     const pct = Math.round(ses.progress() * 100);
-    fillBar.style.width = pct + "%"; barEl.setAttribute("aria-valuenow", pct);
+    fillBar.style.transform = `scaleX(${pct / 100})`; barEl.setAttribute("aria-valuenow", pct);
     if (ses.done) return finish();
     const c = ses.current(), x = c.word;
     onKey = null; skip.disabled = false;
@@ -449,7 +457,8 @@ function settings() {
   show(title("Cài đặt", "ruler"), h("form", { onsubmit: (e) => { e.preventDefault(); change(apply); save().then(() => toast("Đã lưu cài đặt."), (x) => toast("Chưa lưu được: " + x.message)); } },
     h("section", { class: "card" }, h("h2", null, "Mỗi phiên học"), h("table", null, h("thead", null, h("tr", null, h("td"), h("th", { scope: "col" }, "Từ mới"), h("th", { scope: "col" }, "Từ ôn lại"))), h("tbody", null,
       h("tr", null, h("th", { scope: "row" }, "Số từ tối đa"), h("td", null, num(c.newMax, (v) => (c.newMax = v), 50, "Số từ mới tối đa")), h("td", null, num(c.reviewMax, (v) => (c.reviewMax = v), 50, "Số từ ôn tối đa"))),
-      Session.STAGES.map((t) => h("tr", null, h("th", { scope: "row" }, names[t] + " (số lần)"), ["new", "review"].map((m) => h("td", null, num(c[m][t], (v) => (c[m][t] = v), 5, `${names[t]}, ${m === "new" ? "từ mới" : "từ ôn"}`)))))))),
+      h("tr", null, h("td", { colspan: 3, class: "dim" }, "Số lần làm mỗi dạng bài với một từ:")),
+      Session.STAGES.map((t) => h("tr", null, h("th", { scope: "row" }, names[t]), ["new", "review"].map((m) => h("td", null, num(c[m][t], (v) => (c[m][t] = v), 5, `${names[t]}, ${m === "new" ? "từ mới" : "từ ôn"}`)))))))),
     h("section", { class: "card" }, h("h2", null, "Chung"), h("label", { class: "row", style: "padding:6px 0" }, num(c.goal, (v) => (c.goal = v), 200, "Mục tiêu mỗi ngày"), "từ mỗi ngày là mục tiêu"), tick("randomNew", "Chọn từ mới ngẫu nhiên"), tick("autoSpeak", "Tự động phát âm"), tick("rewriteFirst", "Lần đầu được nhìn từ để chép lại")),
     h("button", { class: "primary" }, "Lưu cài đặt")),
     h("section", { class: "card", style: "margin-top:28px" }, h("h2", null, "Sao lưu tiến độ"), h("p", { class: "dim" }, Backend.where), h("div", { class: "row" }, h("button", { type: "button", onclick: dl }, "Xuất file"), h("label", null, "Nhập file", file))),
@@ -498,6 +507,8 @@ function route() {
   document.body.classList.toggle("focus", page === "learn" || page === "flash" || page === "match");
   mark(); window.scrollTo(0, 0);
 }
+// Chuyển trang xong thì con trỏ bàn phím vào nội dung mới, trừ khi trang đó đã tự đặt
+function routed() { route(); if (!app.contains(document.activeElement)) app.focus({ preventScroll: true }); }
 document.addEventListener("keydown", (e) => { if (onKey && !e.repeat && !e.ctrlKey && !e.altKey && !e.metaKey && !/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) onKey(e); });
 (async () => {
   try {
@@ -506,7 +517,7 @@ document.addEventListener("keydown", (e) => { if (onKey && !e.repeat && !e.ctrlK
   } catch (e) {
     return show(h("div", { class: "card err" }, h("h1", null, "Không mở được dữ liệu"), h("p", null, e.message), h("p", null, Backend.loadHint)));
   }
-  window.addEventListener("hashchange", route);
+  window.addEventListener("hashchange", routed);
   sidebar(); route();
   document.addEventListener("visibilitychange", () => { if (document.hidden && onLeave) onLeave(); }); // đóng tab hay chuyển app giữa phiên
   if (Sync) {

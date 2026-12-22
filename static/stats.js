@@ -33,7 +33,7 @@ function weekCard(now) {
   });
   const next = myBadges().filter((b) => !b.done && b.have).sort((a, b) => b.have / b.need - a.have / a.need)[0];
   return h("section", null, h("h2", null, "Chuyên cần tuần này"), h("div", { class: "card" }, h("ol", { class: "week" }, days),
-    h("div", { class: "goal" }, h("div", { class: "bar", role: "progressbar", "aria-label": "Mục tiêu hôm nay", "aria-valuemin": 0, "aria-valuemax": goal, "aria-valuenow": Math.min(goal, today) }, h("i", { style: `width:${Math.min(100, (today / goal) * 100)}%` })),
+    h("div", { class: "goal" }, h("div", { class: "bar", role: "progressbar", "aria-label": "Mục tiêu hôm nay", "aria-valuemin": 0, "aria-valuemax": goal, "aria-valuenow": Math.min(goal, today) }, h("i", { style: `transform:scaleX(${Math.min(1, today / goal)})` })),
       h("p", null, today >= goal ? `Đạt mục tiêu hôm nay: ${vn(today)} trên ${vn(goal)} từ.` : `Hôm nay ${vn(today)} trên ${vn(goal)} từ.`, " ", h("a", { href: "#/settings" }, "Đổi mục tiêu"))),
     next && h("a", { class: "nextslip", href: "#/stats" }, art("badge"), h("span", null, h("b", null, "Phiếu bé ngoan sắp đạt"), `${next.name}, đang ở ${howFar(next)}`))));
 }

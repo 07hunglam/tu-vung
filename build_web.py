@@ -42,7 +42,7 @@ def main():
         sys.exit("Không thấy đúng một dòng --pen trong style.css")
     html = read(SRC / "index.html")
     html = swap(html, '<html lang="vi">', '<html lang="vi" data-build="web">')
-    html = swap(html, "<title>Từ vựng của tôi</title>", '<title>Từ vựng tiếng Anh</title>\n<meta name="description" content="Học và ôn từ vựng tiếng Anh có nghĩa tiếng Việt, từ A1 đến C2, TOEIC và CNTT. Miễn phí, không cần tài khoản.">\n<meta name="theme-color" content="#2748b8">')
+    html = swap(html, "<title>Từ vựng của tôi</title>", '<title>Từ vựng tiếng Anh</title>\n<meta name="description" content="Học và ôn từ vựng tiếng Anh có nghĩa tiếng Việt, từ A1 đến C2, TOEIC và CNTT. Miễn phí, không cần tài khoản.">\n<meta name="theme-color" content="#2748b8" media="(prefers-color-scheme: light)">\n<meta name="theme-color" content="#5b3a22" media="(prefers-color-scheme: dark)">')
     html = swap(html, '<link rel="icon" href="data:,">', '<link rel="icon" href="icon.svg" type="image/svg+xml">\n<link rel="stylesheet" href="fonts/playpen.css">')
     html = swap(html, '<script src="backend.js"></script>', '<script src="backend.js"></script>\n<script src="sync.js"></script>\n<script src="account.js"></script>')
     html = swap(html, NAV_SOURCES, NAV_ACCOUNT)
